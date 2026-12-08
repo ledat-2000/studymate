@@ -1,0 +1,812 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét tính hội tụ của chuỗi số $\\sum_{n=1}^{\\infty} \\frac{2n + 1}{3n - 1}$. Kết luận nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuỗi hội tụ về $\\frac{2}{3}$."
+      },
+      {
+        "key": "B",
+        "text": "Chuỗi hội tụ theo tiêu chuẩn so sánh."
+      },
+      {
+        "key": "C",
+        "text": "Chuỗi phân kỳ vì $\\lim_{n \\to \\infty} u_n = \\frac{2}{3} \\ne 0$."
+      },
+      {
+        "key": "D",
+        "text": "Chuỗi hội tụ tuyệt đối."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Điều kiện cần để chuỗi $\\sum u_n$ hội tụ là $\\lim_{n \\to \\infty} u_n = 0$. Ở đây $\\lim_{n \\to \\infty} \\frac{2n + 1}{3n - 1} = \\frac{2}{3} \\ne 0$, nên chuỗi phân kỳ.",
+    "topic": "Chuỗi số và điều kiện cần hội tụ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tổng của chuỗi cấp số nhân lùi vô hạn $S = \\sum_{n=0}^{\\infty} \\frac{2}{3^n}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$S = \\frac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$S = 3$"
+      },
+      {
+        "key": "C",
+        "text": "$S = 2$"
+      },
+      {
+        "key": "D",
+        "text": "$S = 6$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đây là chuỗi cấp số nhân có số hạng đầu $a = 2$ và công bội $q = \\frac{1}{3}$ ($|q| < 1$). Tổng chuỗi là $S = \\frac{a}{1 - q} = \\frac{2}{1 - \\frac{1}{3}} = 3$.",
+    "topic": "Tổng chuỗi số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng tiêu chuẩn D'Alembert cho chuỗi số dương $\\sum_{n=1}^{\\infty} \\frac{n!}{3^n}$. Giá trị giới hạn $D = \\lim_{n \\to \\infty} \\frac{u_{n+1}}{u_n}$ và kết luận là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$D = \\frac{1}{3} < 1$, chuỗi hội tụ."
+      },
+      {
+        "key": "B",
+        "text": "$D = 3 > 1$, chuỗi phân kỳ."
+      },
+      {
+        "key": "C",
+        "text": "$D = 0 < 1$, chuỗi hội tụ."
+      },
+      {
+        "key": "D",
+        "text": "$D = +\\infty > 1$, chuỗi phân kỳ."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ta có $\\frac{u_{n+1}}{u_n} = \\frac{(n+1)!}{3^{n+1}} \\cdot \\frac{3^n}{n!} = \\frac{n+1}{3} \\xrightarrow{n\\to\\infty} +\\infty > 1$. Vậy chuỗi phân kỳ theo tiêu chuẩn D'Alembert.",
+    "topic": "Tiêu chuẩn D'Alembert",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tích phân tổng quát của phương trình vi phân tách biến $y' = \\frac{x}{y}$ ($y \\ne 0$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y^2 + x^2 = C$"
+      },
+      {
+        "key": "B",
+        "text": "$y^2 - x^2 = C$"
+      },
+      {
+        "key": "C",
+        "text": "$y - x = C$"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln|y| = \\frac{x^2}{2} + C$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Viết lại phương trình dưới dạng $y\\,dy = x\\,dx$. Lấy tích phân hai vế: $\\frac{y^2}{2} = \\frac{x^2}{2} + C_1 \\iff y^2 - x^2 = C$.",
+    "topic": "Phương trình vi phân tách biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Nghiệm tổng quát của phương trình vi phân tuyến tính cấp hai thuần nhất $y'' - 5y' + 6y = 0$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = C_1 e^{2x} + C_2 e^{3x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y = C_1 e^{-2x} + C_2 e^{-3x}$"
+      },
+      {
+        "key": "C",
+        "text": "$y = (C_1 + C_2 x)e^{2x}$"
+      },
+      {
+        "key": "D",
+        "text": "$y = C_1 \\cos(2x) + C_2 \\sin(3x)$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Phương trình đặc trưng là $\\lambda^2 - 5\\lambda + 6 = 0 \\iff \\lambda_1 = 2,\\ \\lambda_2 = 3$. Vì hai nghiệm thực phân biệt nên nghiệm tổng quát là $y = C_1 e^{2x} + C_2 e^{3x}$.",
+    "topic": "Phương trình vi phân cấp 2 hệ số hằng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong các chuỗi số sau đây, những chuỗi nào **hội tụ**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{1}{n^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{1}{\\sqrt{n}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{(-1)^n}{n}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{n}{n + 1}$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C"
+    ],
+    "explanation": "A hội tụ vì là chuỗi Riemann $\\sum \\frac{1}{n^\\alpha}$ với $\\alpha = 2 > 1$. B phân kỳ vì $\\alpha = \\frac{1}{2} \\le 1$. C hội tụ theo tiêu chuẩn Leibniz ($\\frac{1}{n}$ giảm đơn điệu về $0$). D phân kỳ vì số hạng tổng quát tiến tới $1 \\ne 0$.",
+    "topic": "Sự hội tụ của chuỗi số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu $\\lim_{n \\to \\infty} u_n = 0$ thì chuỗi số $\\sum_{n=1}^{\\infty} u_n$ luôn hội tụ.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. $\\lim_{n \\to \\infty} u_n = 0$ chỉ là điều kiện CẦN, không phải điều kiện đủ để chuỗi hội tụ. Phản ví dụ kinh điển là chuỗi điều hòa $\\sum_{n=1}^{\\infty} \\frac{1}{n}$ phân kỳ dù $\\lim_{n\\to\\infty}\\frac{1}{n} = 0$.",
+    "topic": "Điều kiện cần hội tụ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tìm bán kính hội tụ $R$ của chuỗi lũy thừa $\\sum_{n=1}^{\\infty} \\frac{x^n}{2^n}$.",
+    "options": [],
+    "correctAnswer": 2,
+    "tolerance": 0,
+    "explanation": "Với hệ số $a_n = \\frac{1}{2^n}$, ta có $\\rho = \\lim_{n\\to\\infty} |a_n|^{1/n} = \\frac{1}{2}$, suy ra bán kính hội tụ $R = \\frac{1}{\\rho} = 2$.",
+    "topic": "Chuỗi lũy thừa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Sử dụng tiêu chuẩn căn Cauchy để xét chuỗi số dương $\\sum_{n=1}^{\\infty} \\left(\\frac{2n + 1}{3n + 2}\\right)^n$. Kết luận nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuỗi phân kỳ vì $\\lim \\sqrt[n]{u_n} = \\frac{3}{2} > 1$."
+      },
+      {
+        "key": "B",
+        "text": "Chuỗi phân kỳ vì $\\lim \\sqrt[n]{u_n} = 1$."
+      },
+      {
+        "key": "C",
+        "text": "Chuỗi hội tụ vì $\\lim \\sqrt[n]{u_n} = \\frac{2}{3} < 1$."
+      },
+      {
+        "key": "D",
+        "text": "Không kết luận được bằng tiêu chuẩn Cauchy."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ta có $C = \\lim_{n \\to \\infty} \\sqrt[n]{u_n} = \\lim_{n \\to \\infty} \\frac{2n + 1}{3n + 2} = \\frac{2}{3} < 1$. Theo tiêu chuẩn Cauchy, chuỗi số dương đã cho hội tụ.",
+    "topic": "Tiêu chuẩn Cauchy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm miền hội tụ của chuỗi lũy thừa $\\sum_{n=1}^{\\infty} \\frac{(x - 1)^n}{n \\cdot 2^n}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[-1, 3)$"
+      },
+      {
+        "key": "B",
+        "text": "$[-1, 3]$"
+      },
+      {
+        "key": "C",
+        "text": "$(-1, 3)$"
+      },
+      {
+        "key": "D",
+        "text": "$(-1, 3]$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đặt $X = x - 1$, bán kính hội tụ $R = \\lim_{n\\to\\infty}\\frac{a_n}{a_{n+1}} = 2$, nên chuỗi hội tụ với $|x - 1| < 2 \\iff x \\in (-1, 3)$. Tại $x = -1$: chuỗi trở thành $\\sum \\frac{(-1)^n}{n}$ hội tụ (Leibniz). Tại $x = 3$: chuỗi trở thành $\\sum \\frac{1}{n}$ phân kỳ. Vậy miền hội tụ là $[-1, 3)$.",
+    "topic": "Miền hội tụ chuỗi lũy thừa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Nghiệm của bài toán Cauchy: $y' + \\frac{2}{x}y = x$ ($x > 0$) với điều kiện đầu $y(1) = 1$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = x^2 + \\frac{1}{x^2} - 1$"
+      },
+      {
+        "key": "B",
+        "text": "$y = \\frac{x^2}{2} + \\frac{1}{2x^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$y = \\frac{x^2}{4} - \\frac{3}{4x^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$y = \\frac{x^2}{4} + \\frac{3}{4x^2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Nhân hai vế với nhân tử tích phân $\\mu(x) = e^{\\int (2/x)\\,dx} = x^2$, ta được $(x^2 y)' = x^3 \\implies x^2 y = \\frac{x^4}{4} + C$. Thay $y(1) = 1$: $1 = \\frac{1}{4} + C \\implies C = \\frac{3}{4}$. Do đó $y = \\frac{x^2}{4} + \\frac{3}{4x^2}$.",
+    "topic": "Phương trình vi phân tuyến tính cấp 1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Nghiệm tổng quát của phương trình vi phân $y'' + 4y' + 4y = 0$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = C_1 e^{-2x} + C_2 e^{2x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y = (C_1 + C_2 x)e^{-2x}$"
+      },
+      {
+        "key": "C",
+        "text": "$y = (C_1 + C_2 x)e^{2x}$"
+      },
+      {
+        "key": "D",
+        "text": "$y = e^{-2x}(C_1\\cos 2x + C_2\\sin 2x)$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phương trình đặc trưng $\\lambda^2 + 4\\lambda + 4 = (\\lambda + 2)^2 = 0$ có nghiệm kép $\\lambda_1 = \\lambda_2 = -2$, nên nghiệm tổng quát có dạng $y = (C_1 + C_2 x)e^{-2x}$.",
+    "topic": "Phương trình vi phân cấp 2 hệ số hằng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm $f(x) = x$ trên khoảng $(-\\pi, \\pi)$ được thác triển tuần hoàn với chu kỳ $2\\pi$. Theo định lý Dirichlet, tại điểm $x = \\pi$, chuỗi Fourier của $f(x)$ hội tụ về giá trị nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tại điểm gián đoạn $x = \\pi$, chuỗi Fourier hội tụ về trung bình cộng của giới hạn trái và giới hạn phải: $\\frac{f(\\pi^-) + f(\\pi^+)}{2} = \\frac{f(\\pi^-) + f(-\\pi^+)}{2} = \\frac{\\pi + (-\\pi)}{2} = 0$.",
+    "topic": "Chuỗi Fourier và định lý Dirichlet",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét chuỗi đan dấu $\\sum_{n=1}^{\\infty} \\frac{(-1)^{n-1}}{\\sqrt{n}}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuỗi hội tụ theo tiêu chuẩn Leibniz."
+      },
+      {
+        "key": "B",
+        "text": "Chuỗi hội tụ tuyệt đối."
+      },
+      {
+        "key": "C",
+        "text": "Chuỗi bán hội tụ."
+      },
+      {
+        "key": "D",
+        "text": "Giá trị tuyệt đối của phần dư thứ $n$ thỏa mãn $|R_n| \\le \\frac{1}{\\sqrt{n+1}}$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Dãy $a_n = \\frac{1}{\\sqrt{n}}$ dương, giảm đơn điệu và tiến về $0$, nên chuỗi hội tụ theo tiêu chuẩn Leibniz (A đúng) với sai số ước lượng $|R_n| \\le a_{n+1} = \\frac{1}{\\sqrt{n+1}}$ (D đúng). Tuy nhiên $\\sum |u_n| = \\sum \\frac{1}{n^{1/2}}$ phân kỳ nên chuỗi không hội tụ tuyệt đối (B sai), tức là chuỗi bán hội tụ (C đúng).",
+    "topic": "Chuỗi đan dấu và bán hội tụ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Để tìm một nghiệm riêng của phương trình vi phân $y'' - 2y' + y = e^x$ bằng phương pháp hệ số bất định, ta chọn dạng nghiệm riêng thử là $y_r = A x e^x$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Phương trình đặc trưng $\\lambda^2 - 2\\lambda + 1 = (\\lambda - 1)^2 = 0$ nhận $\\alpha = 1$ (ứng với vế phải $e^{1\\cdot x}$) làm nghiệm bội $2$. Vì vậy dạng nghiệm riêng thử đúng phải là $y_r = A x^2 e^x$.",
+    "topic": "Phương pháp hệ số bất định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho $y(x)$ là nghiệm của phương trình vi phân $y'' + y = 0$ thỏa mãn $y(\\pi/2) = 2$ và $y'(\\pi/2) = -3$. Tính giá trị $y(0)$.",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Nghiệm tổng quát của $y'' + y = 0$ là $y(x) = C_1\\cos x + C_2\\sin x$, suy ra $y'(x) = -C_1\\sin x + C_2\\cos x$. Từ $y(\\pi/2) = C_2 = 2$ và $y'(\\pi/2) = -C_1 = -3 \\implies C_1 = 3$. Vậy $y(0) = C_1\\cos 0 + C_2\\sin 0 = 3$.",
+    "topic": "Bài toán Cauchy cấp 2",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm miền hội tụ của chuỗi lũy thừa $\\sum_{n=1}^{\\infty} \\frac{n!}{n^n} x^n$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[-e, e]$"
+      },
+      {
+        "key": "B",
+        "text": "$(-e, e)$"
+      },
+      {
+        "key": "C",
+        "text": "$(-1, 1)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathbb{R}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Áp dụng D'Alembert cho $\\left|\\frac{u_{n+1}}{u_n}\\right| = \\frac{(n+1)!}{(n+1)^{n+1}} \\cdot \\frac{n^n}{n!} |x| = \\frac{|x|}{\\left(1 + \\frac{1}{n}\\right)^n} \\xrightarrow{n\\to\\infty} \\frac{|x|}{e}$. Do đó $R = e$. Tại $x = \\pm e$, vì $\\left(1+\\frac{1}{n}\\right)^n < e$, ta có $|u_{n+1}| > |u_n|$, nên $|u_n|$ tăng và không tiến về $0$; chuỗi phân kỳ tại cả hai đầu mút $\\pm e$. Vậy miền hội tụ là $(-e, e)$.",
+    "topic": "Miền hội tụ chuỗi lũy thừa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Nghiệm tổng quát khác không của phương trình vi phân Bernoulli $y' + y = x y^2$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = \\frac{1}{x + 1 + C e^x}$"
+      },
+      {
+        "key": "B",
+        "text": "$y = \\frac{1}{x - 1 + C e^{-x}}$"
+      },
+      {
+        "key": "C",
+        "text": "$y = \\frac{1}{1 - x + C e^x}$"
+      },
+      {
+        "key": "D",
+        "text": "$y = x + 1 + C e^x$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Với $y \\ne 0$, chia hai vế cho $y^2$ và đặt $z = y^{-1} \\implies z' = -y^{-2}y'$. Phương trình thành $-z' + z = x \\iff z' - z = -x$. Nhân với $e^{-x}$: $(z e^{-x})' = -x e^{-x} \\implies z e^{-x} = (x + 1)e^{-x} + C \\implies z = x + 1 + C e^x$, suy ra $y = \\frac{1}{x + 1 + C e^x}$.",
+    "topic": "Phương trình vi phân Bernoulli",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một nghiệm riêng của phương trình vi phân $y'' + y = 2\\cos x$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y_r = x\\cos x$"
+      },
+      {
+        "key": "B",
+        "text": "$y_r = x\\sin x$"
+      },
+      {
+        "key": "C",
+        "text": "$y_r = 2x\\sin x$"
+      },
+      {
+        "key": "D",
+        "text": "$y_r = \\sin x$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phương trình đặc trưng $\\lambda^2 + 1 = 0$ có nghiệm $\\lambda = \\pm i$ trùng với tần số $\\beta = 1$ của vế phải, nên đặt $y_r = x(A\\cos x + B\\sin x)$. Tính $y_r'' + y_r = -2A\\sin x + 2B\\cos x = 2\\cos x \\implies A = 0,\\ B = 1$. Vậy $y_r = x\\sin x$.",
+    "topic": "Phương trình vi phân cấp 2 không thuần nhất",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tổng của chuỗi số $S = \\sum_{n=1}^{\\infty} \\frac{n}{3^n}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{9}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3}{4}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Với $|x| < 1$, ta có $\\sum_{n=0}^{\\infty} x^n = \\frac{1}{1 - x}$. Đạo hàm từng số hạng trên $(-1, 1)$ thu được $\\sum_{n=1}^{\\infty} n x^{n-1} = \\frac{1}{(1-x)^2}$, suy ra $\\sum_{n=1}^{\\infty} n x^n = \\frac{x}{(1-x)^2}$. Thay $x = \\frac{1}{3}$: $S = \\frac{1/3}{(2/3)^2} = \\frac{3}{4}$.",
+    "topic": "Tính tổng chuỗi lũy thừa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khai triển hàm $f(x) = |x|$ trên $[-\\pi, \\pi]$ (tuần hoàn chu kỳ $2\\pi$) thành chuỗi Fourier $f(x) \\sim \\frac{a_0}{2} + \\sum_{n=1}^{\\infty}(a_n\\cos nx + b_n\\sin nx)$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$b_n = 0$ với mọi $n \\ge 1$ vì $f(x)$ là hàm chẵn."
+      },
+      {
+        "key": "B",
+        "text": "$a_0 = \\pi$."
+      },
+      {
+        "key": "C",
+        "text": "Với $n$ chẵn ($n \\ge 2$) thì $a_n = 0$; với $n$ lẻ thì $a_n = -\\frac{4}{\\pi n^2}$."
+      },
+      {
+        "key": "D",
+        "text": "Chuỗi Fourier của $f(x)$ phân kỳ tại $x = \\pi$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Vì $|x|$ là hàm chẵn nên $b_n = 0$ (A đúng). Ta tính $a_0 = \\frac{2}{\\pi}\\int_0^\\pi x\\,dx = \\pi$ (B đúng) và $a_n = \\frac{2}{\\pi}\\int_0^\\pi x\\cos(nx)\\,dx = \\frac{2((-1)^n - 1)}{\\pi n^2}$, cho $a_n = 0$ với $n$ chẵn và $a_n = -\\frac{4}{\\pi n^2}$ với $n$ lẻ (C đúng). Hàm thác triển tuần hoàn của $|x|$ liên tục khắp $\\mathbb{R}$ và trơn từng khúc nên chuỗi Fourier hội tụ về $|x|$ tại mọi điểm, kể cả $x = \\pi$ (D sai).",
+    "topic": "Chuỗi Fourier",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những chuỗi hàm nào sau đây **hội tụ đều** trên miền tương ứng đã chỉ ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{\\sin(nx)}{n^2}$ trên $\\mathbb{R}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=1}^{\\infty} x^n$ trên $(-1, 1)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{e^{-nx}}{n^2 + 1}$ trên $[0, +\\infty)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=1}^{\\infty} \\frac{x^n}{n}$ trên $[0, 1)$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Theo dấu hiệu Weierstrass: với A, $\\left|\\frac{\\sin(nx)}{n^2}\\right| \\le \\frac{1}{n^2}$ và $\\sum \\frac{1}{n^2}$ hội tụ nên chuỗi hội tụ đều trên $\\mathbb{R}$. Với C, trên $[0, +\\infty)$ có $e^{-nx} \\le 1 \\implies \\left|\\frac{e^{-nx}}{n^2+1}\\right| \\le \\frac{1}{n^2+1}$, nên hội tụ đều. B và D không hội tụ đều vì $\\sup_{x\\in(0,1)} |S(x) - S_n(x)| = +\\infty$ (khi $x \\to 1^-$).",
+    "topic": "Hội tụ đều chuỗi hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu chuỗi hàm $\\sum_{n=1}^{\\infty} u_n(x)$ hội tụ đều trên đoạn $[a, b]$ và mỗi hàm số hạng $u_n(x)$ đều liên tục trên $[a, b]$ thì hàm tổng $S(x) = \\sum_{n=1}^{\\infty} u_n(x)$ cũng liên tục trên $[a, b]$ và có thể tích phân từng số hạng trên $[a, b]$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Đây là hai tính chất cơ bản của chuỗi hàm hội tụ đều gồm các hàm liên tục trên đoạn đóng hữu hạn $[a, b]$: bảo toàn tính liên tục của tổng và cho phép tích phân từng số hạng.",
+    "topic": "Tính chất chuỗi hàm hội tụ đều",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho phương trình vi phân toàn phần $(2xy + 1)\\,dx + (x^2 + 2y)\\,dy = 0$ với điều kiện $y(1) = 2$. Tìm giá trị dương của $y(2)$.",
+    "options": [],
+    "correctAnswer": 1,
+    "tolerance": 0,
+    "explanation": "Kiểm tra điều kiện toàn phần: $\\frac{\\partial P}{\\partial y} = 2x = \\frac{\\partial Q}{\\partial x}$. Tích phân tổng quát là $x^2 y + x + y^2 = C$. Thay $x = 1, y = 2$ được $C = 2 + 1 + 4 = 7$. Khi $x = 2$: $4y + 2 + y^2 = 7 \\iff y^2 + 4y - 5 = 0 \\iff y = 1$ hoặc $y = -5$. Giá trị dương cần tìm là $y(2) = 1$.",
+    "topic": "Phương trình vi phân toàn phần",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm nghiệm riêng của phương trình vi phân Cauchy–Euler $x^2 y'' - 3x y' + 4y = 0$ ($x > 0$) thỏa mãn điều kiện đầu $y(1) = 1$ và $y'(1) = 0$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y(x) = x^2 (1 - 2\\ln x)$"
+      },
+      {
+        "key": "B",
+        "text": "$y(x) = x^2 (1 + 2\\ln x)$"
+      },
+      {
+        "key": "C",
+        "text": "$y(x) = x^2 (1 - \\ln x)$"
+      },
+      {
+        "key": "D",
+        "text": "$y(x) = x (1 - \\ln x)$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tìm nghiệm dạng $y = x^r$: phương trình đặc trưng $r(r - 1) - 3r + 4 = r^2 - 4r + 4 = 0 \\implies r = 2$ (nghiệm kép). Nghiệm tổng quát là $y(x) = x^2(C_1 + C_2\\ln x)$. Từ $y(1) = 1 \\implies C_1 = 1$. Lại có $y'(x) = 2x(1 + C_2\\ln x) + C_2 x$, thay $y'(1) = 2 + C_2 = 0 \\implies C_2 = -2$. Vậy $y(x) = x^2(1 - 2\\ln x)$.",
+    "topic": "Phương trình vi phân Cauchy-Euler",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Biết hàm $f(x) = x$ trên $(-\\pi, \\pi)$ có chuỗi Fourier là $\\sum_{n=1}^{\\infty} \\frac{2(-1)^{n+1}}{n}\\sin(nx)$. Áp dụng đẳng thức Parseval cho khai triển này, ta tính được tổng $\\sum_{n=1}^{\\infty} \\frac{1}{n^2}$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi^2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi^2}{8}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi^2}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi^2}{12}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đẳng thức Parseval cho $f \\in L^2[-\\pi, \\pi]$: $\\frac{1}{\\pi}\\int_{-\\pi}^\\pi |f(x)|^2\\,dx = \\frac{a_0^2}{2} + \\sum_{n=1}^{\\infty}(a_n^2 + b_n^2)$. Với $f(x)=x$, vế trái là $\\frac{1}{\\pi}\\cdot\\frac{2\\pi^3}{3} = \\frac{2\\pi^2}{3}$, còn vế phải là $\\sum_{n=1}^\\infty \\frac{4}{n^2}$. Chia cả hai vế cho $4$ được $\\sum_{n=1}^{\\infty}\\frac{1}{n^2} = \\frac{\\pi^2}{6}$.",
+    "topic": "Đẳng thức Parseval",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng phương pháp biến thiên hằng số Lagrange để tìm một nghiệm riêng của phương trình $y'' + y = \\frac{1}{\\cos x}$ trên khoảng $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y_r(x) = \\cos x \\ln(\\sin x) - x\\sin x$"
+      },
+      {
+        "key": "B",
+        "text": "$y_r(x) = -\\cos x \\ln(\\cos x) + x\\sin x$"
+      },
+      {
+        "key": "C",
+        "text": "$y_r(x) = \\sin x \\ln(\\cos x) + x\\cos x$"
+      },
+      {
+        "key": "D",
+        "text": "$y_r(x) = \\cos x \\ln(\\cos x) + x\\sin x$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Với $y_1 = \\cos x,\\ y_2 = \\sin x$, định thức Wronski $W = 1$. Hệ biến thiên hằng số: $C_1'(x)\\cos x + C_2'(x)\\sin x = 0$ và $-C_1'(x)\\sin x + C_2'(x)\\cos x = \\frac{1}{\\cos x}$. Giải ra $C_1'(x) = -\\tan x \\implies C_1(x) = \\ln(\\cos x)$ và $C_2'(x) = 1 \\implies C_2(x) = x$. Vậy $y_r = \\cos x\\ln(\\cos x) + x\\sin x$.",
+    "topic": "Biến thiên hằng số Lagrange",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét chuỗi số $\\sum_{n=1}^{\\infty} \\frac{\\cos(nx)}{\\sqrt{n}}$ với $x \\in (0, 2\\pi)$ cố định. Kết luận nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuỗi bán hội tụ với mọi $x \\in (0, 2\\pi)$."
+      },
+      {
+        "key": "B",
+        "text": "Chuỗi hội tụ tuyệt đối với mọi $x \\in (0, 2\\pi)$."
+      },
+      {
+        "key": "C",
+        "text": "Chuỗi phân kỳ với mọi $x \\in (0, 2\\pi)$."
+      },
+      {
+        "key": "D",
+        "text": "Chuỗi chỉ hội tụ tại $x = \\pi$."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Với $x \\in (0, 2\\pi)$, tổng riêng $\\left|\\sum_{k=1}^N \\cos(kx)\\right| \\le \\frac{1}{|\\sin(x/2)|}$ bị chặn, còn $\\frac{1}{\\sqrt{n}}$ giảm đơn điệu về $0$, nên chuỗi hội tụ theo tiêu chuẩn Dirichlet. Tuy nhiên $\\frac{|\\cos(nx)|}{\\sqrt{n}} \\ge \\frac{\\cos^2(nx)}{\\sqrt{n}} = \\frac{1}{2\\sqrt{n}} + \\frac{\\cos(2nx)}{2\\sqrt{n}}$ mà $\\sum \\frac{1}{2\\sqrt{n}}$ phân kỳ còn $\\sum \\frac{\\cos(2nx)}{2\\sqrt{n}}$ hội tụ (khi $x \\ne \\pi$; khi $x=\\pi$ thì $|\\cos(n\\pi)|=1$), nên $\\sum |u_n|$ phân kỳ. Vậy chuỗi bán hội tụ.",
+    "topic": "Tiêu chuẩn Dirichlet",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét chuỗi lũy thừa $S(x) = \\sum_{n=1}^{\\infty} \\frac{(-1)^{n-1} x^{2n-1}}{2n - 1}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bán kính hội tụ của chuỗi là $R = 1$."
+      },
+      {
+        "key": "B",
+        "text": "Trên khoảng $(-1, 1)$, ta có $S'(x) = \\frac{1}{1 + x^2}$."
+      },
+      {
+        "key": "C",
+        "text": "$S(x) = \\arctan x$ với mọi $x \\in [-1, 1]$."
+      },
+      {
+        "key": "D",
+        "text": "Chuỗi phân kỳ tại cả hai đầu mút $x = -1$ và $x = 1$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Tỉ số hai số hạng liên tiếp tiến tới $x^2$, nên chuỗi hội tụ với $|x| < 1$ ($R = 1$, A đúng). Đạo hàm từng số hạng trên $(-1, 1)$: $S'(x) = \\sum_{n=1}^{\\infty}(-x^2)^{n-1} = \\frac{1}{1+x^2}$ (B đúng). Kết hợp $S(0) = 0$ suy ra $S(x) = \\arctan x$ trên $(-1, 1)$. Tại $x = \\pm 1$, chuỗi số đan dấu hội tụ theo Leibniz (D sai) và theo định lý Abel thứ hai đẳng thức $S(x) = \\arctan x$ mở rộng đúng trên toàn $[-1, 1]$ (C đúng).",
+    "topic": "Chuỗi Taylor và định lý Abel",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Đối với phương trình vi phân tuyến tính cấp hai thuần nhất $y'' + p(x)y' + q(x)y = 0$ có các hệ số $p(x), q(x)$ liên tục trên khoảng $I$, hai nghiệm $y_1(x), y_2(x)$ độc lập tuyến tính trên $I$ khi và chỉ khi định thức Wronski $W(y_1, y_2)(x) \\ne 0$ tại mọi điểm $x \\in I$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Theo công thức Liouville, với $p, q$ liên tục trên $I$, định thức Wronski của hai nghiệm hoặc đồng nhất bằng $0$ trên toàn $I$ (khi phụ thuộc tuyến tính) hoặc khác $0$ tại mọi $x \\in I$ (khi độc lập tuyến tính).",
+    "topic": "Định thức Wronski",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu chuỗi hàm $\\sum_{n=1}^{\\infty} u_n(x)$ hội tụ đều trên $[a, b]$ về tổng $S(x)$ và mỗi $u_n(x)$ đều khả vi liên tục trên $[a, b]$ thì chắc chắn chuỗi các đạo hàm $\\sum_{n=1}^{\\infty} u_n'(x)$ hội tụ về $S'(x)$ trên $[a, b]$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Để lấy đạo hàm từng số hạng, điều kiện quan trọng nhất là chuỗi đạo hàm $\\sum u_n'(x)$ phải hội tụ đều trên $[a, b]$ (còn chuỗi $\\sum u_n(x)$ chỉ cần hội tụ tại ít nhất một điểm). Phản ví dụ: $\\sum_{n=1}^\\infty \\frac{\\sin(n^2 x)}{n^2}$ hội tụ đều trên $\\mathbb{R}$, nhưng chuỗi đạo hàm $\\sum_{n=1}^\\infty \\cos(n^2 x)$ phân kỳ tại $x = 0$.",
+    "topic": "Đạo hàm từng số hạng chuỗi hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Tính tổng của chuỗi số $S = \\sum_{n=1}^{\\infty} \\frac{n^2}{2^n}$.",
+    "options": [],
+    "correctAnswer": 6,
+    "tolerance": 0,
+    "explanation": "Xét $f(x) = \\sum_{n=1}^{\\infty} n x^n = \\frac{x}{(1-x)^2}$ với $|x| < 1$. Đạo hàm hai vế theo $x$ rồi nhân thêm $x$: $\\sum_{n=1}^{\\infty} n^2 x^n = x\\,\\frac{d}{dx}\\left(\\frac{x}{(1-x)^2}\\right) = \\frac{x(1+x)}{(1-x)^3}$. Thay $x = \\frac{1}{2}$: $S = \\frac{\\frac{1}{2}\\cdot\\frac{3}{2}}{(1/2)^3} = \\frac{3/4}{1/8} = 6$.",
+    "topic": "Tính tổng chuỗi số nâng cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

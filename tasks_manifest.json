@@ -1,0 +1,45 @@
+{
+  "project": "StudyMate",
+  "stage": "Giai đoạn 1 – Nền tảng",
+  "sequential_tasks": [
+    {
+      "id": "seq-1-monorepo-env",
+      "title": "Khởi tạo cấu trúc monorepo, docker-compose.yml, .env.example và package.json",
+      "status": "done"
+    },
+    {
+      "id": "seq-2-prisma-schema",
+      "title": "Thiết kế schema.prisma (12 bảng, enums, indexes) và chạy migration PostgreSQL 16",
+      "status": "done"
+    }
+  ],
+  "parallel_independent_tasks": [
+    {
+      "id": "par-1-backend-core-auth",
+      "title": "Xây dựng server config, middlewares (auth, error, rate-limit) và module auth/users",
+      "status": "done"
+    },
+    {
+      "id": "par-2-backend-subjects-tests-admin",
+      "title": "Xây dựng các module subjects, tests (scoring/anti-cheat), admin (subjects, questions, Excel import/export)",
+      "status": "done"
+    },
+    {
+      "id": "par-3-seed-26-subjects",
+      "title": "Biên soạn 26 bộ câu hỏi JSON (tối thiểu 32 câu/môn, 8 câu/mức) và script seed",
+      "status": "done"
+    },
+    {
+      "id": "par-4-frontend-ui",
+      "title": "Xây dựng React + Vite + TailwindCSS UI cho toàn bộ trang Giai đoạn 1",
+      "status": "done"
+    }
+  ],
+  "verification_tasks": [
+    {
+      "id": "ver-1-e2e-stage1",
+      "title": "Chạy thử npm run dev và kiểm tra 8 tiêu chí nghiệm thu Giai đoạn 1 + cập nhật README.md, CHANGELOG.md",
+      "status": "done"
+    }
+  ]
+}

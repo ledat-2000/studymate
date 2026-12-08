@@ -1,0 +1,289 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Audience {
+  HIGH_SCHOOL
+  UNIVERSITY
+  OTHER
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum SubjectCategory {
+  UNIVERSITY
+  HIGH_SCHOOL
+  LANGUAGE
+}
+
+enum QuestionLevel {
+  BASIC
+  INTERMEDIATE
+  GOOD
+  ADVANCED
+}
+
+enum QuestionType {
+  SINGLE_CHOICE
+  MULTIPLE_CHOICE
+  TRUE_FALSE
+  NUMERIC
+}
+
+enum QuestionStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+}
+
+enum RoomMode {
+  ONE_ON_ONE
+  GROUP
+}
+
+enum RoomStatus {
+  ACTIVE
+  ENDED
+}
+
+enum ChatMessageType {
+  USER
+  SYSTEM
+}
+
+enum ReportReason {
+  INAPPROPRIATE_LANGUAGE
+  HARASSMENT
+  SPAM
+  OFF_TOPIC
+  OTHER
+}
+
+enum ReportStatus {
+  OPEN
+  RESOLVED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  fullName     String
+  email        String   @unique
+  username     String   @unique
+  passwordHash String
+  school       String?
+  audience     Audience
+  avatarUrl    String?
+  role         Role     @default(USER)
+  isLocked     Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  resetTokens      PasswordResetToken[]
+  userSubjects     UserSubject[]
+  createdQuestions Question[]           @relation("CreatedQuestions")
+  testAttempts     TestAttempt[]
+  roomMemberships  RoomMember[]
+  endedRooms       Room[]               @relation("EndedRooms")
+  chatMessages     ChatMessage[]
+  reportsMade      Report[]             @relation("ReportsMade")
+  reportsReceived  Report[]             @relation("ReportsReceived")
+  reportsResolved  Report[]             @relation("ReportsResolved")
+  blocksMade       Block[]              @relation("BlocksMade")
+  blocksReceived   Block[]              @relation("BlocksReceived")
+}
+
+model PasswordResetToken {
+  id        String    @id @default(cuid())
+  userId    String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Subject {
+  id                    String          @id @default(cuid())
+  code                  String          @unique
+  name                  String
+  category              SubjectCategory
+  group                 String
+  description           String
+  icon                  String
+  order                 Int
+  isActive              Boolean         @default(true)
+  questionsPerLevel     Int             @default(5)
+  durationMinutes       Int             @default(25)
+  retakeCooldownMinutes Int             @default(30)
+
+  userSubjects UserSubject[]
+  questions    Question[]
+  testAttempts TestAttempt[]
+  rooms        Room[]
+}
+
+model UserSubject {
+  userId    String
+  subjectId String
+  createdAt DateTime @default(now())
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@id([userId, subjectId])
+}
+
+model Question {
+  id            String         @id @default(cuid())
+  subjectId     String
+  level         QuestionLevel
+  type          QuestionType
+  content       String
+  imageUrl      String?
+  options       Json
+  correctAnswer Json
+  tolerance     Float?
+  explanation   String?
+  topic         String?
+  status        QuestionStatus @default(DRAFT)
+  source        String?
+  createdById   String
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  subject   Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  createdBy User    @relation("CreatedQuestions", fields: [createdById], references: [id], onDelete: Restrict)
+
+  @@index([subjectId, level, status])
+}
+
+model TestAttempt {
+  id             String         @id @default(cuid())
+  userId         String
+  subjectId      String
+  questionIds    Json
+  optionOrders   Json
+  answers        Json           @default("{}")
+  flaggedIds     Json           @default("[]")
+  startedAt      DateTime       @default(now())
+  expiresAt      DateTime
+  submittedAt    DateTime?
+  status         AttemptStatus  @default(IN_PROGRESS)
+  score          Float?
+  correctCount   Int?
+  wrongCount     Int?
+  blankCount     Int?
+  completionRate Float?
+  level          QuestionLevel?
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@index([userId, subjectId, submittedAt])
+}
+
+model Room {
+  id             String     @id @default(cuid())
+  code           String     @unique
+  subjectId      String
+  mode           RoomMode
+  status         RoomStatus @default(ACTIVE)
+  boardScene     Json       @default("[]")
+  boardUpdatedAt DateTime?
+  createdAt      DateTime   @default(now())
+  endedAt        DateTime?
+  endedById      String?
+
+  subject  Subject       @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  endedBy  User?         @relation("EndedRooms", fields: [endedById], references: [id], onDelete: SetNull)
+  members  RoomMember[]
+  messages ChatMessage[]
+  files    BoardFile[]
+  reports  Report[]
+}
+
+model RoomMember {
+  roomId       String
+  userId       String
+  scoreAtMatch Float
+  levelAtMatch QuestionLevel
+  joinedAt     DateTime      @default(now())
+  leftAt       DateTime?
+
+  room Room @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([roomId, userId])
+  @@index([userId])
+}
+
+model ChatMessage {
+  id        String          @id @default(cuid())
+  roomId    String
+  userId    String?
+  type      ChatMessageType @default(USER)
+  content   String
+  createdAt DateTime        @default(now())
+
+  room Room  @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([roomId, createdAt])
+}
+
+model BoardFile {
+  id        String   @id @default(cuid())
+  roomId    String
+  fileId    String
+  url       String
+  mimeType  String
+  createdAt DateTime @default(now())
+
+  room Room @relation(fields: [roomId], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, fileId])
+}
+
+model Report {
+  id             String       @id @default(cuid())
+  reporterId     String
+  reportedUserId String
+  roomId         String?
+  reason         ReportReason
+  detail         String?
+  status         ReportStatus @default(OPEN)
+  createdAt      DateTime     @default(now())
+  resolvedById   String?
+
+  reporter     User  @relation("ReportsMade", fields: [reporterId], references: [id], onDelete: Cascade)
+  reportedUser User  @relation("ReportsReceived", fields: [reportedUserId], references: [id], onDelete: Cascade)
+  resolvedBy   User? @relation("ReportsResolved", fields: [resolvedById], references: [id], onDelete: SetNull)
+  room         Room? @relation(fields: [roomId], references: [id], onDelete: SetNull)
+}
+
+model Block {
+  blockerId String
+  blockedId String
+  createdAt DateTime @default(now())
+
+  blocker User @relation("BlocksMade", fields: [blockerId], references: [id], onDelete: Cascade)
+  blocked User @relation("BlocksReceived", fields: [blockedId], references: [id], onDelete: Cascade)
+
+  @@id([blockerId, blockedId])
+}

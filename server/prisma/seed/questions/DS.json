@@ -1,0 +1,814 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ma trận $A$ có kích thước $2 \\times 3$ và ma trận $B$ có kích thước $3 \\times 4$. Tích $AB$ là ma trận có kích thước nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3 \\times 3$"
+      },
+      {
+        "key": "B",
+        "text": "$2 \\times 4$"
+      },
+      {
+        "key": "C",
+        "text": "$4 \\times 2$"
+      },
+      {
+        "key": "D",
+        "text": "Không tồn tại tích $AB$."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Điều kiện để nhân được hai ma trận $A_{m \\times p}$ và $B_{p \\times n}$ là số cột của $A$ bằng số hàng của $B$ (ở đây đều bằng $3$), và ma trận tích $AB$ có kích thước $m \\times n = 2 \\times 4$.",
+    "topic": "Ma trận và phép nhân ma trận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính định thức $\\det\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 0 & 0 & -2 \\end{pmatrix}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-8$"
+      },
+      {
+        "key": "B",
+        "text": "$8$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đây là ma trận tam giác trên, nên định thức bằng tích các phần tử trên đường chéo chính: $1 \\cdot 4 \\cdot (-2) = -8$.",
+    "topic": "Định thức",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm ma trận nghịch đảo $A^{-1}$ của ma trận $A = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\begin{pmatrix} -3 & 2 \\\\ 4 & -3 \\end{pmatrix}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\begin{pmatrix} 3 & 2 \\\\ -4 & -3 \\end{pmatrix}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\begin{pmatrix} 3 & -4 \\\\ -2 & 3 \\end{pmatrix}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ta có $\\det(A) = 3\\cdot 3 - 2\\cdot 4 = 1 \\ne 0$. Áp dụng công thức ma trận nghịch đảo cấp 2: $A^{-1} = \\frac{1}{\\det(A)}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$.",
+    "topic": "Ma trận nghịch đảo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong $\\mathbb{R}^3$, tìm giá trị tham số $m$ để hệ ba véctơ $u_1 = (1, 1, 0),\\ u_2 = (0, 1, 1),\\ u_3 = (1, 0, m)$ phụ thuộc tuyến tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$m = -1$"
+      },
+      {
+        "key": "B",
+        "text": "$m = 1$"
+      },
+      {
+        "key": "C",
+        "text": "$m = 0$"
+      },
+      {
+        "key": "D",
+        "text": "$m = 2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hệ gồm $3$ véctơ trong $\\mathbb{R}^3$ phụ thuộc tuyến tính khi và chỉ khi định thức ma trận lập bởi $3$ véctơ bằng $0$: $\\det\\begin{pmatrix} 1 & 0 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 1 & m \\end{pmatrix} = m + 1 = 0 \\iff m = -1$.",
+    "topic": "Độc lập và phụ thuộc tuyến tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Các trị riêng thực của ma trận $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda = 1$ và $\\lambda = 2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda = -1$ và $\\lambda = 3$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda = 2$ (nghiệm kép)"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda = 1$ và $\\lambda = 3$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Phương trình đặc trưng là $\\det(A - \\lambda I) = (2 - \\lambda)^2 - 1 = 0 \\iff \\lambda^2 - 4\\lambda + 3 = 0$, cho hai trị riêng $\\lambda_1 = 1$ và $\\lambda_2 = 3$.",
+    "topic": "Trị riêng và véctơ riêng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho $A, B$ là các ma trận vuông cấp $n$ ($n \\ge 2$) khả nghịch. Những đẳng thức nào sau đây luôn **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(AB)^{-1} = B^{-1}A^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$(A^T)^{-1} = (A^{-1})^T$"
+      },
+      {
+        "key": "C",
+        "text": "$\\det(2A) = 2\\det(A)$"
+      },
+      {
+        "key": "D",
+        "text": "$(AB)^T = B^T A^T$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Các tính chất cơ bản của nghịch đảo và chuyển vị: $(AB)^{-1} = B^{-1}A^{-1}$, $(A^T)^{-1} = (A^{-1})^T$, $(AB)^T = B^T A^T$ (A, B, D đúng). Còn $\\det(2A) = 2^n \\det(A) \\ne 2\\det(A)$ vì $n \\ge 2$ và $\\det(A) \\ne 0$ (C sai).",
+    "topic": "Tính chất ma trận và định thức",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Mọi hệ gồm $4$ véctơ bất kỳ trong không gian véctơ $\\mathbb{R}^3$ đều phụ thuộc tuyến tính.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Vì $\\dim(\\mathbb{R}^3) = 3$, số lượng tối đa các véctơ độc lập tuyến tính trong $\\mathbb{R}^3$ là $3$. Mọi hệ có nhiều hơn $3$ véctơ đều phụ thuộc tuyến tính.",
+    "topic": "Số chiều không gian véctơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tính định thức của ma trận $A = \\begin{pmatrix} 2 & 1 & 0 \\\\ -1 & 3 & 2 \\\\ 1 & 0 & 4 \\end{pmatrix}$.",
+    "options": [],
+    "correctAnswer": 30,
+    "tolerance": 0,
+    "explanation": "Khai triển theo hàng $1$: $\\det(A) = 2(3\\cdot 4 - 2\\cdot 0) - 1((-1)\\cdot 4 - 2\\cdot 1) + 0 = 24 + 6 = 30$.",
+    "topic": "Định thức cấp 3",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm tham số $m$ để hạng của ma trận $A = \\begin{pmatrix} 1 & 2 & 1 & 1 \\\\ 2 & 4 & 3 & 4 \\\\ 3 & 6 & 4 & m \\end{pmatrix}$ bằng $2$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$m = 3$"
+      },
+      {
+        "key": "B",
+        "text": "$m = 5$"
+      },
+      {
+        "key": "C",
+        "text": "$m = 4$"
+      },
+      {
+        "key": "D",
+        "text": "$m = 6$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Biến đổi sơ cấp theo hàng: $h_2 \\leftarrow h_2 - 2h_1$ và $h_3 \\leftarrow h_3 - 3h_1$ ta được $\\begin{pmatrix} 1 & 2 & 1 & 1 \\\\ 0 & 0 & 1 & 2 \\\\ 0 & 0 & 1 & m - 3 \\end{pmatrix}$. Tiếp tục $h_3 \\leftarrow h_3 - h_2$ thu được hàng cuối là $(0, 0, 0, m - 5)$. Để $\\operatorname{rank}(A) = 2$, cần $m - 5 = 0 \\iff m = 5$.",
+    "topic": "Hạng của ma trận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian $\\mathbb{R}^2$, cho cơ sở $B = \\{e_1 = (1, 1),\\ e_2 = (1, -1)\\}$. Tọa độ $[v]_B$ của véctơ $v = (5, 1)$ đối với cơ sở $B$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(4, 1)^T$"
+      },
+      {
+        "key": "B",
+        "text": "$(2, 3)^T$"
+      },
+      {
+        "key": "C",
+        "text": "$(3, 2)^T$"
+      },
+      {
+        "key": "D",
+        "text": "$(3, -2)^T$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Giải $v = x_1 e_1 + x_2 e_2 \\iff \\begin{cases} x_1 + x_2 = 5 \\\\ x_1 - x_2 = 1 \\end{cases}$, thu được $x_1 = 3,\\ x_2 = 2$. Vậy $[v]_B = (3, 2)^T$.",
+    "topic": "Cơ sở và tọa độ véctơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ánh xạ tuyến tính $f: \\mathbb{R}^3 \\to \\mathbb{R}^2$ xác định bởi $f(x, y, z) = (x + y - z,\\ 2x + 2y - 2z)$. Cặp giá trị $(\\dim\\operatorname{Ker} f,\\ \\dim\\operatorname{Im} f)$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1, 2)$"
+      },
+      {
+        "key": "B",
+        "text": "$(2, 1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0, 3)$"
+      },
+      {
+        "key": "D",
+        "text": "$(2, 2)$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ma trận của $f$ trong cơ sở chính tắc là $A = \\begin{pmatrix} 1 & 1 & -1 \\\\ 2 & 2 & -2 \\end{pmatrix}$ có hạng $\\operatorname{rank}(A) = 1$, suy ra $\\dim\\operatorname{Im} f = 1$. Theo định lý số chiều: $\\dim\\operatorname{Ker} f = 3 - \\dim\\operatorname{Im} f = 2$.",
+    "topic": "Hạt nhân và ảnh của ánh xạ tuyến tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong $\\mathbb{R}^3$ với tích vô hướng chính tắc, áp dụng quá trình trực giao hóa Gram–Schmidt cho hai véctơ $u_1 = (1, 1, 0)$ và $u_2 = (2, 0, 1)$ (giữ nguyên $v_1 = u_1$). Véctơ trực giao $v_2$ thu được là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1, -1, 1)$"
+      },
+      {
+        "key": "B",
+        "text": "$(1, 1, 1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0, -2, 1)$"
+      },
+      {
+        "key": "D",
+        "text": "$(1, -1, 0)$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Theo công thức Gram–Schmidt: $v_2 = u_2 - \\frac{\\langle u_2, v_1 \\rangle}{\\|v_1\\|^2} v_1$. Ta có $\\langle u_2, v_1 \\rangle = 2\\cdot 1 + 0\\cdot 1 + 1\\cdot 0 = 2$ và $\\|v_1\\|^2 = 1^2 + 1^2 + 0^2 = 2$. Vậy $v_2 = (2, 0, 1) - 1\\cdot(1, 1, 0) = (1, -1, 1)$.",
+    "topic": "Trực giao hóa Gram-Schmidt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Ma trận đối xứng tương ứng với dạng toàn phương $Q(x_1, x_2, x_3) = x_1^2 + 4x_1 x_2 + 2x_2^2 - 6x_2 x_3 + 5x_3^2$ trong cơ sở chính tắc của $\\mathbb{R}^3$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\begin{pmatrix} 1 & 4 & 0 \\\\ 4 & 2 & -6 \\\\ 0 & -6 & 5 \\end{pmatrix}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\begin{pmatrix} 1 & 2 & 0 \\\\ 2 & 2 & -3 \\\\ 0 & -3 & 5 \\end{pmatrix}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\begin{pmatrix} 1 & 2 & -3 \\\\ 2 & 2 & 0 \\\\ -3 & 0 & 5 \\end{pmatrix}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\begin{pmatrix} 1 & 2 & 0 \\\\ 0 & 2 & -3 \\\\ 0 & 0 & 5 \\end{pmatrix}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Với $Q(x) = \\sum a_{ii} x_i^2 + 2\\sum_{i<j} a_{ij} x_i x_j$, các phần tử đường chéo là $1, 2, 5$, còn các phần tử ngoài đường chéo chia đôi hệ số hỗn hợp: $a_{12} = a_{21} = 2$, $a_{23} = a_{32} = -3$, $a_{13} = a_{31} = 0$.",
+    "topic": "Dạng toàn phương",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét hệ phương trình tuyến tính $A X = B$ gồm $m$ phương trình, $n$ ẩn với $\\overline{A} = (A \\mid B)$ là ma trận mở rộng. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ có nghiệm khi và chỉ khi $\\operatorname{rank}(A) = \\operatorname{rank}(\\overline{A})$."
+      },
+      {
+        "key": "B",
+        "text": "Nếu $\\operatorname{rank}(A) = \\operatorname{rank}(\\overline{A}) = n$ thì hệ có nghiệm duy nhất."
+      },
+      {
+        "key": "C",
+        "text": "Nếu $m = n$ và $\\det(A) = 0$ thì hệ chắc chắn vô nghiệm."
+      },
+      {
+        "key": "D",
+        "text": "Không gian nghiệm của hệ thuần nhất $AX = 0$ có số chiều bằng $n - \\operatorname{rank}(A)$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "A và B đúng theo định lý Rouché–Capelli. D đúng theo định lý cấu trúc nghiệm hệ thuần nhất. C sai vì khi $m=n$ và $\\det(A) = 0$, hệ vẫn có thể có vô số nghiệm nếu $\\operatorname{rank}(A) = \\operatorname{rank}(\\overline{A}) < n$.",
+    "topic": "Hệ phương trình tuyến tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Mọi ma trận vuông cấp $n$ có $n$ trị riêng thực phân biệt đều chéo hóa được trên $\\mathbb{R}$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Các véctơ riêng ứng với $n$ trị riêng phân biệt luôn độc lập tuyến tính với nhau, lập thành một cơ sở gồm $n$ véctơ riêng của $\\mathbb{R}^n$, nên ma trận chéo hóa được.",
+    "topic": "Chéo hóa ma trận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho ma trận $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$. Tính giá trị định thức $\\det(A^2 - 5A)$.",
+    "options": [],
+    "correctAnswer": 4,
+    "tolerance": 0,
+    "explanation": "Phương trình đặc trưng của $A$ là $\\lambda^2 - 5\\lambda - 2 = 0$. Theo định lý Cayley–Hamilton, $A^2 - 5A - 2I = 0 \\implies A^2 - 5A = 2I_2$. Suy ra $\\det(A^2 - 5A) = \\det(2I_2) = 2^2 = 4$ (hoặc tính trực tiếp $A^2 - 5A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$).",
+    "topic": "Định lý Cayley-Hamilton",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ánh xạ tuyến tính $f: \\mathbb{R}^2 \\to \\mathbb{R}^2$ xác định bởi $f(x, y) = (2x + y,\\ x - 3y)$. Ma trận của $f$ trong cơ sở $B = \\{u_1 = (1, 2),\\ u_2 = (1, 1)\\}$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\begin{pmatrix} 2 & 1 \\\\ 1 & -3 \\end{pmatrix}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\begin{pmatrix} 9 & 5 \\\\ -13 & -8 \\end{pmatrix}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\begin{pmatrix} -9 & 13 \\\\ -5 & 8 \\end{pmatrix}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\begin{pmatrix} -9 & -5 \\\\ 13 & 8 \\end{pmatrix}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ma trận chuyển từ cơ sở chính tắc sang $B$ là $P = \\begin{pmatrix} 1 & 1 \\\\ 2 & 1 \\end{pmatrix}$, có $P^{-1} = \\begin{pmatrix} -1 & 1 \\\\ 2 & -1 \\end{pmatrix}$. Với $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & -3 \\end{pmatrix}$, ma trận của $f$ trong $B$ là $[f]_B = P^{-1} A P = \\begin{pmatrix} -1 & 1 \\\\ 2 & -1 \\end{pmatrix}\\begin{pmatrix} 4 & 3 \\\\ -5 & -2 \\end{pmatrix} = \\begin{pmatrix} -9 & -5 \\\\ 13 & 8 \\end{pmatrix}$.",
+    "topic": "Ma trận của ánh xạ tuyến tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong $\\mathbb{R}^4$, xét hai không gian con $U = \\operatorname{span}\\{(1, 1, 0, 0),\\ (0, 1, 1, 0),\\ (1, 0, -1, 0)\\}$ và $W = \\operatorname{span}\\{(0, 0, 1, 1),\\ (1, 1, 1, 1)\\}$. Số chiều của không gian giao $\\dim(U \\cap W)$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Nhận xét $(1, 0, -1, 0) = (1, 1, 0, 0) - (0, 1, 1, 0)$ nên $\\dim U = 2$. Hai véctơ sinh của $W$ độc lập tuyến tính nên $\\dim W = 2$. Không gian tổng $U + W$ sinh bởi $(1,1,0,0), (0,1,1,0), (0,0,1,1), (1,1,1,1)$; do $(1,1,1,1) = (1,1,0,0) + (0,0,1,1)$ nên $\\dim(U + W) = 3$. Theo công thức Grassmann: $\\dim(U \\cap W) = \\dim U + \\dim W - \\dim(U + W) = 2 + 2 - 3 = 1$.",
+    "topic": "Không gian con và công thức Grassmann",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng tiêu chuẩn Sylvester tìm tất cả các giá trị thực của tham số $m$ để dạng toàn phương $Q(x_1, x_2, x_3) = x_1^2 + 2x_2^2 + m x_3^2 + 2x_1 x_2 + 4x_2 x_3$ xác định dương.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$m > 2$"
+      },
+      {
+        "key": "B",
+        "text": "$m \\ge 4$"
+      },
+      {
+        "key": "C",
+        "text": "$m > 4$"
+      },
+      {
+        "key": "D",
+        "text": "$m > 0$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ma trận của $Q$ là $A = \\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 2 & 2 \\\\ 0 & 2 & m \\end{pmatrix}$. Các định thức con chính góc trên trái lần lượt là $\\Delta_1 = 1 > 0$, $\\Delta_2 = \\det\\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix} = 1 > 0$, và $\\Delta_3 = \\det(A) = 1(2m - 4) - 1(m - 0) = m - 4$. Theo tiêu chuẩn Sylvester, $Q$ xác định dương khi và chỉ khi $\\Delta_3 > 0 \\iff m > 4$.",
+    "topic": "Dạng toàn phương xác định dấu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ma trận đối xứng thực $A = \\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$. Các trị riêng và độ bội đại số tương ứng của $A$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda = 2$ (bội $3$)"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda = 3$ (bội $1$) và $\\lambda = 1$ (bội $2$)"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda = 4$ (bội $2$) và $\\lambda = 1$ (bội $1$)"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda = 4$ (bội $1$) và $\\lambda = 1$ (bội $2$)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Viết $A = I_3 + J_3$ với $J_3$ là ma trận toàn $1$ có hạng $1$ và tổng mỗi hàng bằng $3$. Do đó $J_3$ có trị riêng $3$ (bội $1$) và $0$ (bội $2$). Cộng thêm $I_3$, ma trận $A$ có các trị riêng $\\lambda = 1 + 3 = 4$ (bội $1$) và $\\lambda = 1 + 0 = 1$ (bội $2$).",
+    "topic": "Chéo hóa trực giao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét tính chéo hóa và tính đồng dạng của ma trận vuông cấp $3$ trên $\\mathbb{R}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi ma trận đối xứng thực đều chéo hóa được bằng một ma trận trực giao."
+      },
+      {
+        "key": "B",
+        "text": "Mọi ma trận cấp $3$ có đa thức đặc trưng $P(\\lambda) = -(\\lambda - 2)^2(\\lambda - 5)$ đều chéo hóa được trên $\\mathbb{R}$."
+      },
+      {
+        "key": "C",
+        "text": "Nếu $A$ có đa thức đặc trưng $P(\\lambda) = -(\\lambda - 2)^2(\\lambda - 5)$ và $\\operatorname{rank}(A - 2I) = 1$ thì $A$ chéo hóa được."
+      },
+      {
+        "key": "D",
+        "text": "Hai ma trận đồng dạng luôn có cùng đa thức đặc trưng, định thức và vết."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "A đúng (định lý phổ cho ma trận đối xứng thực). C đúng vì $\\dim E_2 = 3 - \\operatorname{rank}(A - 2I) = 2$ bằng đúng độ bội đại số của $\\lambda = 2$, nên tổng số chiều các không gian riêng bằng $2 + 1 = 3$. D đúng vì $\\det(P^{-1}AP - \\lambda I) = \\det(A - \\lambda I)$. B sai vì nếu $\\operatorname{rank}(A - 2I) = 2$ thì $A$ không chéo hóa được (ví dụ khối Jordan).",
+    "topic": "Chéo hóa và ma trận đồng dạng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho $f: V \\to V$ là một toán tử tuyến tính trên không gian véctơ hữu hạn chiều $V$ thỏa mãn $f^2 = f$ (toán tử chiếu). Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nếu $\\lambda$ là một trị riêng của $f$ thì $\\lambda \\in \\{0, 1\\}$."
+      },
+      {
+        "key": "B",
+        "text": "$V = \\operatorname{Ker} f \\oplus \\operatorname{Im} f$."
+      },
+      {
+        "key": "C",
+        "text": "Nếu $f \\ne 0$ thì $f$ chắc chắn khả nghịch."
+      },
+      {
+        "key": "D",
+        "text": "$\\operatorname{Im} f = \\{v \\in V : f(v) = v\\}$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Nếu $f(v) = \\lambda v$ ($v \\ne 0$) thì $f^2(v) = \\lambda^2 v = \\lambda v \\implies \\lambda \\in \\{0, 1\\}$ (A đúng). Mọi $v \\in V$ đều phân tích duy nhất dưới dạng $v = (v - f(v)) + f(v)$ với $v - f(v) \\in \\operatorname{Ker} f$ và $f(v) \\in \\operatorname{Im} f$ (B đúng). Hơn nữa $w \\in \\operatorname{Im} f \\iff w = f(u) \\implies f(w) = f^2(u) = f(u) = w$ (D đúng). C sai vì phép chiếu khác ánh xạ đồng nhất luôn có $\\operatorname{Ker} f \\ne \\{0\\}$.",
+    "topic": "Toán tử tuyến tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Hai véctơ riêng ứng với hai trị riêng phân biệt của một ma trận vuông bất kỳ luôn trực giao với nhau theo tích vô hướng chính tắc.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Hai véctơ riêng ứng với hai trị riêng phân biệt của một ma trận bất kỳ chỉ chắc chắn độc lập tuyến tính với nhau; tính chất trực giao nói chung chỉ đúng khi ma trận là đối xứng thực (hoặc ma trận chuẩn tắc).",
+    "topic": "Tính chất véctơ riêng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Tính định thức cấp $4$: $D = \\det\\begin{pmatrix} 2 & 1 & 1 & 1 \\\\ 1 & 2 & 1 & 1 \\\\ 1 & 1 & 2 & 1 \\\\ 1 & 1 & 1 & 2 \\end{pmatrix}$.",
+    "options": [],
+    "correctAnswer": 5,
+    "tolerance": 0,
+    "explanation": "Cộng các hàng $2, 3, 4$ vào hàng $1$ được hàng $1$ gồm toàn số $5$; đưa $5$ ra ngoài còn hàng $1$ là $(1, 1, 1, 1)$, rồi lấy các hàng $2, 3, 4$ trừ đi hàng $1$ thu được ma trận tam giác trên có đường chéo $(1, 1, 1, 1)$. Vậy $D = 5 \\cdot 1^3 = 5$.",
+    "topic": "Định thức cấp cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Trên không gian đa thức bậc không quá $2$, $\\mathcal{P}_2[x]$, xét toán tử tuyến tính $T$ định nghĩa bởi $T(p)(x) = (x + 1)p'(x) - 2p(x)$. Tập hợp tất cả các trị riêng của $T$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\{-2, -1, 0\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\{-2, 0, 2\\}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\{-1, 0, 1\\}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\{0, 1, 2\\}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Chọn cơ sở chính tắc $E = \\{1, x, x^2\\}$ của $\\mathcal{P}_2[x]$. Tính $T(1) = -2$, $T(x) = (x+1)\\cdot 1 - 2x = 1 - x$, $T(x^2) = (x+1)(2x) - 2x^2 = 2x$. Ma trận của $T$ trong $E$ là $\\begin{pmatrix} -2 & 1 & 0 \\\\ 0 & -1 & 2 \\\\ 0 & 0 & 0 \\end{pmatrix}$, là ma trận tam giác trên nên các trị riêng chính là các phần tử trên đường chéo: $\\{-2, -1, 0\\}$.",
+    "topic": "Toán tử tuyến tính trên không gian đa thức",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ma trận $A = \\begin{pmatrix} 4 & -2 \\\\ 1 & 1 \\end{pmatrix}$. Với $n \\in \\mathbb{N}^*$, phần tử ở hàng $1$, cột $1$ của ma trận lũy thừa $A^n$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\cdot 3^n + 2^n$"
+      },
+      {
+        "key": "B",
+        "text": "$3^n + 2^n$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\cdot 3^n - 2^n$"
+      },
+      {
+        "key": "D",
+        "text": "$3^{n+1} - 2^{n+1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đa thức đặc trưng $\\lambda^2 - 5\\lambda + 6 = 0$ cho hai trị riêng $\\lambda_1 = 3,\\ \\lambda_2 = 2$. Phân tích $A^n = \\alpha_n A + \\beta_n I$ (nhờ đa thức dư khi chia $\\lambda^n$ cho $(\\lambda-3)(\\lambda-2)$): $3^n = 3\\alpha_n + \\beta_n$ và $2^n = 2\\alpha_n + \\beta_n$, suy ra $\\alpha_n = 3^n - 2^n$ và $\\beta_n = 3\\cdot 2^n - 2\\cdot 3^n$. Do đó $(A^n)_{11} = 4\\alpha_n + \\beta_n = 2\\cdot 3^n - 2^n$.",
+    "topic": "Lũy thừa ma trận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian Euclide $\\mathbb{R}^4$ với tích vô hướng chính tắc, cho không gian con $W = \\operatorname{span}\\{u_1 = (1, 1, 1, 1),\\ u_2 = (1, -1, 1, -1)\\}$. Hình chiếu trực giao của véctơ $v = (2, 0, 4, 2)$ lên $W$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(2, 1, 2, 1)$"
+      },
+      {
+        "key": "B",
+        "text": "$(3, 1, 3, 1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(3, -1, 3, -1)$"
+      },
+      {
+        "key": "D",
+        "text": "$(1, 1, 1, 1)$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kiểm tra $\\langle u_1, u_2 \\rangle = 1 - 1 + 1 - 1 = 0$, nên $\\{u_1, u_2\\}$ là cơ sở trực giao của $W$ với $\\|u_1\\|^2 = \\|u_2\\|^2 = 4$. Hình chiếu trực giao của $v$ lên $W$ là $\\operatorname{proj}_W v = \\frac{\\langle v, u_1 \\rangle}{\\|u_1\\|^2}u_1 + \\frac{\\langle v, u_2 \\rangle}{\\|u_2\\|^2}u_2 = \\frac{8}{4}(1,1,1,1) + \\frac{4}{4}(1,-1,1,-1) = (3, 1, 3, 1)$.",
+    "topic": "Không gian Euclide và hình chiếu trực giao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xác định cặp chỉ số quán tính dương và âm $(p, q)$ của dạng toàn phương $Q(x_1, x_2, x_3) = 2x_1 x_2 + 2x_2 x_3 + 2x_3 x_1$ trên $\\mathbb{R}^3$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(2, 1)$"
+      },
+      {
+        "key": "B",
+        "text": "$(1, 1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(3, 0)$"
+      },
+      {
+        "key": "D",
+        "text": "$(1, 2)$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ma trận của $Q$ là $A = \\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix} = J_3 - I_3$. Vì $J_3$ có trị riêng $3$ (bội $1$) và $0$ (bội $2$), nên $A$ có trị riêng $\\lambda = 2$ (bội $1$) và $\\lambda = -1$ (bội $2$). Theo luật quán tính Sylvester, số bình phương dương là $p = 1$ và số bình phương âm là $q = 2$.",
+    "topic": "Luật quán tính Sylvester",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho $A, B \\in M_n(\\mathbb{R})$ là hai ma trận vuông thực cấp $n$. Những khẳng định nào sau đây **luôn đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\operatorname{rank}(AB) \\le \\min\\{\\operatorname{rank}(A),\\ \\operatorname{rank}(B)\\}$."
+      },
+      {
+        "key": "B",
+        "text": "$\\operatorname{rank}(A + B) \\le \\operatorname{rank}(A) + \\operatorname{rank}(B)$."
+      },
+      {
+        "key": "C",
+        "text": "Nếu $A^2 = 0$ thì ma trận $I_n + A$ luôn khả nghịch."
+      },
+      {
+        "key": "D",
+        "text": "Nếu $AB = 0$ thì bắt buộc $BA = 0$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A và B là hai bất đẳng thức chuẩn về hạng của tích và tổng ma trận. C đúng vì $(I_n + A)(I_n - A) = I_n - A^2 = I_n$, nên $(I_n + A)^{-1} = I_n - A$. D sai, ví dụ $A = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix},\\ B = \\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix}$ cho $AB = 0$ nhưng $BA = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix} \\ne 0$.",
+    "topic": "Hạng và cấu trúc đại số ma trận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu $A \\in M_n(\\mathbb{R})$ là một ma trận thực phản đối xứng ($A^T = -A$) với cấp $n$ là số nguyên dương lẻ thì $\\det(A) = 0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Ta có $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^n \\det(A)$. Vì $n$ lẻ nên $(-1)^n = -1$, suy ra $\\det(A) = -\\det(A) \\implies \\det(A) = 0$.",
+    "topic": "Định thức ma trận đặc biệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong một không gian véctơ hữu hạn chiều $V$, nếu $U_1, U_2, W$ là các không gian con thỏa mãn $U_1 \\oplus W = V$ và $U_2 \\oplus W = V$ thì bắt buộc $U_1 = U_2$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Phần bù trực tiếp của một không gian con nói chung không duy nhất (chỉ có phần bù trực giao trong không gian Euclide mới duy nhất). Ví dụ trong $\\mathbb{R}^2$, chọn $W = \\operatorname{span}\\{(1, 0)\\}$, thì cả $U_1 = \\operatorname{span}\\{(0, 1)\\}$ và $U_2 = \\operatorname{span}\\{(1, 1)\\}$ đều thỏa mãn $U_i \\oplus W = \\mathbb{R}^2$ dù $U_1 \\ne U_2$.",
+    "topic": "Tổng trực tiếp không gian con",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Cho ma trận đối xứng thực $A = \\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 3 & 0 \\\\ 2 & 0 & 1 \\end{pmatrix}$. Tìm giá trị lớn nhất của dạng toàn phương $Q(x) = x^T A x$ trên mặt cầu đơn vị $\\{x \\in \\mathbb{R}^3 : x_1^2 + x_2^2 + x_3^2 = 1\\}$.",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Theo định lý Rayleigh–Ritz, giá trị lớn nhất của $x^T A x$ khi $\\|x\\|_2 = 1$ đúng bằng trị riêng lớn nhất $\\lambda_{\\max}(A)$ của ma trận đối xứng thực $A$. Giải $\\det(A - \\lambda I) = (3 - \\lambda)[(1 - \\lambda)^2 - 4] = (3 - \\lambda)^2(-1 - \\lambda) = 0$ được các trị riêng $\\lambda = 3$ (bội $2$) và $\\lambda = -1$. Vậy $\\max Q(x) = 3$.",
+    "topic": "Cực trị dạng toàn phương (Rayleigh-Ritz)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

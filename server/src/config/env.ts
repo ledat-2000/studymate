@@ -1,0 +1,32 @@
+import dotenv from 'dotenv';
+import path from 'node:path';
+import { z } from 'zod';
+
+// Tải biến môi trường từ thư mục gốc monorepo (.env) hoặc thư mục hiện tại
+dotenv.config({ path: path.resolve(process.cwd(), '../.env') });
+dotenv.config({ path: path.resolve(process.cwd(), '.env') });
+
+const envSchema = z.object({
+  NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
+  DATABASE_URL: z.string().min(1, 'Thiếu biến môi trường DATABASE_URL'),
+  JWT_SECRET: z.string().min(16, 'JWT_SECRET phải có ít nhất 16 ký tự'),
+  CLIENT_URL: z.string().default('http://localhost:5173'),
+  SERVER_PORT: z.coerce.number().int().positive().default(4000),
+  ADMIN_EMAIL: z.string().email().default('admin@studymate.vn'),
+  ADMIN_PASSWORD: z.string().min(8).default('Admin@StudyMate2026'),
+  SMTP_HOST: z.string().optional().default(''),
+  SMTP_PORT: z.coerce.number().int().positive().default(587),
+  SMTP_USER: z.string().optional().default(''),
+  SMTP_PASS: z.string().optional().default(''),
+  MAIL_FROM: z.string().default('StudyMate <no-reply@studymate.vn>'),
+  GROUP_WAIT_SECONDS: z.coerce.number().int().positive().default(60),
+});
+
+const parsed = envSchema.safeParse(process.env);
+
+if (!parsed.success) {
+  console.error('❌ Lỗi cấu hình biến môi trường (.env):', parsed.error.flatten().fieldErrors);
+  process.exit(1);
+}
+
+export const env = parsed.data;

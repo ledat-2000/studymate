@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong tiếng Trung phổ thông (Mức HSK 1), khi hai âm tiết cùng mang thanh 3 đi liền nhau như trong lời chào \"你好 (nǐ hǎo)\", quy tắc biến điệu chuẩn xác là gì?",
+    "options": [
+      { "key": "A", "text": "Âm tiết thứ nhất đọc chuyển thành thanh 2 (ní hǎo), âm tiết thứ hai giữ nguyên thanh 3" },
+      { "key": "B", "text": "Cả hai âm tiết đều đọc chuyển thành thanh 1 (nī hāo)" },
+      { "key": "C", "text": "Âm tiết thứ nhất giữ nguyên thanh 3, âm tiết thứ hai đọc thành thanh 4 (nǐ hào)" },
+      { "key": "D", "text": "Cả hai âm tiết đều đọc nhẹ thành khinh thanh (ni hao)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Theo quy tắc biến điệu thanh 3 trong tiếng Trung: khi hai âm tiết thanh 3 đứng cạnh nhau, âm tiết đầu tiên được đọc chuyển thành thanh 2 (âm đi lên), âm tiết thứ hai giữ nguyên thanh 3 (chỉ thay đổi khi phát âm, chữ viết Pinyin vẫn ghi thanh 3 gốc là nǐ hǎo).",
+    "topic": "Ngữ âm HSK1 – Thanh điệu & Pinyin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Câu tiếng Trung nào sau đây có nghĩa là \"Tôi là học sinh\"?",
+    "options": [
+      { "key": "A", "text": "我是老师。(Wǒ shì lǎoshī.)" },
+      { "key": "B", "text": "我是学生。(Wǒ shì xuésheng.)" },
+      { "key": "C", "text": "他是医生。(Tā shì yīshēng.)" },
+      { "key": "D", "text": "我在学校。(Wǒ zài xuéxiào.)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"我 (wǒ)\" là tôi, \"是 (shì)\" là (thì, là), \"学生 (xuésheng)\" là học sinh/sinh viên. Các câu còn lại: A (Tôi là giáo viên), C (Anh ấy là bác sĩ), D (Tôi đang ở trường học).",
+    "topic": "Từ vựng & Mẫu câu HSK1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn lượng từ (量词) thích hợp điền vào chỗ trống:\n\"我有一______汉语书。(Wǒ yǒu yì ______ Hànyǔ shū. – Tôi có một quyển sách tiếng Trung.)\"",
+    "options": [
+      { "key": "A", "text": "个 (gè)" },
+      { "key": "B", "text": "本 (běn)" },
+      { "key": "C", "text": "杯 (bēi)" },
+      { "key": "D", "text": "口 (kǒu)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"本 (běn)\" là lượng từ chuyên dùng cho sách vở, từ điển, tạp chí (一本汉语书 = một quyển sách tiếng Trung). \"个 (gè)\" là lượng từ chung nhưng không chuẩn bằng \"本\" cho sách; \"杯 (bēi)\" dùng cho cốc/ly nước; \"口 (kǒu)\" dùng đếm số người trong gia đình.",
+    "topic": "Ngữ pháp HSK1 – Lượng từ cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đại từ nghi vấn thích hợp để hỏi giá tiền trong câu sau:\n\"请问，这个苹果______钱？(Qǐngwèn, zhège píngguǒ ______ qián? – Xin hỏi, quả táo này bao nhiêu tiền?)\"",
+    "options": [
+      { "key": "A", "text": "几 (jǐ)" },
+      { "key": "B", "text": "多少 (duōshao)" },
+      { "key": "C", "text": "什么 (shénme)" },
+      { "key": "D", "text": "哪儿 (nǎr)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"多少钱？(duōshao qián?)\" là mẫu câu cố định dùng để hỏi giá cả (bao nhiêu tiền). \"几 (jǐ)\" hỏi số lượng nhỏ dưới 10; \"什么 (shénme)\" hỏi cái gì; \"哪儿 (nǎr)\" hỏi ở đâu.",
+    "topic": "Hội thoại giao tiếp HSK1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong giao tiếp cơ bản, khi người đối diện nói \"谢谢你！(Xièxie nǐ! – Cảm ơn bạn!)\", câu đáp lại lịch sự và tự nhiên nhất là gì?",
+    "options": [
+      { "key": "A", "text": "对不起。(Duìbuqǐ.)" },
+      { "key": "B", "text": "不客气。(Bú kèqi.)" },
+      { "key": "C", "text": "再见。(Zàijiàn.)" },
+      { "key": "D", "text": "没关系。(Méi guānxi.)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"不客气 (bú kèqi)\" nghĩa là \"Không có gì / Đừng khách sáo\", dùng để đáp lại lời cảm ơn. Lưu ý: \"没关系 (méi guānxi – không sao đâu)\" dùng để đáp lại lời xin lỗi \"对不起 (duìbuqǐ)\".",
+    "topic": "Hội thoại giao tiếp HSK1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các cặp chữ Hán – phiên âm Pinyin – nghĩa tiếng Việt ĐÚNG ở trình độ HSK 1:",
+    "options": [
+      { "key": "A", "text": "水 (shuǐ) – nước" },
+      { "key": "B", "text": "喝茶 (hē chá) – uống trà" },
+      { "key": "C", "text": "吃饭 (chī fàn) – ăn cơm" },
+      { "key": "D", "text": "睡觉 (shuìjiào) – đọc sách" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "水 (shuǐ) là nước, 喝茶 (hē chá) là uống trà, 吃饭 (chī fàn) là ăn cơm đều chính xác. Riêng 睡觉 (shuìjiào) có nghĩa là đi ngủ (đọc sách phải là 看书 kàn shū).",
+    "topic": "Chữ Hán & Từ vựng HSK1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các cụm danh từ kết hợp ĐÚNG lượng từ (量词) trong tiếng Trung:",
+    "options": [
+      { "key": "A", "text": "一个人 (yí gè rén) – một người" },
+      { "key": "B", "text": "一杯咖啡 (yì bēi kāfēi) – một cốc cà phê" },
+      { "key": "C", "text": "一只猫 (yì zhī māo) – một con mèo" },
+      { "key": "D", "text": "一本电脑 (yì běn diànnǎo) – một chiếc máy tính" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Lượng từ 个 dùng cho người (一个人), 杯 dùng cho đồ uống đựng trong cốc (一杯咖啡), 只 dùng cho nhiều loài động vật nhỏ như mèo, chim (一只猫). Phương án D sai vì máy tính (电脑) dùng lượng từ 台 (一台电脑), không dùng 本.",
+    "topic": "Ngữ pháp HSK1 – Lượng từ cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong quy tắc viết phiên âm Pinyin chuẩn, khi hai nguyên âm \"u\" và \"i\" ghép liền nhau thành \"ui\" (như trong 水 shuǐ) hoặc \"iu\" (như trong 六 liù), dấu thanh điệu luôn được đánh lên chữ cái nguyên âm đứng SAU cùng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Theo quy tắc đánh dấu thanh điệu Pinyin chuẩn: thứ tự ưu tiên là a > o > e > i/u > ü; riêng hai cặp \"iu\" và \"ui\" (i và u đứng cạnh nhau), thanh điệu luôn đặt trên chữ cái phía sau (shuǐ, liù).",
+    "topic": "Ngữ âm HSK1 – Thanh điệu & Pinyin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu tiếng Trung diễn đạt đúng ngữ pháp (HSK 2) với ý nghĩa \"Tôi đã từng đi Bắc Kinh rồi\":",
+    "options": [
+      { "key": "A", "text": "我去过北京。(Wǒ qù guo Běijīng.)" },
+      { "key": "B", "text": "我过北京去。(Wǒ guo Běijīng qù.)" },
+      { "key": "C", "text": "我正在去北京。(Wǒ zhèngzài qù Běijīng.)" },
+      { "key": "D", "text": "我要去北京了。(Wǒ yào qù Běijīng le.)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trợ từ động thái \"过 (guo)\" đứng ngay sau động từ chính (V + 过 + O) để biểu thị chủ ngữ từng có trải nghiệm làm việc gì đó trong quá khứ.",
+    "topic": "Ngữ pháp HSK2 – Trợ từ động thái 过",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Câu nào sau đây diễn đạt ĐÚNG ngữ pháp cho ý phủ định hành động trong quá khứ: \"Hôm qua tôi không mua quyển sách đó\"?",
+    "options": [
+      { "key": "A", "text": "昨天我不买了那本书。(Zuótiān wǒ bù mǎi le nà běn shū.)" },
+      { "key": "B", "text": "昨天我没买那本书。(Zuótiān wǒ méi mǎi nà běn shū.)" },
+      { "key": "C", "text": "昨天我没买了那本书。(Zuótiān wǒ méi mǎi le nà běn shū.)" },
+      { "key": "D", "text": "昨天我买了不那本书。(Zuótiān wǒ mǎi le bù nà běn shū.)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khi phủ định một hành động đã không xảy ra trong quá khứ, phải dùng phó từ phủ định \"没 / 没有 (méi / méiyǒu)\" trước động từ và BẮT BUỘC bỏ trợ từ \"了 (le)\" sau động từ. Không dùng \"不\" và không giữ \"了\" cùng \"没\".",
+    "topic": "Ngữ pháp HSK2 – Trợ từ 了 & Thể phủ định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn lượng từ phù hợp điền vào chỗ trống:\n\"妈妈给我买了一______新衣服。(Māma gěi wǒ mǎi le yí ______ xīn yīfu. – Mẹ mua cho tôi một bộ/chiếc quần áo mới.)\"",
+    "options": [
+      { "key": "A", "text": "件 (jiàn)" },
+      { "key": "B", "text": "张 (zhāng)" },
+      { "key": "C", "text": "双 (shuāng)" },
+      { "key": "D", "text": "辆 (liàng)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"件 (jiàn)\" là lượng từ chuẩn dùng cho quần áo/áo khoác (一件衣服), cũng như sự việc (一件事). \"张\" dùng cho vật phẳng như bàn, vé, ảnh; \"双\" dùng cho vật đi theo đôi như giày, đũa; \"辆\" dùng cho xe cộ.",
+    "topic": "Ngữ pháp HSK2 – Lượng từ chuyên biệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu so sánh chữ 比 (bǐ) đúng ngữ pháp có nghĩa \"Hôm nay nóng hơn hôm qua nhiều\":",
+    "options": [
+      { "key": "A", "text": "今天比昨天很热。(Jīntiān bǐ zuótiān hěn rè.)" },
+      { "key": "B", "text": "今天比昨天热得多。(Jīntiān bǐ zuótiān rè de duō.)" },
+      { "key": "C", "text": "今天很比昨天热。(Jīntiān hěn bǐ zuótiān rè.)" },
+      { "key": "D", "text": "今天热比昨天。(Jīntiān rè bǐ zuótiān.)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trong câu so sánh hơn \"A 比 B + Tính từ\", KHÔNG được thêm phó từ chỉ mức độ như \"很 (hěn)\", \"非常 (fēicháng)\" vào trước tính từ. Muốn nhấn mạnh mức độ chênh lệch nhiều, ta thêm \"得多 (de duō)\" hoặc \"多了 (duō le)\" ở phía sau tính từ.",
+    "topic": "Ngữ pháp HSK2 – Câu so sánh 比",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ nối thích hợp để hoàn thành câu hỏi lựa chọn sau:\n\"你喜欢喝咖啡______喝茶？(Nǐ xǐhuan hē kāfēi ______ hē chá? – Bạn thích uống cà phê hay uống trà?)\"",
+    "options": [
+      { "key": "A", "text": "还是 (háishi)" },
+      { "key": "B", "text": "或者 (huòzhě)" },
+      { "key": "C", "text": "但是 (dànshì)" },
+      { "key": "D", "text": "因为 (yīnwèi)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"还是 (háishi)\" dùng để nối các lựa chọn trong câu HỎI (nghi vấn), còn \"或者 (huòzhě)\" mang nghĩa \"hoặc là\" nhưng chỉ dùng trong câu trần thuật.",
+    "topic": "Ngữ pháp HSK2 – Câu hỏi lựa chọn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu tiếng Trung ĐÚNG ngữ pháp và tự nhiên ở trình độ HSK 2:",
+    "options": [
+      { "key": "A", "text": "现在几点了？(Xiànzài jǐ diǎn le? – Bây giờ mấy giờ rồi?)" },
+      { "key": "B", "text": "我是坐公共汽车来学校的。(Wǒ shì zuò gōnggòng qìchē lái xuéxiào de.)" },
+      { "key": "C", "text": "房间里有人正在看电视。(Fángjiān lǐ yǒu rén zhèngzài kàn diànshì.)" },
+      { "key": "D", "text": "我每天早上六点半了起床。(Wǒ měitiān zǎoshang liù diǎn bàn le qǐchuáng.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A hỏi giờ chuẩn; câu B dùng đúng cấu trúc \"是...的\" nhấn mạnh phương tiện đi lại đã thực hiện; câu C dùng đúng \"正在 + V\" chỉ hành động đang diễn ra. Câu D sai vì thói quen hằng ngày (每天) không đặt trợ từ \"了\" sau mốc thời gian.",
+    "topic": "Hội thoại & Ngữ pháp HSK2",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong tiếng Trung, trợ từ động thái \"着 (zhe)\" đặt ngay sau động từ (ví dụ: \"门开着\" – cửa đang mở, \"他穿着红衣服\" – anh ấy đang mặc áo đỏ) dùng để diễn tả một trạng thái đang duy trì, tiếp diễn.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Cấu trúc \"Động từ + 着\" biểu thị sự tồn tại hoặc duy trì liên tục của một trạng thái sau khi hành động đã diễn ra.",
+    "topic": "Ngữ pháp HSK2 – Trợ từ 着",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong câu trần thuật khẳng định thông thường (không phải câu hỏi), ta dùng \"还是 (háishi)\" để nối hai khả năng lựa chọn, còn \"或者 (huòzhě)\" chỉ dùng trong câu nghi vấn.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai vì đã đảo ngược cách dùng: trong câu trần thuật (ví dụ: \"周六我去爬山或者看电影\"), ta dùng \"或者 (huòzhě)\"; còn trong câu hỏi lựa chọn (\"你喝茶还是喝咖啡？\"), ta mới dùng \"还是 (háishi)\".",
+    "topic": "Ngữ pháp HSK2 – Liên từ 还是 và 或者",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu chữ 把 (bǎ) có trật tự ngữ pháp ĐÚNG chuẩn (HSK 3) mang nghĩa \"Xin hãy cất hộ chiếu vào trong túi\":",
+    "options": [
+      { "key": "A", "text": "请把护照放进包里。(Qǐng bǎ hùzhào fàng jìn bāo lǐ.)" },
+      { "key": "B", "text": "请放把护照进包里。(Qǐng fàng bǎ hùzhào jìn bāo lǐ.)" },
+      { "key": "C", "text": "请护照把放进包里。(Qǐng hùzhào bǎ fàng jìn bāo lǐ.)" },
+      { "key": "D", "text": "请把放进包里护照。(Qǐng bǎ fàng jìn bāo lǐ hùzhào.)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc chuẩn của câu chữ 把: (Chủ ngữ) + 把 + Tân ngữ xác định + Động từ + Thành phần khác (bổ ngữ kết quả/xu hướng/địa điểm). Do đó \"请把护照放进包里\" là đáp án chính xác duy nhất.",
+    "topic": "Ngữ pháp HSK3 – Câu chữ 把",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu bị động chữ 被 (bèi) đúng ngữ pháp mang nghĩa \"Chiếc cốc của tôi bị em trai làm vỡ rồi\":",
+    "options": [
+      { "key": "A", "text": "我的杯子被弟弟打碎了。(Wǒ de bēizi bèi dìdi dǎsuì le.)" },
+      { "key": "B", "text": "弟弟被我的杯子打碎了。(Dìdi bèi wǒ de bēizi dǎsuì le.)" },
+      { "key": "C", "text": "我的杯子把弟弟打碎了。(Wǒ de bēizi bǎ dìdi dǎsuì le.)" },
+      { "key": "D", "text": "被我的杯子弟弟打碎了。(Bèi wǒ de bēizi dìdi dǎsuì le.)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Công thức câu chữ 被: Đối tượng chịu tác động (我的杯子) + 被 + Tác nhân gây ra (弟弟) + Động từ + Thành phần khác (打碎了). Các phương án khác đảo lộn chủ thể gây ra và đối tượng bị tác động hoặc nhầm sang chữ 把.",
+    "topic": "Ngữ pháp HSK3 – Câu bị động 被",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu có vị trí bổ ngữ kết quả và dạng phủ định ĐÚNG mang nghĩa \"Hôm nay tôi vẫn chưa làm xong bài tập về nhà\":",
+    "options": [
+      { "key": "A", "text": "我今天还没做完作业。(Wǒ jīntiān hái méi zuò wán zuòyè.)" },
+      { "key": "B", "text": "我今天还没完做作业。(Wǒ jīntiān hái méi wán zuò zuòyè.)" },
+      { "key": "C", "text": "我今天不做了完作业。(Wǒ jīntiān bù zuò le wán zuòyè.)" },
+      { "key": "D", "text": "我今天做不完了作业。(Wǒ jīntiān zuò bù wán le zuòyè.)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bổ ngữ kết quả (完 – xong) luôn gắn liền ngay sau động từ chính (做完), và khi phủ định chưa hoàn thành thì đặt \"还没 (hái méi)\" phía trước cụm động-bổ, đồng thời tân ngữ (作业) đặt sau cùng.",
+    "topic": "Ngữ pháp HSK3 – Bổ ngữ kết quả",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cặp từ kết nối phù hợp điền vào câu (HSK 3):\n\"雨______下______大，我们打车回家吧。(Yǔ ______ xià ______ dà, wǒmen dǎchē huí jiā ba. – Mưa rơi càng lúc càng to, chúng ta bắt taxi về nhà thôi.)\"",
+    "options": [
+      { "key": "A", "text": "越 ... 越 ... (yuè ... yuè ...)" },
+      { "key": "B", "text": "虽然 ... 但是 ... (suīrán ... dànshì ...)" },
+      { "key": "C", "text": "一边 ... 一边 ... (yìbiān ... yìbiān ...)" },
+      { "key": "D", "text": "先 ... 然后 ... (xiān ... ránhòu ...)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc \"越 A 越 B\" diễn tả sự biến đổi tăng tiến theo mức độ (\"càng... càng...\"). Cụm \"雨越下越大\" nghĩa là mưa rơi càng lúc càng lớn.",
+    "topic": "Ngữ pháp HSK3 – Cấu trúc 越...越...",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn hội thoại sau (Trình độ HSK 3) và chọn đáp án đúng:\n小王：\"听说你下个月要去上海工作了，是真的吗？\"\n小李：\"是的，我已经把北京的房子退了，下周就开始收拾行李。\"\n小王：\"那太好了！除了工作以外，你还可以多去上海的朋友家玩儿。\"\nTheo đoạn hội thoại, thông tin nào ĐÚNG về Tiểu Lý (小李)?",
+    "options": [
+      { "key": "A", "text": "Tiểu Lý đã trả nhà thuê ở Bắc Kinh và tuần sau bắt đầu thu dọn hành lý để tháng tới đi Thượng Hải làm việc." },
+      { "key": "B", "text": "Tiểu Lý dự định tiếp tục ở lại Bắc Kinh thêm một năm nữa." },
+      { "key": "C", "text": "Tiểu Lý không quen biết người bạn nào ở Thượng Hải." },
+      { "key": "D", "text": "Tiểu Vương chuẩn bị chuyển cùng Tiểu Lý đến Thượng Hải làm việc." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tiểu Lý xác nhận tháng sau đi Thượng Hải làm việc (下个月要去上海工作了), đã trả nhà ở Bắc Kinh (把北京的房子退了) và tuần sau bắt đầu dọn hành lý (下周就开始收拾行李). Người chuyển đi là Tiểu Lý, không phải Tiểu Vương.",
+    "topic": "Đọc hiểu hội thoại HSK3",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu chữ 把 (bǎ) viết ĐÚNG quy tắc ngữ pháp tiếng Trung trình độ HSK 3:",
+    "options": [
+      { "key": "A", "text": "我把今天的报纸看完了。(Tôi đã đọc xong tờ báo hôm nay rồi.)" },
+      { "key": "B", "text": "别把手机忘在教室里！(Đừng để quên điện thoại trong phòng học!)" },
+      { "key": "C", "text": "他把咖啡喝。(Anh ấy uống cà phê.)" },
+      { "key": "D", "text": "你把空调打开吧。(Bạn bật điều hòa lên đi.)" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Trong câu chữ 把, động từ chính KHÔNG được đứng trơ trọi một mình mà phải kèm thành phần khác phía sau (như bổ ngữ kết quả 完, cụm giới từ 在教室里, hoặc 打开 kết hợp trợ từ 吧). Do đó A, B, D đúng, còn C (他把咖啡喝) sai ngữ pháp vì động từ \"喝\" thiếu thành phần theo sau.",
+    "topic": "Ngữ pháp HSK3 – Câu chữ 把",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng ĐÚNG bổ ngữ kết quả hoặc bổ ngữ khả năng/xu hướng ở trình độ HSK 3:",
+    "options": [
+      { "key": "A", "text": "黑板上的汉字太小了，我看不清楚。(Chữ Hán trên bảng nhỏ quá, tôi nhìn không rõ.)" },
+      { "key": "B", "text": "他刚从图书馆走出来。(Anh ấy vừa từ thư viện đi ra.)" },
+      { "key": "C", "text": "老师说的话我都听懂了。(Những lời thầy nói tôi đều nghe hiểu rồi.)" },
+      { "key": "D", "text": "我把书了借给同桌。(Tôi đã cho bạn cùng bàn mượn sách.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A dùng đúng bổ ngữ khả năng phủ định \"看不清楚\" (V + 不 + bổ ngữ); câu B dùng đúng bổ ngữ xu hướng kép \"走出来\"; câu C dùng đúng bổ ngữ kết quả \"听懂了\". Câu D sai vị trí trợ từ \"了\" (phải đặt sau động từ \"借给\", tức \"借给同桌了\").",
+    "topic": "Ngữ pháp HSK3 – Các loại bổ ngữ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong câu chữ 把 (bǎ), các phó từ phủ định (như 没, 不, 别) hoặc động từ năng nguyện (như 想, 应该, 可以) phải đặt ở phía TRƯỚC chữ 把 chứ không đặt sau chữ 把.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Ví dụ chuẩn: \"他没把作业做完\" (không nói \"他把作业没做完\") hoặc \"你应该把房间打扫干净\" (không nói \"你把房间应该打扫干净\").",
+    "topic": "Ngữ pháp HSK3 – Câu chữ 把",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Phân biệt hai từ dễ nhầm trình độ HSK 4 là \"刚 (gāng)\" và \"刚才 (gāngcái)\". Câu nào sau đây sử dụng ĐÚNG ngữ pháp?",
+    "options": [
+      { "key": "A", "text": "他刚到机场，还没拿到行李。(Anh ấy vừa mới đến sân bay, vẫn chưa lấy được hành lý.)" },
+      { "key": "B", "text": "他到机场刚了。(Anh ấy đến sân bay vừa mới rồi.)" },
+      { "key": "C", "text": "刚才的问题我不刚明白。(Câu hỏi vừa nãy tôi không vừa mới hiểu.)" },
+      { "key": "D", "text": "他刚才了来办公室。(Anh ấy vừa nãy đến văn phòng.)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"刚 (gāng)\" là phó từ chỉ thời gian, chỉ đứng trực tiếp trước động từ (hoặc cụm động từ), có thể kết hợp với \"还没\" phía sau nhưng không đứng sau \"不\" và không mang \"了\" trực tiếp. \"刚才 (gāngcái)\" là danh từ chỉ thời gian nên không kết hợp trực tiếp với \"了\" như ở D.",
+    "topic": "Từ vựng & Ngữ pháp HSK4 – Từ dễ nhầm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cặp liên từ phù hợp nhất với quan hệ suy luận trong câu (HSK 4):\n\"______大家已经决定周六去爬山，那我们______提前准备好水和运动鞋吧。(Vì mọi người đã quyết định thứ Bảy đi leo núi rồi, vậy chúng ta chuẩn bị trước nước và giày thể thao đi.)\"",
+    "options": [
+      { "key": "A", "text": "既然 ... 就 ... (jìrán ... jiù ...)" },
+      { "key": "B", "text": "尽管 ... 但是 ... (jǐnguǎn ... dànshì ...)" },
+      { "key": "C", "text": "即使 ... 也 ... (jíshǐ ... yě ...)" },
+      { "key": "D", "text": "除非 ... 才 ... (chúfēi ... cái ...)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc \"既然..., 就...\" dùng khi vế trước đưa ra một tiền đề, sự thật đã xác định hoặc đã biết rõ (mọi người đã chốt đi leo núi), và vế sau rút ra đề nghị hoặc kết luận hợp lý (vậy thì chuẩn bị đồ trước).",
+    "topic": "Ngữ pháp HSK4 – Câu phức liên từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ đúng điền vào chỗ trống dựa trên ngữ cảnh phát hiện ra sự thật mới (HSK 4):\n\"我一直以为他是上海人，聊了半天才知道他______是越南人！(Tôi cứ luôn tưởng anh ấy là người Thượng Hải, nói chuyện hồi lâu mới biết anh ấy hóa ra là người Việt Nam!)\"",
+    "options": [
+      { "key": "A", "text": "原来 (yuánlái)" },
+      { "key": "B", "text": "本来 (běnlái)" },
+      { "key": "C", "text": "专门 (zhuānmén)" },
+      { "key": "D", "text": "稍微 (shāowēi)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cả \"原来\" và \"本来\" đều có nghĩa \"vốn dĩ\", nhưng \"原来\" chuyên dùng khi người nói vừa mới phát hiện ra sự thật trái với phán đoán nhầm trước đó (\"hóa ra là...\"). \"本来\" thường dùng khi nhắc việc vốn dĩ ban đầu có kế hoạch/tính chất đó nhưng sau lại thay đổi.",
+    "topic": "Từ vựng & Ngữ pháp HSK4 – Từ dễ nhầm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn văn ngắn sau (Trình độ HSK 4) và trả lời câu hỏi:\n\"现代人工作节奏越来越快，很多人常常因为忙而忽略了按时吃饭和休息。其实，养成规律的生活习惯并不需要花太多钱，每天早睡半小时、坚持散步二十分钟，长期下来就能让身体变得更健康。\"\nÝ chính của đoạn văn trên là gì?",
+    "options": [
+      { "key": "A", "text": "Cần chi tiêu thật nhiều tiền cho các dịch vụ chăm sóc sức khỏe đắt đỏ." },
+      { "key": "B", "text": "Duy trì thói quen sinh hoạt điều độ bằng những thay đổi nhỏ như ngủ sớm và đi bộ mỗi ngày giúp cơ thể khỏe mạnh lâu dài mà không tốn kém." },
+      { "key": "C", "text": "Nhịp sống hiện đại khiến mọi người không thể nào ăn uống đúng giờ." },
+      { "key": "D", "text": "Chỉ cần đi bộ hai mươi phút một tháng là đủ giữ gìn sức khỏe." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn văn chỉ ra thực trạng người hiện đại bận rộn nên quên ăn ngủ đúng giờ, đồng thời nhấn mạnh: hình thành thói quen sinh hoạt quy luật (ngủ sớm nửa tiếng, kiên trì đi bộ 20 phút mỗi ngày) không tốn nhiều tiền (并不需要花太多钱) nhưng về lâu dài giúp cơ thể khỏe mạnh hơn.",
+    "topic": "Đọc hiểu ngắn HSK4",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu sử dụng CHÍNH XÁC cấu trúc giới từ \"对...来说\" (HSK 4) mang nghĩa \"Đối với nhiều bạn trẻ mà nói, tìm được một công việc mình thực sự yêu thích là vô cùng quan trọng\":",
+    "options": [
+      { "key": "A", "text": "对很多年轻人来说，找到一份自己真正喜欢的工作非常重要。" },
+      { "key": "B", "text": "对于很多年轻人来说，找到一辆自己真正喜欢的工作非常重要。" },
+      { "key": "C", "text": "从很多年轻人来说，找到一份自己真正喜欢的工作非常重要。" },
+      { "key": "D", "text": "把很多年轻人来说，找到一份自己真正喜欢的工作非常重要。" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc chuẩn là \"对 + [Đối tượng] + 来说\" (hoặc 而言). Ngoài ra lượng từ cho công việc (工作) là \"份 (fèn)\", không phải \"辆 (liàng)\". B sai do thừa chữ \"于\" và sai lượng từ; C và D dùng sai giới từ mở đầu.",
+    "topic": "Ngữ pháp HSK4 – Cấu trúc cố định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG ngữ pháp và tự nhiên ở trình độ HSK 4:",
+    "options": [
+      { "key": "A", "text": "不管天气有多冷，他每天早上都坚持跑步。(Dù thời tiết lạnh đến đâu, sáng nào anh ấy cũng kiên trì chạy bộ.)" },
+      { "key": "B", "text": "这家餐厅不仅菜味道好，而且服务态度也很热情。(Nhà hàng này không những món ăn ngon mà thái độ phục vụ cũng rất nhiệt tình.)" },
+      { "key": "C", "text": "他把所有问题都解决了，大家终于松了一口气。(Anh ấy đã giải quyết xong mọi vấn đề, mọi người cuối cùng cũng thở phào nhẹ nhõm.)" },
+      { "key": "D", "text": "因为今天下雨，所以我虽然没去公园。(Vì hôm nay trời mưa nên tuy tôi không đi công viên.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A dùng đúng \"不管...都...\"; câu B dùng đúng \"不仅...而且...\"; câu C dùng đúng câu chữ 把 kết hợp thành ngữ \"松了一口气\" (thở phào nhẹ nhõm). Câu D sai vì ghép cặp nhân – quả \"因为...所以...\" với chữ \"虽然\" vô nghĩa ở vế sau.",
+    "topic": "Ngữ pháp tổng hợp HSK4",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Hai cấu trúc HSK 3–4 là \"除了...以外，都...\" và \"除了...以外，还/也...\" có ý nghĩa giống nhau hoàn toàn đều dùng để bổ sung thêm đối tượng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. \"除了 A 以外，都...\" biểu thị sự LOẠI TRỪ (trừ A ra, tất cả các đối tượng khác đều như vậy); còn \"除了 A 以外，还/也...\" biểu thị sự BỔ SUNG (ngoài A ra, còn có thêm những đối tượng khác nữa).",
+    "topic": "Ngữ pháp HSK4 – Phân biệt cấu trúc",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong câu bị động chữ 被 (bèi), khi người nói không biết rõ hoặc không muốn nêu tên tác nhân gây ra hành động, ta vẫn có thể lược bỏ danh từ đứng sau chữ 被 (ví dụ: \"我的钱包被偷了\" – Ví tiền của tôi bị trộm mất rồi).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Khác với chữ 把 bắt buộc phải có tân ngữ ngay sau 把, câu bị động chữ 被 cho phép lược bỏ tác nhân gây hành động nếu không xác định hoặc không cần nhắc đến (Chủ ngữ + 被 + Động từ + thành phần khác).",
+    "topic": "Ngữ pháp HSK4 – Câu bị động 被",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

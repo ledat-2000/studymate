@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Công thức cấu tạo thu gọn của este etyl axetat là gì?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{HCOOC_2H_5}$" },
+      { "key": "B", "text": "$\\mathrm{CH_3COOC_2H_5}$" },
+      { "key": "C", "text": "$\\mathrm{C_2H_5COOCH_3}$" },
+      { "key": "D", "text": "$\\mathrm{CH_3COOCH_3}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tên gọi etyl axetat gồm gốc ancol etyl ($-\\mathrm{C_2H_5}$) và gốc axit axetat ($\\mathrm{CH_3COO}-$), ghép lại được $\\mathrm{CH_3COOC_2H_5}$.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cacbohidrat nào sau đây thuộc loại đisaccarit?",
+    "options": [
+      { "key": "A", "text": "Glucozơ" },
+      { "key": "B", "text": "Tinh bột" },
+      { "key": "C", "text": "Saccarozơ" },
+      { "key": "D", "text": "Xenlulozơ" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Saccarozơ ($\\mathrm{C_{12}H_{22}O_{11}}$) là đisaccarit (gồm một gốc $\\alpha$-glucozơ và một gốc $\\beta$-fructozơ). Glucozơ là monosaccarit; tinh bột và xenlulozơ là polisaccarit.",
+    "topic": "Cacbohidrat",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Amin nào sau đây thuộc loại amin bậc hai?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{CH_3-NH-CH_3}$" },
+      { "key": "B", "text": "$\\mathrm{CH_3-NH_2}$" },
+      { "key": "C", "text": "$\\mathrm{(CH_3)_3N}$" },
+      { "key": "D", "text": "$\\mathrm{C_6H_5-NH_2}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bậc của amin bằng số nguyên tử hydro trong phân tử $\\mathrm{NH_3}$ bị thay thế bởi gốc hiđrocacbon. Đimetylamin ($\\mathrm{CH_3-NH-CH_3}$) có $2$ gốc metyl gắn vào nitơ nên là amin bậc hai.",
+    "topic": "Amin - Amino axit - Protein",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Polime nào sau đây được tổng hợp trực tiếp bằng phản ứng trùng hợp?",
+    "options": [
+      { "key": "A", "text": "Nilon-6,6" },
+      { "key": "B", "text": "Tơ lapsan" },
+      { "key": "C", "text": "Xenlulozơ" },
+      { "key": "D", "text": "Polietilen (PE)" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Polietilen (PE) được điều chế bằng phản ứng trùng hợp etilen ($\\mathrm{CH_2=CH_2}$). Nilon-6,6 và tơ lapsan điều chế bằng phản ứng trùng ngưng; xenlulozơ là polime thiên nhiên.",
+    "topic": "Polime",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở điều kiện thường, kim loại nào sau đây dẫn điện tốt nhất trong tất cả các kim loại?",
+    "options": [
+      { "key": "A", "text": "Đồng ($\\mathrm{Cu}$)" },
+      { "key": "B", "text": "Bạc ($\\mathrm{Ag}$)" },
+      { "key": "C", "text": "Vàng ($\\mathrm{Au}$)" },
+      { "key": "D", "text": "Nhôm ($\\mathrm{Al}$)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thứ tự độ dẫn điện giảm dần của các kim loại dẫn điện tốt nhất là $\\mathrm{Ag} > \\mathrm{Cu} > \\mathrm{Au} > \\mathrm{Al} > \\mathrm{Fe}$. Vậy bạc ($\\mathrm{Ag}$) dẫn điện tốt nhất.",
+    "topic": "Đại cương kim loại",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những chất nào sau đây tác dụng được với cả dung dịch $\\mathrm{HCl}$ và dung dịch $\\mathrm{NaOH}$?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{Al}$" },
+      { "key": "B", "text": "$\\mathrm{Al(OH)_3}$" },
+      { "key": "C", "text": "$\\mathrm{Al_2O_3}$" },
+      { "key": "D", "text": "$\\mathrm{Mg}$" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "$\\mathrm{Al_2O_3}$ và $\\mathrm{Al(OH)_3}$ là oxit và hiđroxit lưỡng tính nên tan trong cả axit lẫn kiềm. Kim loại $\\mathrm{Al}$ cũng phản ứng được với cả dung dịch $\\mathrm{HCl}$ và dung dịch $\\mathrm{NaOH}$ (giải phóng $\\mathrm{H_2}$). $\\mathrm{Mg}$ không phản ứng với dung dịch $\\mathrm{NaOH}$.",
+    "topic": "Kim loại kiềm, kiềm thổ, nhôm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Ở điều kiện thích hợp, cả glucozơ và fructozơ đều hòa tan $\\mathrm{Cu(OH)_2}$ tạo dung dịch màu xanh lam và đều tham gia phản ứng tráng bạc với dung dịch $\\mathrm{AgNO_3/NH_3}$ đun nóng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Cả glucozơ và fructozơ đều có nhiều nhóm $-\\mathrm{OH}$ kề nhau nên hòa tan $\\mathrm{Cu(OH)_2}$ tạo phức xanh lam. Trong môi trường kiềm $\\mathrm{NH_3}$, fructozơ chuyển hóa một phần thành glucozơ nên cả hai đều cho phản ứng tráng bạc.",
+    "topic": "Cacbohidrat",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Đun nóng $8{,}8\\ \\mathrm{g}$ etyl axetat ($\\mathrm{CH_3COOC_2H_5}$, $M = 88\\ \\mathrm{g/mol}$) tác dụng hoàn toàn với lượng vừa đủ dung dịch $\\mathrm{NaOH}$. Cô cạn dung dịch sau phản ứng thu được bao nhiêu gam muối natri axetat khan ($M = 82\\ \\mathrm{g/mol}$)?",
+    "options": [],
+    "correctAnswer": 8.2,
+    "tolerance": 0.01,
+    "explanation": "Số mol etyl axetat: $n = \\frac{8{,}8}{88} = 0{,}1\\ \\mathrm{mol}$. Phương trình: $\\mathrm{CH_3COOC_2H_5} + \\mathrm{NaOH} \\rightarrow \\mathrm{CH_3COONa} + \\mathrm{C_2H_5OH}$. Khối lượng muối thu được là $m = 0{,}1 \\times 82 = 8{,}2\\ \\mathrm{g}$.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Dãy nào sau đây sắp xếp các chất theo chiều tăng dần lực bazơ trong dung dịch nước?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{C_6H_5NH_2} < \\mathrm{NH_3} < \\mathrm{CH_3NH_2} < \\mathrm{CH_3NHCH_3}$" },
+      { "key": "B", "text": "$\\mathrm{NH_3} < \\mathrm{C_6H_5NH_2} < \\mathrm{CH_3NH_2} < \\mathrm{CH_3NHCH_3}$" },
+      { "key": "C", "text": "$\\mathrm{C_6H_5NH_2} < \\mathrm{CH_3NH_2} < \\mathrm{NH_3} < \\mathrm{CH_3NHCH_3}$" },
+      { "key": "D", "text": "$\\mathrm{CH_3NHCH_3} < \\mathrm{CH_3NH_2} < \\mathrm{NH_3} < \\mathrm{C_6H_5NH_2}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Gốc phenyl ($\\mathrm{C_6H_5}-$) hút electron làm giảm lực bazơ của anilin yếu hơn $\\mathrm{NH_3}$. Các gốc ankyl ($\\mathrm{CH_3}-$) đẩy electron làm tăng mật độ electron trên nguyên tử nitơ nên amin no mạch hở có tính bazơ mạnh hơn $\\mathrm{NH_3}$, và amin bậc hai mạnh hơn amin bậc một.",
+    "topic": "Amin - Amino axit - Protein",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Để bảo vệ vỏ tàu biển làm bằng thép (hợp kim $\\mathrm{Fe - C}$) khỏi bị ăn mòn khi tiếp xúc với nước biển, người ta thường gắn các khối kẽm ($\\mathrm{Zn}$) vào phần vỏ tàu chìm dưới nước. Đây là phương pháp nào và kim loại $\\mathrm{Zn}$ đóng vai trò gì?",
+    "options": [
+      { "key": "A", "text": "Phương pháp cách ly bề mặt; $\\mathrm{Zn}$ đóng vai trò catot" },
+      { "key": "B", "text": "Phương pháp điện hóa; $\\mathrm{Zn}$ đóng vai trò catot và bị khử" },
+      { "key": "C", "text": "Phương pháp điện hóa; $\\mathrm{Zn}$ đóng vai trò anot (cực âm) và bị oxi hóa thay cho thép" },
+      { "key": "D", "text": "Phương pháp hợp kim hóa; $\\mathrm{Zn}$ không tham gia phản ứng hóa học" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Vì $\\mathrm{Zn}$ có tính khử mạnh hơn $\\mathrm{Fe}$, trong môi trường điện ly nước biển sẽ hình thành pin điện hóa trong đó $\\mathrm{Zn}$ là cực âm (anot) bị oxi hóa dần, bảo vệ vỏ tàu thép (cực dương).",
+    "topic": "Đại cương kim loại",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Nước cứng tạm thời chứa chủ yếu các ion nào sau đây (ngoài ion $\\mathrm{Ca^{2+}}, \\mathrm{Mg^{2+}}$) và có thể làm mềm bằng cách đun sôi?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{Cl^-}$ và $\\mathrm{SO_4^{2-}}$" },
+      { "key": "B", "text": "$\\mathrm{HCO_3^-}$" },
+      { "key": "C", "text": "$\\mathrm{NO_3^-}$" },
+      { "key": "D", "text": "$\\mathrm{CO_3^{2-}}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nước có tính cứng tạm thời chứa muối hiđrocacbonat của canxi và magie ($\\mathrm{Ca^{2+}}, \\mathrm{Mg^{2+}}, \\mathrm{HCO_3^-}$). Khi đun sôi, $\\mathrm{HCO_3^-}$ phân hủy tạo kết tủa $\\mathrm{CaCO_3}$ và $\\mathrm{MgCO_3}$ làm giảm độ cứng.",
+    "topic": "Kim loại kiềm, kiềm thổ, nhôm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Thủy phân hoàn toàn $34{,}2\\ \\mathrm{g}$ saccarozơ ($M = 342\\ \\mathrm{g/mol}$) trong môi trường axit loãng, trung hòa axit rồi cho toàn bộ sản phẩm tác dụng với lượng dư dung dịch $\\mathrm{AgNO_3/NH_3}$ đun nóng. Khối lượng kết tủa $\\mathrm{Ag}$ ($M = 108\\ \\mathrm{g/mol}$) thu được bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$21{,}6\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$10{,}8\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$32{,}4\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$43{,}2\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "$n_{\\text{saccarozơ}} = \\frac{34{,}2}{342} = 0{,}1\\ \\mathrm{mol}$. Thủy phân $0{,}1\\ \\mathrm{mol}$ saccarozơ tạo $0{,}1\\ \\mathrm{mol}$ glucozơ và $0{,}1\\ \\mathrm{mol}$ fructozơ; cả hai đều tráng bạc theo tỷ lệ $1:2$, tạo tổng cộng $0{,}4\\ \\mathrm{mol}\\ \\mathrm{Ag}$. Vậy $m_{\\mathrm{Ag}} = 0{,}4 \\times 108 = 43{,}2\\ \\mathrm{g}$.",
+    "topic": "Cacbohidrat",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho kim loại $\\mathrm{Fe}$ dư tác dụng hoàn toàn với từng chất/dung dịch dưới đây ở điều kiện thích hợp. Những trường hợp nào thu được muối sắt(II) trong dung dịch sau phản ứng?",
+    "options": [
+      { "key": "A", "text": "Dung dịch $\\mathrm{HCl}$ loãng" },
+      { "key": "B", "text": "Khí $\\mathrm{Cl_2}$ dư đun nóng" },
+      { "key": "C", "text": "Dung dịch $\\mathrm{Fe(NO_3)_3}$" },
+      { "key": "D", "text": "Dung dịch $\\mathrm{CuSO_4}$" }
+    ],
+    "correctAnswer": ["A", "C", "D"],
+    "explanation": "$\\mathrm{Fe}$ tác dụng với $\\mathrm{HCl}$ tạo $\\mathrm{FeCl_2}$; với $\\mathrm{Fe(NO_3)_3}$ tạo $\\mathrm{Fe(NO_3)_2}$ ($\\mathrm{Fe} + 2\\mathrm{Fe^{3+}} \\rightarrow 3\\mathrm{Fe^{2+}}$); với $\\mathrm{CuSO_4}$ tạo $\\mathrm{FeSO_4}$. Riêng đốt trong khí $\\mathrm{Cl_2}$ dư tạo muối sắt(III) $\\mathrm{FeCl_3}$.",
+    "topic": "Sắt và hợp chất",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Ở điều kiện thường, tripeptit $\\mathrm{Gly-Ala-Val}$ hòa tan được $\\mathrm{Cu(OH)_2}$ trong môi trường kiềm tạo thành dung dịch có màu tím đặc trưng (phản ứng màu biure).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Các peptit từ tripeptit trở lên (chứa từ $2$ liên kết peptit $-\\mathrm{CO-NH}-$ trở lên) và protein đều có phản ứng màu biure tạo phức màu tím với $\\mathrm{Cu(OH)_2}$ trong môi trường kiềm.",
+    "topic": "Amin - Amino axit - Protein",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Cao su lưu hóa có độ đàn hồi, độ bền cơ học và khả năng chịu nhiệt kém hơn cao su thiên nhiên chưa lưu hóa do xuất hiện các cầu nối đisunfua ($-\\mathrm{S}-\\mathrm{S}-$).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Khi lưu hóa cao su, các cầu nối đisunfua ($-\\mathrm{S}-\\mathrm{S}-$) liên kết các mạch polime thành mạng không gian, giúp cao su lưu hóa có tính đàn hồi, độ bền cơ học, độ bền nhiệt và khả năng chống mài mòn vượt trội hơn cao su chưa lưu hóa.",
+    "topic": "Polime",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho pin điện hóa $\\mathrm{Zn - Ag}$ hoạt động ở điều kiện chuẩn, biết thế điện cực chuẩn $E^\\circ_{\\mathrm{Zn^{2+}/Zn}} = -0{,}76\\ \\mathrm{V}$ và $E^\\circ_{\\mathrm{Ag^+/Ag}} = +0{,}80\\ \\mathrm{V}$. Sức điện động chuẩn $E^\\circ_{\\text{pin}}$ của pin bằng bao nhiêu Volt ($\\mathrm{V}$)?",
+    "options": [],
+    "correctAnswer": 1.56,
+    "tolerance": 0.01,
+    "explanation": "Sức điện động chuẩn của pin điện hóa: $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cực dương}} - E^\\circ_{\\text{cực âm}} = 0{,}80 - (-0{,}76) = 1{,}56\\ \\mathrm{V}$.",
+    "topic": "Pin điện và điện phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đun nóng $12{,}0\\ \\mathrm{g}$ axit axetic ($\\mathrm{CH_3COOH}$, $M = 60\\ \\mathrm{g/mol}$) với $13{,}8\\ \\mathrm{g}$ ancol etylic ($\\mathrm{C_2H_5OH}$, $M = 46\\ \\mathrm{g/mol}$) có mặt $\\mathrm{H_2SO_4}$ đặc làm xúc tác. Biết hiệu suất phản ứng este hóa đạt $60\\%$, khối lượng etyl axetat thu được là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$17{,}60\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$10{,}56\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$15{,}84\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$8{,}80\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "$n_{\\text{axit}} = 12{,}0/60 = 0{,}20\\ \\mathrm{mol}$; $n_{\\text{ancol}} = 13{,}8/46 = 0{,}30\\ \\mathrm{mol}$. Vì phản ứng theo tỷ lệ $1:1$ nên hiệu suất tính theo chất thiếu là axit axetic: $n_{\\text{este}} = 0{,}20 \\times 60\\% = 0{,}12\\ \\mathrm{mol}$. Khối lượng este $= 0{,}12 \\times 88 = 10{,}56\\ \\mathrm{g}$.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho $0{,}15\\ \\mathrm{mol}$ alanin ($\\mathrm{H_2N-CH(CH_3)-COOH}$, $M = 89\\ \\mathrm{g/mol}$) tác dụng vừa đủ với $150\\ \\mathrm{mL}$ dung dịch $\\mathrm{NaOH}\\ 1{,}0\\ \\mathrm{M}$, thu được dung dịch $X$. Cho dung dịch $X$ tác dụng hoàn toàn với lượng dư dung dịch $\\mathrm{HCl}$, sau đó cô cạn cẩn thận thu được bao nhiêu gam muối khan?",
+    "options": [
+      { "key": "A", "text": "$18{,}83\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$16{,}65\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$27{,}60\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$24{,}90\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quy đổi $X$ phản ứng với $\\mathrm{HCl}$ dư như hỗn hợp gồm $0{,}15\\ \\mathrm{mol}$ Ala và $0{,}15\\ \\mathrm{mol}\\ \\mathrm{NaOH}$ tác dụng với $\\mathrm{HCl}$ dư. Muối khan thu được gồm $0{,}15\\ \\mathrm{mol}\\ \\mathrm{ClH_3N-CH(CH_3)-COOH}$ ($M = 125{,}5$) và $0{,}15\\ \\mathrm{mol}\\ \\mathrm{NaCl}$ ($M = 58{,}5$). Tổng khối lượng muối $= 0{,}15 \\times (125{,}5 + 58{,}5) = 27{,}60\\ \\mathrm{g}$.",
+    "topic": "Amin - Amino axit - Protein",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Nhỏ từ từ dung dịch $\\mathrm{NaOH}$ vào dung dịch chứa đồng thời $0{,}1\\ \\mathrm{mol}\\ \\mathrm{AlCl_3}$ và $0{,}1\\ \\mathrm{mol}\\ \\mathrm{HCl}$. Để lượng kết tủa $\\mathrm{Al(OH)_3}$ thu được đạt giá trị lớn nhất, cần dùng đúng bao nhiêu mol $\\mathrm{NaOH}$?",
+    "options": [
+      { "key": "A", "text": "$0{,}4\\ \\mathrm{mol}$" },
+      { "key": "B", "text": "$0{,}3\\ \\mathrm{mol}$" },
+      { "key": "C", "text": "$0{,}5\\ \\mathrm{mol}$" },
+      { "key": "D", "text": "$0{,}2\\ \\mathrm{mol}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Thứ tự phản ứng: trước hết $\\mathrm{H^+} + \\mathrm{OH^-} \\rightarrow \\mathrm{H_2O}$ tiêu tốn $0{,}1\\ \\mathrm{mol}\\ \\mathrm{NaOH}$; sau đó $\\mathrm{Al^{3+}} + 3\\mathrm{OH^-} \\rightarrow \\mathrm{Al(OH)_3}\\downarrow$ tiêu tốn thêm $0{,}3\\ \\mathrm{mol}\\ \\mathrm{NaOH}$. Tổng lượng $\\mathrm{NaOH}$ để kết tủa cực đại là $0{,}1 + 0{,}3 = 0{,}4\\ \\mathrm{mol}$.",
+    "topic": "Kim loại kiềm, kiềm thổ, nhôm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Điện phân $200\\ \\mathrm{mL}$ dung dịch $\\mathrm{CuSO_4}\\ 0{,}5\\ \\mathrm{M}$ bằng điện cực trơ với cường độ dòng điện không đổi $I = 5{,}0\\ \\mathrm{A}$ trong thời gian $t = 3860\\ \\mathrm{giây}$ (lấy $F = 96500\\ \\mathrm{C/mol}$). Tổng số mol khí thu được ở cả hai điện cực sau khi kết thúc điện phân bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}10\\ \\mathrm{mol}$" },
+      { "key": "B", "text": "$0{,}20\\ \\mathrm{mol}$" },
+      { "key": "C", "text": "$0{,}15\\ \\mathrm{mol}$" },
+      { "key": "D", "text": "$0{,}05\\ \\mathrm{mol}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Số mol electron trao đổi: $n_e = \\frac{I\\cdot t}{F} = \\frac{5{,}0 \\times 3860}{96500} = 0{,}20\\ \\mathrm{mol}$. Số mol $\\mathrm{Cu^{2+}} = 0{,}2 \\times 0{,}5 = 0{,}10\\ \\mathrm{mol}$. Tại catot, $\\mathrm{Cu^{2+}} + 2e \\rightarrow \\mathrm{Cu}$ nhận vừa đủ $0{,}20\\ \\mathrm{mol}$ electron nên không có khí $\\mathrm{H_2}$. Tại anot: $2\\mathrm{H_2O} \\rightarrow \\mathrm{O_2}\\uparrow + 4\\mathrm{H^+} + 4e$ sinh ra $n_{\\mathrm{O_2}} = \\frac{0{,}20}{4} = 0{,}05\\ \\mathrm{mol}$.",
+    "topic": "Pin điện và điện phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho bột kim loại $\\mathrm{Mg}$ dư vào dung dịch chứa hỗn hợp $\\mathrm{AgNO_3}$ và $\\mathrm{Cu(NO_3)_2}$, khuấy đều cho đến khi các phản ứng xảy ra hoàn toàn. Chất rắn không tan thu được sau phản ứng gồm những kim loại nào?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{Ag}$ và $\\mathrm{Cu}$" },
+      { "key": "B", "text": "$\\mathrm{Ag}$, $\\mathrm{Cu}$ và $\\mathrm{Mg}$" },
+      { "key": "C", "text": "Chỉ có $\\mathrm{Ag}$ và $\\mathrm{Mg}$" },
+      { "key": "D", "text": "Chỉ có $\\mathrm{Ag}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo dãy điện hóa, tính oxi hóa $\\mathrm{Ag^+} > \\mathrm{Cu^{2+}} > \\mathrm{Mg^{2+}}$. Vì $\\mathrm{Mg}$ dư nên toàn bộ $\\mathrm{Ag^+}$ bị khử thành $\\mathrm{Ag}$, toàn bộ $\\mathrm{Cu^{2+}}$ bị khử thành $\\mathrm{Cu}$, và $\\mathrm{Mg}$ còn dư trong chất rắn.",
+    "topic": "Đại cương kim loại",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG về chất béo (triglyxerit) và tính chất của chúng?",
+    "options": [
+      { "key": "A", "text": "Thủy phân hoàn toàn chất béo trong dung dịch $\\mathrm{NaOH}$ đun nóng luôn thu được glixerol ($\\mathrm{C_3H_5(OH)_3}$) và muối natri của axit béo" },
+      { "key": "B", "text": "Triolein có công thức $(\\mathrm{C_{17}H_{33}COO})_3\\mathrm{C_3H_5}$, ở điều kiện thường là chất lỏng và làm mất màu dung dịch nước brom" },
+      { "key": "C", "text": "Dầu thực vật và dầu bôi trơn máy (dầu khoáng) đều có thành phần chính là trieste của glixerol" },
+      { "key": "D", "text": "Hiđro hóa hoàn toàn triolein (xúc tác $\\mathrm{Ni}, t^\\circ$) thu được tristearin" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đều chính xác. C sai vì dầu bôi trơn máy có nguồn gốc dầu mỏ là hỗn hợp các hiđrocacbon chứ không phải este.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Cả phản ứng trùng hợp stiren ($\\mathrm{C_6H_5-CH=CH_2}$) tạo polistiren và phản ứng trùng ngưng axit $\\varepsilon$-aminocaproic tạo nilon-6 đều không giải phóng bất kỳ phân tử nhỏ nào như $\\mathrm{H_2O}$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Phản ứng trùng hợp stiren chỉ cộng hợp mở liên kết $\\pi$ nên không tạo sản phẩm phụ; còn phản ứng trùng ngưng axit $\\varepsilon$-aminocaproic ($\\mathrm{H_2N-(CH_2)_5-COOH}$) tạo poliamit và giải phóng các phân tử $\\mathrm{H_2O}$.",
+    "topic": "Polime",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Hòa tan hoàn toàn $16{,}0\\ \\mathrm{g}$ $\\mathrm{Fe_2O_3}$ ($M = 160\\ \\mathrm{g/mol}$) vào lượng vừa đủ dung dịch $\\mathrm{H_2SO_4}$ loãng. Cô cạn cẩn thận dung dịch sau phản ứng thu được bao nhiêu gam muối $\\mathrm{Fe_2(SO_4)_3}$ khan ($M = 400\\ \\mathrm{g/mol}$)?",
+    "options": [],
+    "correctAnswer": 40,
+    "tolerance": 0,
+    "explanation": "Số mol $\\mathrm{Fe_2O_3}$ là $\\frac{16{,}0}{160} = 0{,}1\\ \\mathrm{mol}$. Theo phương trình $\\mathrm{Fe_2O_3} + 3\\mathrm{H_2SO_4} \\rightarrow \\mathrm{Fe_2(SO_4)_3} + 3\\mathrm{H_2O}$, số mol muối là $0{,}1\\ \\mathrm{mol}$. Khối lượng muối $= 0{,}1 \\times 400 = 40\\ \\mathrm{g}$.",
+    "topic": "Sắt và hợp chất",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đun nóng $13{,}6\\ \\mathrm{g}$ phenyl axetat ($\\mathrm{CH_3COOC_6H_5}$, $M = 136\\ \\mathrm{g/mol}$) với $300\\ \\mathrm{mL}$ dung dịch $\\mathrm{NaOH}\\ 1{,}0\\ \\mathrm{M}$ đến khi phản ứng xảy ra hoàn toàn. Cô cạn dung dịch sau phản ứng thu được bao nhiêu gam chất rắn khan?",
+    "options": [
+      { "key": "A", "text": "$19{,}8\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$23{,}8\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$25{,}6\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$22{,}0\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "$n_{\\text{este}} = 0{,}10\\ \\mathrm{mol}$, $n_{\\mathrm{NaOH}} = 0{,}30\\ \\mathrm{mol}$. Este của phenol phản ứng tỷ lệ $1:2$: $\\mathrm{CH_3COOC_6H_5} + 2\\mathrm{NaOH} \\rightarrow \\mathrm{CH_3COONa} + \\mathrm{C_6H_5ONa} + \\mathrm{H_2O}$. Sau phản ứng tạo $0{,}10\\ \\mathrm{mol}\\ \\mathrm{H_2O}$ ($1{,}8\\ \\mathrm{g}$). Theo bảo toàn khối lượng: $m_{\\text{rắn}} = 13{,}6 + 0{,}30 \\times 40 - 1{,}8 = 23{,}8\\ \\mathrm{g}$.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Điện phân $200\\ \\mathrm{mL}$ dung dịch chứa hỗn hợp $\\mathrm{CuSO_4}\\ 0{,}5\\ \\mathrm{M}$ và $\\mathrm{NaCl}\\ 1{,}0\\ \\mathrm{M}$ bằng điện cực trơ có màng ngăn xốp với cường độ dòng điện không đổi $I = 5{,}0\\ \\mathrm{A}$ trong thời gian $t = 5790\\ \\mathrm{giây}$ ($F = 96500\\ \\mathrm{C/mol}$). Tổng số mol khí thu được ở cả hai điện cực bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}125\\ \\mathrm{mol}$" },
+      { "key": "B", "text": "$0{,}150\\ \\mathrm{mol}$" },
+      { "key": "C", "text": "$0{,}175\\ \\mathrm{mol}$" },
+      { "key": "D", "text": "$0{,}200\\ \\mathrm{mol}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "$n_e = \\frac{5{,}0 \\times 5790}{96500} = 0{,}30\\ \\mathrm{mol}$. Ban đầu có $0{,}10\\ \\mathrm{mol}\\ \\mathrm{Cu^{2+}}$ và $0{,}20\\ \\mathrm{mol}\\ \\mathrm{Cl^-}$. Tại catot: $\\mathrm{Cu^{2+}}$ nhận $0{,}20\\ \\mathrm{mol}\\ e$; phần $0{,}10\\ \\mathrm{mol}\\ e$ còn lại điện phân nước sinh ra $0{,}05\\ \\mathrm{mol}\\ \\mathrm{H_2}$. Tại anot: $\\mathrm{Cl^-}$ nhường $0{,}20\\ \\mathrm{mol}\\ e$ tạo $0{,}10\\ \\mathrm{mol}\\ \\mathrm{Cl_2}$; phần $0{,}10\\ \\mathrm{mol}\\ e$ còn lại điện phân nước sinh ra $\\frac{0{,}10}{4} = 0{,}025\\ \\mathrm{mol}\\ \\mathrm{O_2}$. Tổng số mol khí $= 0{,}05 + 0{,}10 + 0{,}025 = 0{,}175\\ \\mathrm{mol}$.",
+    "topic": "Pin điện và điện phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho $16{,}8\\ \\mathrm{g}$ bột sắt ($M = 56\\ \\mathrm{g/mol}$) vào dung dịch chứa $0{,}96\\ \\mathrm{mol}\\ \\mathrm{HNO_3}$ loãng, khuấy đều và đun nhẹ đến khi phản ứng hoàn toàn, thu được khí $\\mathrm{NO}$ (sản phẩm khử duy nhất của $\\mathrm{N^{+5}}$) và dung dịch $X$ chỉ chứa muối nitrat. Cô cạn cẩn thận dung dịch $X$ (không có sự phân hủy hay bay hơi muối) thu được khối lượng muối khan là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$61{,}44\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$72{,}60\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$54{,}00\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$59{,}52\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $n_{\\mathrm{Fe}} = 0{,}30\\ \\mathrm{mol}$. Vì $0{,}30 \\times \\frac{8}{3} = 0{,}80 < n_{\\mathrm{HNO_3}} = 0{,}96 < 0{,}30 \\times 4 = 1{,}20$, nên $\\mathrm{HNO_3}$ hết, $\\mathrm{Fe}$ tan hết tạo hỗn hợp muối $\\mathrm{Fe^{2+}}$ và $\\mathrm{Fe^{3+}}$. Từ bán phản ứng $4\\mathrm{H^+} + \\mathrm{NO_3^-} + 3e \\rightarrow \\mathrm{NO} + 2\\mathrm{H_2O}$ suy ra $n_{\\mathrm{NO}} = \\frac{1}{4}n_{\\mathrm{HNO_3}} = 0{,}24\\ \\mathrm{mol}$. Số mol $\\mathrm{NO_3^-}$ tạo muối là $0{,}96 - 0{,}24 = 0{,}72\\ \\mathrm{mol}$. Tổng khối lượng muối $= m_{\\mathrm{Fe}} + m_{\\mathrm{NO_3^-}} = 16{,}8 + 0{,}72 \\times 62 = 61{,}44\\ \\mathrm{g}$.",
+    "topic": "Sắt và hợp chất",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Từ $1{,}0\\ \\mathrm{tấn}$ tinh bột (chứa $19\\%$ tạp chất trơ không tham gia phản ứng) điều chế ancol etylic qua hai giai đoạn: thủy phân tinh bột thành glucozơ (hiệu suất $80\\%$) rồi lên men glucozơ thành ancol etylic (hiệu suất $75\\%$). Khối lượng ancol etylic thu được là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$345\\ \\mathrm{kg}$" },
+      { "key": "B", "text": "$460\\ \\mathrm{kg}$" },
+      { "key": "C", "text": "$230\\ \\mathrm{kg}$" },
+      { "key": "D", "text": "$276\\ \\mathrm{kg}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Khối lượng tinh bột nguyên chất $= 1000 \\times (1 - 0{,}19) = 810\\ \\mathrm{kg}$, tương ứng $\\frac{810}{162} = 5\\ \\mathrm{kmol}$ mắt xích $\\mathrm{C_6H_{10}O_5}$. Theo sơ đồ $\\mathrm{C_6H_{10}O_5} \\rightarrow \\mathrm{C_6H_{12}O_6} \\rightarrow 2\\mathrm{C_2H_5OH}$, khối lượng ancol thu được là $5 \\times 2 \\times 46 \\times 0{,}80 \\times 0{,}75 = 276\\ \\mathrm{kg}$.",
+    "topic": "Cacbohidrat",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho tripeptit mạch hở $X$ có công thức $\\mathrm{Gly-Ala-Val}$ (biết $M_{\\mathrm{Gly}}=75$, $M_{\\mathrm{Ala}}=89$, $M_{\\mathrm{Val}}=117$). Những phát biểu nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Phân tử khối của $X$ bằng $245\\ \\mathrm{g/mol}$" },
+      { "key": "B", "text": "Thủy phân hoàn toàn $1\\ \\mathrm{mol}\\ X$ trong dung dịch $\\mathrm{NaOH}$ dư cần tối đa $3\\ \\mathrm{mol}\\ \\mathrm{NaOH}$" },
+      { "key": "C", "text": "Trong phân tử $X$ chứa $3$ liên kết peptit" },
+      { "key": "D", "text": "Đun nóng $X$ với dung dịch $\\mathrm{HCl}$ dư tạo thành hỗn hợp $3$ muối amoni của các amino axit" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "$M_X = 75 + 89 + 117 - 2 \\times 18 = 245$ (A đúng). Tripeptit cấu tạo từ $3$ gốc $\\alpha$-amino axit có $1$ nhóm $-\\mathrm{COOH}$ mỗi gốc nên tác dụng với $\\mathrm{NaOH}$ theo tỷ lệ $1:3$ (B đúng) và thủy phân hoàn toàn trong $\\mathrm{HCl}$ dư cho $3$ muối clohiđrat khác nhau (D đúng). C sai vì tripeptit chỉ chứa $2$ liên kết peptit.",
+    "topic": "Amin - Amino axit - Protein",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Thực hiện các thí nghiệm sau ở điều kiện thường:\n(1) Cho kim loại $\\mathrm{Na}$ vào dung dịch $\\mathrm{CuSO_4}$ dư.\n(2) Cho kim loại $\\mathrm{Ba}$ vào dung dịch $\\mathrm{Na_2SO_4}$ dư.\n(3) Sục khí $\\mathrm{CO_2}$ dư vào dung dịch $\\mathrm{NaAlO_2}$ ($\\mathrm{Na[Al(OH)_4]}$).\n(4) Cho dung dịch $\\mathrm{NaOH}$ dư vào dung dịch $\\mathrm{AlCl_3}$.\nNhững thí nghiệm nào thu được **kết tủa** sau khi các phản ứng kết thúc hoàn toàn?",
+    "options": [
+      { "key": "A", "text": "Thí nghiệm (1)" },
+      { "key": "B", "text": "Thí nghiệm (2)" },
+      { "key": "C", "text": "Thí nghiệm (3)" },
+      { "key": "D", "text": "Thí nghiệm (4)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "(1) $\\mathrm{Na}$ tác dụng với nước sinh ra $\\mathrm{NaOH}$ rồi kết tủa $\\mathrm{Cu(OH)_2}\\downarrow$. (2) $\\mathrm{Ba}$ phản ứng với nước sinh ra $\\mathrm{Ba(OH)_2}$, tạo kết tủa $\\mathrm{BaSO_4}\\downarrow$. (3) $\\mathrm{CO_2}$ dư kết tủa hoàn toàn $\\mathrm{Al(OH)_3}\\downarrow$ (không tan trong $\\mathrm{H_2CO_3}$). (4) $\\mathrm{Al(OH)_3}$ tạo thành bị hòa tan hết trong $\\mathrm{NaOH}$ dư tạo $\\mathrm{NaAlO_2}$, không còn kết tủa.",
+    "topic": "Kim loại kiềm, kiềm thổ, nhôm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khi nhúng một thanh hợp kim $\\mathrm{Fe - Zn}$ vào dung dịch $\\mathrm{H_2SO_4}$ loãng, xảy ra ăn mòn điện hóa học, trong đó $\\mathrm{Zn}$ đóng vai trò cực âm (anot) bị oxi hóa và khí $\\mathrm{H_2}$ thoát ra chủ yếu trên bề mặt $\\mathrm{Fe}$ (catot).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Hợp kim $\\mathrm{Fe - Zn}$ có hai kim loại tiếp xúc trực tiếp và cùng nhúng trong dung dịch điện ly $\\mathrm{H_2SO_4}$, nên thỏa mãn đủ $3$ điều kiện ăn mòn điện hóa. Kim loại hoạt động hơn là $\\mathrm{Zn}$ làm anot bị oxi hóa ($\\mathrm{Zn} \\rightarrow \\mathrm{Zn^{2+}} + 2e$), electron di chuyển sang catot $\\mathrm{Fe}$ để khử $\\mathrm{H^+}$ thành khí $\\mathrm{H_2}$.",
+    "topic": "Đại cương kim loại",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Thủy phân hoàn toàn $0{,}1\\ \\mathrm{mol}$ một este no đơn chức mạch hở $X$ bằng $100\\ \\mathrm{mL}$ dung dịch $\\mathrm{NaOH}\\ 1{,}5\\ \\mathrm{M}$. Cô cạn dung dịch sau phản ứng thu được $11{,}6\\ \\mathrm{g}$ chất rắn khan và một ancol no đơn chức $Y$. Đốt cháy hoàn toàn lượng ancol $Y$ thu được cần dùng vừa đủ $0{,}3\\ \\mathrm{mol}\\ \\mathrm{O_2}$. Tính phân tử khối của este $X$ (đơn vị: $\\mathrm{g/mol}$).",
+    "options": [],
+    "correctAnswer": 102,
+    "tolerance": 0,
+    "explanation": "Số mol $\\mathrm{NaOH}$ ban đầu là $0{,}15\\ \\mathrm{mol}$, phản ứng $0{,}10\\ \\mathrm{mol}$ nên còn dư $0{,}05\\ \\mathrm{mol}$ ($2{,}0\\ \\mathrm{g}$). Khối lượng muối $\\mathrm{RCOONa}$ là $11{,}6 - 2{,}0 = 9{,}6\\ \\mathrm{g} \\Rightarrow M_{\\text{muối}} = 96 \\Rightarrow R = 96 - 67 = 29\\ (-\\mathrm{C_2H_5})$. Ancol $Y$ ($\\mathrm{C}_k\\mathrm{H}_{2k+2}\\mathrm{O}$, $0{,}1\\ \\mathrm{mol}$) đốt cần $\\frac{3k}{2}\\cdot 0{,}1 = 0{,}3 \\Rightarrow k = 2$ ($\\mathrm{C_2H_5OH}$). Vậy $X$ là $\\mathrm{C_2H_5COOC_2H_5}$ có phân tử khối $M_X = 102\\ \\mathrm{g/mol}$.",
+    "topic": "Este - Lipit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

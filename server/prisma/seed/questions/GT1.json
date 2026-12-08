@@ -1,0 +1,812 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giới hạn $L = \\lim_{x \\to 0} \\frac{\\sin 3x - \\tan x}{2x}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$L = 0$"
+      },
+      {
+        "key": "B",
+        "text": "$L = 1$"
+      },
+      {
+        "key": "C",
+        "text": "$L = 2$"
+      },
+      {
+        "key": "D",
+        "text": "$L = \\frac{3}{2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khi $x \\to 0$, ta có các vô cùng bé tương đương $\\sin 3x \\sim 3x$ và $\\tan x \\sim x$, hoặc tách $\\lim_{x \\to 0} \\left(\\frac{\\sin 3x}{2x} - \\frac{\\tan x}{2x}\\right) = \\frac{3}{2} - \\frac{1}{2} = 1$.",
+    "topic": "Giới hạn hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $y = \\arctan(2x)$. Giá trị của đạo hàm $y'(1)$ bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2}{5}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Áp dụng công thức đạo hàm hàm hợp $(\\arctan u)' = \\frac{u'}{1+u^2}$ với $u = 2x$, ta có $y'(x) = \\frac{2}{1 + 4x^2}$. Thay $x = 1$ được $y'(1) = \\frac{2}{5}$.",
+    "topic": "Đạo hàm hàm hợp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Biểu thức vi phân cấp một $df(1)$ của hàm số $f(x) = \\ln(x^2 + 3)$ tại $x = 1$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}\\,dx$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{4}\\,dx$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\,dx$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $f'(x) = \\frac{2x}{x^2+3}$, suy ra $f'(1) = \\frac{2}{4} = \\frac{1}{2}$. Do đó vi phân tại $x=1$ là $df(1) = f'(1)\\,dx = \\frac{1}{2}\\,dx$.",
+    "topic": "Vi phân hàm một biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm họ nguyên hàm $I = \\int \\frac{dx}{x^2 + 4}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\arctan\\frac{x}{2} + C$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{4}\\arctan\\frac{x}{2} + C$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}\\arctan\\frac{x}{2} + C$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}\\ln(x^2 + 4) + C$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Áp dụng công thức cơ bản $\\int \\frac{dx}{x^2 + a^2} = \\frac{1}{a}\\arctan\\frac{x}{a} + C$ với $a = 2$, ta được $I = \\frac{1}{2}\\arctan\\frac{x}{2} + C$.",
+    "topic": "Tích phân bất định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm giá trị tham số $m$ để hàm số $f(x) = \\begin{cases} \\dfrac{e^{2x} - 1}{x}, & x \\ne 0 \\\\ m, & x = 0 \\end{cases}$ liên tục tại $x = 0$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$m = 0$"
+      },
+      {
+        "key": "B",
+        "text": "$m = 1$"
+      },
+      {
+        "key": "C",
+        "text": "$m = e^2$"
+      },
+      {
+        "key": "D",
+        "text": "$m = 2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Hàm liên tục tại $x=0$ khi $\\lim_{x \\to 0} f(x) = f(0) = m$. Vì $e^{2x} - 1 \\sim 2x$ khi $x \\to 0$, nên $\\lim_{x \\to 0} \\frac{e^{2x}-1}{x} = 2$. Suy ra $m = 2$.",
+    "topic": "Hàm số liên tục",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khi $x \\to 0$, những cặp vô cùng bé nào sau đây là tương đương với nhau?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sin x \\sim x$"
+      },
+      {
+        "key": "B",
+        "text": "$1 - \\cos x \\sim \\frac{x^2}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\ln(1 + x) \\sim x^2$"
+      },
+      {
+        "key": "D",
+        "text": "$e^x - 1 \\sim x$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Khi $x \\to 0$, ta có các VCB tương đương chuẩn: $\\sin x \\sim x$, $1 - \\cos x = 2\\sin^2\\frac{x}{2} \\sim \\frac{x^2}{2}$, $e^x - 1 \\sim x$, còn $\\ln(1+x) \\sim x$ (không phải $x^2$).",
+    "topic": "Vô cùng bé tương đương",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Mọi hàm số liên tục tại điểm $x_0$ đều có đạo hàm tại điểm $x_0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Khả vi suy ra liên tục, nhưng chiều ngược lại không đúng. Phản ví dụ kinh điển là $f(x) = |x|$ liên tục tại $x_0 = 0$ nhưng không có đạo hàm tại $0$ vì $f'_-(0) = -1 \\ne 1 = f'_+(0)$.",
+    "topic": "Tính khả vi và liên tục",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tính giá trị tích phân xác định $I = \\int_0^{\\pi/2} \\sin(2x)\\,dx$.",
+    "options": [],
+    "correctAnswer": 1,
+    "tolerance": 0,
+    "explanation": "Ta có $I = \\left[-\\frac{1}{2}\\cos(2x)\\right]_0^{\\pi/2} = -\\frac{1}{2}(\\cos\\pi - \\cos 0) = -\\frac{1}{2}(-1 - 1) = 1$.",
+    "topic": "Tích phân xác định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giới hạn dạng $1^\\infty$: $L = \\lim_{x \\to 0} (1 + 3\\tan x)^{\\cot x}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$L = e^3$"
+      },
+      {
+        "key": "B",
+        "text": "$L = e$"
+      },
+      {
+        "key": "C",
+        "text": "$L = 1$"
+      },
+      {
+        "key": "D",
+        "text": "$L = e^{1/3}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $\\ln L = \\lim_{x \\to 0} \\cot x \\cdot \\ln(1 + 3\\tan x) = \\lim_{x \\to 0} \\frac{3\\tan x}{\\tan x} = 3$, suy ra $L = e^3$.",
+    "topic": "Giới hạn dạng vô định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $y(x)$ xác định theo phương trình tham số $\\begin{cases} x = t^2 + 1 \\\\ y = t^3 - 3t \\end{cases}$. Giá trị đạo hàm $\\frac{dy}{dx}$ tại $t = 2$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{4}{9}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{9}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{12}{5}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ta có $x'_t = 2t$, $y'_t = 3t^2 - 3$. Do đó $\\frac{dy}{dx} = \\frac{y'_t}{x'_t} = \\frac{3t^2 - 3}{2t}$. Tại $t = 2$, $\\frac{dy}{dx} = \\frac{12 - 3}{4} = \\frac{9}{4}$.",
+    "topic": "Đạo hàm hàm tham số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Hệ số của $x^3$ trong khai triển Maclaurin của hàm số $f(x) = e^{2x}\\cos x$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac{2}{3}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ta có $e^{2x} = 1 + 2x + 2x^2 + \\frac{4}{3}x^3 + o(x^3)$ và $\\cos x = 1 - \\frac{x^2}{2} + o(x^3)$. Nhân hai khai triển và gom số hạng bậc $3$: $\\left(\\frac{4}{3} + 2\\cdot\\left(-\\frac{1}{2}\\right)\\right)x^3 = \\frac{1}{3}x^3$.",
+    "topic": "Khai triển Taylor - Maclaurin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tích phân $I = \\int_1^e x \\ln x\\,dx$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{e^2 - 1}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{e^2 - 2}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{e^2 + 1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{e^2 + 1}{4}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Đặt $u = \\ln x, dv = x\\,dx \\implies du = \\frac{dx}{x}, v = \\frac{x^2}{2}$. Khi đó $I = \\left.\\frac{x^2}{2}\\ln x\\right|_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$.",
+    "topic": "Tích phân từng phần",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tích phân suy rộng $\\int_2^{+\\infty} \\frac{dx}{x (\\ln x)^\\alpha}$ hội tụ khi và chỉ khi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\alpha > 0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\alpha > 1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\alpha \\ge 1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\alpha < 1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đặt $u = \\ln x \\implies du = \\frac{dx}{x}$, tích phân trở thành $\\int_{\\ln 2}^{+\\infty} \\frac{du}{u^\\alpha}$. Tích phân Riemann loại 1 này hội tụ khi và chỉ khi $\\alpha > 1$.",
+    "topic": "Tích phân suy rộng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $f(x) = x^3 - 3x^2 + 2$ trên đoạn $[-1, 3]$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giá trị lớn nhất của $f(x)$ trên $[-1, 3]$ bằng $2$."
+      },
+      {
+        "key": "B",
+        "text": "Giá trị nhỏ nhất của $f(x)$ trên $[-1, 3]$ bằng $-2$."
+      },
+      {
+        "key": "C",
+        "text": "Hàm số đồng biến trên khoảng $(0, 2)$."
+      },
+      {
+        "key": "D",
+        "text": "Đồ thị hàm số có một điểm uốn tại hoành độ $x = 1$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Ta có $f'(x) = 3x(x-2) < 0$ trên $(0, 2)$ nên hàm nghịch biến trên $(0, 2)$ (C sai). Tính các giá trị tại điểm tới hạn và đầu mút: $f(-1)=-2, f(0)=2, f(2)=-2, f(3)=2$, nên GTLN là $2$, GTNN là $-2$. Ngoài ra $f''(x)=6x-6$ đổi dấu tại $x=1$ nên $x=1$ là điểm uốn.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu $\\lim_{x \\to +\\infty} f(x) = 0$ thì tích phân suy rộng $\\int_1^{+\\infty} f(x)\\,dx$ luôn hội tụ.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Điều kiện $\\lim_{x \\to +\\infty} f(x) = 0$ không đủ để tích phân suy rộng hội tụ. Phản ví dụ: $f(x) = \\frac{1}{x}$ thỏa mãn $\\lim_{x\\to+\\infty}\\frac{1}{x}=0$ nhưng $\\int_1^{+\\infty}\\frac{dx}{x} = +\\infty$ (phân kỳ).",
+    "topic": "Tích phân suy rộng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Tính giới hạn $L = \\lim_{x \\to 0} \\frac{\\tan x - \\sin x}{x^3}$.",
+    "options": [],
+    "correctAnswer": 0.5,
+    "tolerance": 0.01,
+    "explanation": "Dùng khai triển Maclaurin: $\\tan x = x + \\frac{x^3}{3} + o(x^3)$ và $\\sin x = x - \\frac{x^3}{6} + o(x^3)$. Do đó $\\tan x - \\sin x = \\left(\\frac{1}{3} + \\frac{1}{6}\\right)x^3 + o(x^3) = \\frac{1}{2}x^3 + o(x^3)$, suy ra $L = 0.5$.",
+    "topic": "Giới hạn và khai triển Maclaurin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm tất cả các giá trị thực của tham số $\\alpha$ để tích phân suy rộng $\\int_0^1 \\frac{\\sin(x^2)}{x^\\alpha}\\,dx$ hội tụ.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\alpha < 3$"
+      },
+      {
+        "key": "B",
+        "text": "$\\alpha < 2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\alpha < 1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\alpha > 3$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hàm dưới dấu tích phân có điểm kỳ dị có thể xảy ra tại $x = 0^+$. Khi $x \\to 0^+$, $\\frac{\\sin(x^2)}{x^\\alpha} \\sim \\frac{x^2}{x^\\alpha} = \\frac{1}{x^{\\alpha - 2}}$. Tích phân loại 2 tại $0^+$ hội tụ khi và chỉ khi $\\alpha - 2 < 1 \\iff \\alpha < 3$.",
+    "topic": "Tích phân suy rộng loại 2",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $f(x) = x^2 e^{3x}$. Giá trị đạo hàm cấp $10$ tại $x = 0$, tức là $f^{(10)}(0)$, bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$45 \\cdot 3^8$"
+      },
+      {
+        "key": "B",
+        "text": "$90 \\cdot 3^{10}$"
+      },
+      {
+        "key": "C",
+        "text": "$10 \\cdot 3^{10}$"
+      },
+      {
+        "key": "D",
+        "text": "$2 \\cdot 3^{10}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Áp dụng công thức Leibniz cho $(x^2 \\cdot e^{3x})^{(10)}$ tại $x = 0$, chỉ còn số hạng ứng với $k = 2$: $\\binom{10}{2}(x^2)''(e^{3x})^{(8)}\\big|_{x=0} = 45 \\cdot 2 \\cdot 3^8 = 90 \\cdot 3^8 = 10 \\cdot 3^2 \\cdot 3^8 = 10 \\cdot 3^{10}$.",
+    "topic": "Đạo hàm cấp cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính diện tích hình phẳng giới hạn bởi đường parabol $y = x^2$ và đường thẳng $y = 2x + 3$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{32}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{16}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{28}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$12$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hoành độ giao điểm thỏa mãn $x^2 = 2x + 3 \\iff x = -1$ hoặc $x = 3$. Diện tích $S = \\int_{-1}^3 (2x + 3 - x^2)\\,dx = \\left[x^2 + 3x - \\frac{x^3}{3}\\right]_{-1}^3 = 9 - (-\\frac{5}{3}) = \\frac{32}{3}$.",
+    "topic": "Ứng dụng tích phân xác định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đường tiệm cận xiên của đồ thị hàm số $y = x\\arctan x$ khi $x \\to +\\infty$ có phương trình là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = \\frac{\\pi}{2}x$"
+      },
+      {
+        "key": "B",
+        "text": "$y = \\pi x - 1$"
+      },
+      {
+        "key": "C",
+        "text": "$y = \\frac{\\pi}{2}x + 1$"
+      },
+      {
+        "key": "D",
+        "text": "$y = \\frac{\\pi}{2}x - 1$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ta có $a = \\lim_{x \\to +\\infty}\\frac{y}{x} = \\lim_{x\\to+\\infty}\\arctan x = \\frac{\\pi}{2}$. Tiếp theo $b = \\lim_{x\\to+\\infty}\\left(x\\arctan x - \\frac{\\pi}{2}x\\right) = \\lim_{x\\to+\\infty}\\frac{\\arctan x - \\pi/2}{1/x} = \\lim_{x\\to+\\infty}\\frac{1/(1+x^2)}{-1/x^2} = -1$. Vậy tiệm cận xiên là $y = \\frac{\\pi}{2}x - 1$.",
+    "topic": "Khảo sát đồ thị và tiệm cận",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong các tích phân suy rộng sau đây, những tích phân nào **hội tụ**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\int_1^{+\\infty} \\frac{\\ln x}{x^2}\\,dx$"
+      },
+      {
+        "key": "B",
+        "text": "$\\int_0^1 \\frac{dx}{\\sqrt{1 - x^2}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\int_1^{+\\infty} \\frac{dx}{\\sqrt{x^2 + 1}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_0^1 \\frac{dx}{x\\sqrt{1 + x}}$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B"
+    ],
+    "explanation": "A hội tụ vì khi $x$ lớn $\\frac{\\ln x}{x^2} < \\frac{1}{x^{3/2}}$ (hoặc tính trực tiếp bằng từng phần cho giá trị $1$). B hội tụ và có giá trị bằng $\\left.\\arcsin x\\right|_0^1 = \\frac{\\pi}{2}$. C phân kỳ vì hàm dưới dấu tích phân tương đương $\\frac{1}{x}$ khi $x \\to +\\infty$. D phân kỳ vì hàm tương đương $\\frac{1}{x}$ khi $x \\to 0^+$.",
+    "topic": "Tích phân suy rộng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $f(x) = \\int_0^{x^2} e^{-t^2}\\,dt$ xác định với mọi $x \\in \\mathbb{R}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f'(x) = 2x e^{-x^4}$ với mọi $x \\in \\mathbb{R}$."
+      },
+      {
+        "key": "B",
+        "text": "$f'(x) = e^{-x^4}$ với mọi $x \\in \\mathbb{R}$."
+      },
+      {
+        "key": "C",
+        "text": "$f(x)$ là một hàm số chẵn trên $\\mathbb{R}$."
+      },
+      {
+        "key": "D",
+        "text": "$x = 0$ là điểm cực tiểu của hàm số $f(x)$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Theo công thức đạo hàm tích phân cận biến thiên: $f'(x) = e^{-(x^2)^2}(x^2)' = 2x e^{-x^4}$ (A đúng, B sai). Do $f(-x) = \\int_0^{(-x)^2} e^{-t^2}\\,dt = f(x)$ nên $f$ là hàm chẵn (C đúng). Ngoài ra $f'(x)$ đổi dấu từ âm sang dương khi qua $x = 0$ nên $x = 0$ là điểm cực tiểu (D đúng).",
+    "topic": "Tích phân cận biến thiên",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu hàm số $f(x)$ khả vi trên $\\mathbb{R}$ và phương trình $f'(x) = 0$ có đúng $2$ nghiệm thực phân biệt thì phương trình $f(x) = 0$ có tối đa $3$ nghiệm thực phân biệt.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng theo hệ quả định lý Rolle: nếu $f(x) = 0$ có ít nhất $4$ nghiệm thực phân biệt thì giữa mỗi cặp nghiệm liên tiếp tồn tại ít nhất một nghiệm của $f'(x) = 0$, kéo theo $f'(x) = 0$ phải có ít nhất $3$ nghiệm phân biệt (mâu thuẫn).",
+    "topic": "Định lý giá trị trung bình",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Tính tích phân xác định $I = \\int_0^4 \\frac{dx}{1 + \\sqrt{x}}$ (làm tròn kết quả đến $2$ chữ số thập phân).",
+    "options": [],
+    "correctAnswer": 1.8,
+    "tolerance": 0.01,
+    "explanation": "Đặt $u = \\sqrt{x} \\implies x = u^2, dx = 2u\\,du$. Khi $x \\in [0, 4]$ thì $u \\in [0, 2]$. Ta có $I = \\int_0^2 \\frac{2u}{1+u}\\,du = 2\\int_0^2 \\left(1 - \\frac{1}{1+u}\\right)du = 2(2 - \\ln 3) = 4 - 2\\ln 3 \\approx 1.80$.",
+    "topic": "Đổi biến tích phân xác định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giới hạn $L = \\lim_{x \\to 0} \\frac{\\ln(\\cos x) + \\frac{1}{2}x^2}{x^4}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$L = \\frac{1}{24}$"
+      },
+      {
+        "key": "B",
+        "text": "$L = -\\frac{1}{12}$"
+      },
+      {
+        "key": "C",
+        "text": "$L = -\\frac{1}{24}$"
+      },
+      {
+        "key": "D",
+        "text": "$L = -\\frac{1}{8}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khai triển $\\cos x = 1 - \\frac{x^2}{2} + \\frac{x^4}{24} + o(x^4)$. Đặt $u = -\\frac{x^2}{2} + \\frac{x^4}{24} + o(x^4)$, ta có $\\ln(1+u) = u - \\frac{u^2}{2} + o(u^2) = -\\frac{x^2}{2} + \\frac{x^4}{24} - \\frac{x^4}{8} + o(x^4) = -\\frac{x^2}{2} - \\frac{x^4}{12} + o(x^4)$. Suy ra $L = -\\frac{1}{12}$.",
+    "topic": "Khai triển Taylor bậc cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giá trị của tích phân $I = \\int_0^\\pi \\frac{x\\sin x}{1 + \\cos^2 x}\\,dx$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi^2}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi^2}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi^2}{8}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đặt $x = \\pi - t \\implies I = \\int_0^\\pi \\frac{(\\pi - t)\\sin t}{1 + \\cos^2 t}\\,dt$. Cộng với biểu thức ban đầu của $I$: $2I = \\pi \\int_0^\\pi \\frac{\\sin t}{1 + \\cos^2 t}\\,dt = \\pi \\left[-\\arctan(\\cos t)\\right]_0^\\pi = \\pi\\left(\\frac{\\pi}{4} + \\frac{\\pi}{4}\\right) = \\frac{\\pi^2}{2}$, suy ra $I = \\frac{\\pi^2}{4}$.",
+    "topic": "Kỹ thuật tính tích phân xác định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Hàm số nào sau đây **không** liên tục đều trên tập xác định tương ứng đã nêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(x) = \\sqrt{x}$ trên $[0, +\\infty)$"
+      },
+      {
+        "key": "B",
+        "text": "$f(x) = \\sin(x^2)$ trên $[0, +\\infty)$"
+      },
+      {
+        "key": "C",
+        "text": "$f(x) = \\frac{x}{1 + x^2}$ trên $\\mathbb{R}$"
+      },
+      {
+        "key": "D",
+        "text": "$f(x) = x\\sin x$ trên $[0, 10]$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Với $f(x) = \\sin(x^2)$, xét hai dãy $x_n = \\sqrt{2n\\pi}$ và $y_n = \\sqrt{2n\\pi + \\pi/2}$: ta có $|x_n - y_n| \\to 0$ khi $n \\to \\infty$, nhưng $|f(x_n) - f(y_n)| = |0 - 1| = 1$, nên $f$ không liên tục đều trên $[0, +\\infty)$. Ba hàm còn lại đều liên tục đều trên miền tương ứng.",
+    "topic": "Tính liên tục đều",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giới hạn của dãy tổng Riemann sau: $L = \\lim_{n \\to +\\infty} \\frac{1}{n} \\sum_{k=1}^n \\sqrt{1 + \\frac{3k}{n}}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{14}{9}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{16}{9}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{8}{3}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tổng trên là tổng tích phân Riemann của hàm $f(x) = \\sqrt{1 + 3x}$ trên đoạn $[0, 1]$ với phép chia đều $n$ phần. Do đó $L = \\int_0^1 \\sqrt{1 + 3x}\\,dx = \\left.\\frac{2}{9}(1 + 3x)^{3/2}\\right|_0^1 = \\frac{2}{9}(8 - 1) = \\frac{14}{9}$.",
+    "topic": "Tổng tích phân Riemann",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $f(x) = \\begin{cases} x^2 \\sin\\dfrac{1}{x}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hàm số $f$ khả vi tại $x = 0$ và $f'(0) = 0$."
+      },
+      {
+        "key": "B",
+        "text": "Đạo hàm $f'(x)$ liên tục tại $x = 0$."
+      },
+      {
+        "key": "C",
+        "text": "Hàm số $f$ liên tục trên toàn bộ $\\mathbb{R}$."
+      },
+      {
+        "key": "D",
+        "text": "Hàm số $f$ có đạo hàm cấp hai tại $x = 0$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Ta có $f'(0) = \\lim_{x \\to 0}\\frac{x^2 \\sin(1/x)}{x} = \\lim_{x \\to 0} x\\sin(1/x) = 0$, nên $f$ khả vi tại $0$ (A đúng) và suy ra liên tục tại $0$, do đó liên tục trên $\\mathbb{R}$ (C đúng). Với $x \\ne 0$, $f'(x) = 2x\\sin\\frac{1}{x} - \\cos\\frac{1}{x}$ không có giới hạn khi $x \\to 0$ nên $f'$ gián đoạn tại $0$ (B sai) và không tồn tại $f''(0)$ (D sai).",
+    "topic": "Tính khả vi và liên tục đạo hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Mọi hàm số $f(x)$ xác định và đơn điệu tăng trên đoạn đóng $[a, b]$ đều khả tích Riemann trên $[a, b]$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Vì $f$ xác định và đơn điệu tăng trên $[a, b]$ nên $f(a) \\le f(x) \\le f(b)$ với mọi $x \\in [a, b]$ (tức $f$ bị chặn). Mọi hàm đơn điệu trên đoạn đóng hữu hạn $[a, b]$ đều khả tích Riemann trên $[a, b]$.",
+    "topic": "Điều kiện khả tích Riemann",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu hàm số $f(x)$ liên tục trên $[0, +\\infty)$ và tích phân suy rộng $\\int_0^{+\\infty} f(x)\\,dx$ hội tụ thì bắt buộc $\\lim_{x \\to +\\infty} f(x) = 0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Tích phân hội tụ không suy ra $\\lim_{x\\to+\\infty} f(x) = 0$. Phản ví dụ: dựng hàm liên tục không âm có các xung tam giác cao $1$ đặt tại $x = n$ ($n \\ge 1$) với đáy rộng $\\frac{1}{2^n}$; khi đó $\\int_0^{+\\infty} f(x)\\,dx = \\sum_{n=1}^\\infty \\frac{1}{2\\cdot 2^n} < \\infty$ nhưng $f(n) = 1$ với mọi $n$.",
+    "topic": "Tính chất tích phân suy rộng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Tính giá trị tích phân suy rộng $I = \\int_0^{+\\infty} x^2 e^{-2x}\\,dx$ (nhập kết quả dưới dạng số thập phân chính xác).",
+    "options": [],
+    "correctAnswer": 0.25,
+    "tolerance": 0.01,
+    "explanation": "Tích phân từng phần hai lần (hoặc dùng hàm Gamma $\\int_0^{+\\infty} x^n e^{-ax}\\,dx = \\frac{n!}{a^{n+1}}$ với $n=2, a=2$): $I = \\frac{2!}{2^3} = \\frac{2}{8} = 0.25$.",
+    "topic": "Tích phân suy rộng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

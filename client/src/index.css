@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+
+  /* Focus ring rõ ràng đạt chuẩn accessibility */
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+}
+
+/* Ngăn cuộn trang nền khi mở modal <dialog> theo Modern Web Guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Chỉ tô viền lỗi sau khi người dùng đã tương tác xong */
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: #DC2626;
+}
+
+/* Căn chỉnh KaTeX trong câu hỏi */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+}

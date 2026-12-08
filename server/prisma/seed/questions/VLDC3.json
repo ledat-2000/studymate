@@ -1,0 +1,814 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong thí nghiệm giao thoa ánh sáng qua hai khe Young đặt trong không khí, hai khe cách nhau khoảng $a$, màn quan sát cách mặt phẳng hai khe khoảng $D$, ánh sáng đơn sắc có bước sóng $\\lambda$. Công thức tính khoảng vân giao thoa $i$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$i = \\frac{\\lambda a}{D}$"
+      },
+      {
+        "key": "B",
+        "text": "$i = \\frac{\\lambda D}{a}$"
+      },
+      {
+        "key": "C",
+        "text": "$i = \\frac{a D}{\\lambda}$"
+      },
+      {
+        "key": "D",
+        "text": "$i = \\frac{\\lambda D}{2a}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp trên màn là khoảng vân $i = \\frac{\\lambda D}{a}$.",
+    "topic": "Giao thoa khe Young",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo định luật dịch chuyển Wien về bức xạ nhiệt của vật đen tuyệt đối, bước sóng $\\lambda_{\\max}$ ứng với năng suất phát xạ đơn sắc cực đại phụ thuộc vào nhiệt độ tuyệt đối $T$ của vật theo quy luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda_{\\max}$ tỉ lệ thuận với $T$."
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda_{\\max}$ không phụ thuộc vào $T$."
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda_{\\max}$ tỉ lệ thuận với $T^4$."
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda_{\\max}$ tỉ lệ nghịch với $T$ ($\\lambda_{\\max} = \\frac{b}{T}$)."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Định luật dịch chuyển Wien phát biểu $\\lambda_{\\max}\\cdot T = b = \\text{const} \\approx 2.898\\times 10^{-3}\\text{ m}\\cdot\\text{K}$, tức là $\\lambda_{\\max}$ tỉ lệ nghịch với nhiệt độ tuyệt đối $T$.",
+    "topic": "Bức xạ nhiệt (Định luật Wien)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo công thức Einstein về hiệu ứng quang điện ngoài, khi chiếu bức xạ đơn sắc có bước sóng $\\lambda$ nhỏ hơn giới hạn quang điện vào kim loại có công thoát $A$, động năng ban đầu cực đại $W_{đ,\\max}$ của quang electron bứt ra là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$W_{đ,\\max} = \\frac{hc}{\\lambda} - A$"
+      },
+      {
+        "key": "B",
+        "text": "$W_{đ,\\max} = \\frac{hc}{\\lambda} + A$"
+      },
+      {
+        "key": "C",
+        "text": "$W_{đ,\\max} = A - \\frac{hc}{\\lambda}$"
+      },
+      {
+        "key": "D",
+        "text": "$W_{đ,\\max} = \\frac{h\\lambda}{c} - A$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Năng lượng mỗi photon $\\varepsilon = \\frac{hc}{\\lambda}$ được dùng để cung cấp công thoát $A$ và truyền cho electron phần động năng cực đại còn lại: $\\frac{hc}{\\lambda} = A + W_{đ,\\max} \\implies W_{đ,\\max} = \\frac{hc}{\\lambda} - A$.",
+    "topic": "Hiệu ứng quang điện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo giả thuyết sóng vật chất của Louis de Broglie, một hạt vi mô chuyển động với động lượng có độ lớn $p$ sẽ liên kết với một sóng có bước sóng $\\lambda$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda = h p$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda = \\frac{p}{h}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda = \\frac{h}{p}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda = \\frac{hc}{p}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bước sóng de Broglie của hạt có động lượng $p$ là $\\lambda = \\frac{h}{p}$, trong đó $h$ là hằng số Planck.",
+    "topic": "Sóng vật chất de Broglie",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một chất phóng xạ nguyên chất có chu kỳ bán rã $T$. Sau khoảng thời gian $t = 3T$, số hạt nhân phóng xạ còn lại chiếm bao nhiêu phần trăm số hạt nhân ban đầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$25\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$6.25\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$33.3\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$12.5\\%$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo định luật phóng xạ: $\\frac{N}{N_0} = 2^{-t/T} = 2^{-3} = \\frac{1}{8} = 0.125 = 12.5\\%$.",
+    "topic": "Định luật phóng xạ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Để hai sóng ánh sáng gặp nhau có thể giao thoa được với nhau (tạo ra hệ vân giao thoa ổn định trong không gian), hai nguồn sóng phải là hai sóng kết hợp thỏa mãn những điều kiện nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai sóng phải có cùng tần số."
+      },
+      {
+        "key": "B",
+        "text": "Hiệu số pha giữa hai sóng tại điểm khảo sát phải không đổi theo thời gian."
+      },
+      {
+        "key": "C",
+        "text": "Hai sóng bắt buộc phải có biên độ hoàn toàn bằng nhau."
+      },
+      {
+        "key": "D",
+        "text": "Hai véctơ cường độ điện trường dao động của hai sóng không vuông góc với nhau."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Điều kiện giao thoa kết hợp là cùng tần số, hiệu pha không đổi theo thời gian và các véctơ dao động có thành phần cùng phương (không vuông góc nhau) (A, B, D đúng). Hai sóng có biên độ khác nhau vẫn giao thoa được, chỉ khác nhau ở chỗ cực tiểu không tối hoàn toàn (C sai).",
+    "topic": "Điều kiện giao thoa ánh sáng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong hiện tượng quang điện ngoài, nếu tần số của ánh sáng kích thích nhỏ hơn giới hạn quang điện ($\\nu < \\nu_0$) thì chỉ cần tăng cường độ chùm sáng lên đủ lớn là vẫn làm bứt được quang electron ra khỏi kim loại.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Theo định luật quang điện I (và thuyết lượng tử ánh sáng), hiện tượng quang điện chỉ xảy ra khi $\\nu \\ge \\nu_0$ ($\\lambda \\le \\lambda_0$), hoàn toàn không phụ thuộc vào cường độ chùm sáng kích thích.",
+    "topic": "Định luật quang điện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Trong thí nghiệm khe Young trong không khí với khoảng cách hai khe $a = 1\\text{ mm}$, khoảng cách màn $D = 2\\text{ m}$ và ánh sáng đơn sắc có bước sóng $\\lambda = 0.6\\,\\mu\\text{m}$. Tính khoảng cách giữa $5$ vân sáng liên tiếp trên màn quan sát (đơn vị milimét, $\\text{mm}$).",
+    "options": [],
+    "correctAnswer": 4.8,
+    "tolerance": 0.01,
+    "explanation": "Khoảng vân giao thoa là $i = \\frac{\\lambda D}{a} = \\frac{0.6\\times 10^{-6}\\cdot 2}{10^{-3}} = 1.2\\times 10^{-3}\\text{ m} = 1.2\\text{ mm}$. Khoảng cách giữa $5$ vân sáng liên tiếp là $4i = 4 \\cdot 1.2 = 4.8\\text{ mm}$.",
+    "topic": "Giao thoa khe Young",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chiếu chùm sáng đơn sắc bước sóng $\\lambda$ theo phương vuông góc lên một bản mỏng song song có bề dày đều $d$, chiết suất $n > 1$ đặt trong không khí. Hiệu quang lộ (có tính đến sự mất nửa bước sóng khi phản xạ từ môi trường chiết suất nhỏ lên môi trường chiết suất lớn) giữa hai tia phản xạ ở mặt trên và mặt dưới là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta L = 2nd + \\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta L = 2nd$"
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta L = nd + \\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta L = 2d + \\frac{\\lambda}{2}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tia phản xạ tại mặt trên (không khí sang bản mỏng, $1 < n$) bị mất thêm $\\frac{\\lambda}{2}$ (đổi pha $\\pi$); tia phản xạ tại mặt dưới (bản mỏng sang không khí, $n > 1$) không bị đổi pha và đi thêm quãng đường $2d$ trong bản chiết suất $n$. Do đó hiệu quang lộ là $\\Delta L = 2nd + \\frac{\\lambda}{2}$ (hoặc $2nd - \\frac{\\lambda}{2}$, tương đương về điều kiện giao thoa).",
+    "topic": "Giao thoa bản mỏng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chiếu chùm sáng đơn sắc song song bước sóng $\\lambda$ vuông góc vào một khe hẹp bề rộng $b$. Điều kiện góc nhiễu xạ $\\varphi$ tương ứng với các **cực tiểu** nhiễu xạ bậc $k$ ($k = \\pm 1, \\pm 2, \\dots$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$b\\sin\\varphi = (2k + 1)\\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$b\\cos\\varphi = k\\lambda$"
+      },
+      {
+        "key": "C",
+        "text": "$b\\sin\\varphi = k\\lambda$"
+      },
+      {
+        "key": "D",
+        "text": "$b\\sin\\varphi = \\frac{k\\lambda}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Theo phương pháp đới cầu Fresnel cho nhiễu xạ qua một khe hẹp bề rộng $b$, cực tiểu nhiễu xạ xuất hiện khi khe được chia thành một số chẵn các đới Fresnel, tức là hiệu quang lộ từ hai mép khe bằng số nguyên lần bước sóng: $b\\sin\\varphi = k\\lambda$ ($k = \\pm 1, \\pm 2, \\dots$).",
+    "topic": "Nhiễu xạ qua một khe hẹp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong hiệu ứng tán xạ Compton, chùm photon có bước sóng $\\lambda$ tán xạ trên các electron tự do đứng yên. Độ tăng bước sóng $\\Delta \\lambda = \\lambda' - \\lambda$ của photon tán xạ đạt giá trị cực đại bằng bao nhiêu (với $\\lambda_C = \\frac{h}{m_e c}$ là bước sóng Compton của electron)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\lambda_C}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\lambda_C$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda_C$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\lambda_C$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Công thức Compton: $\\Delta\\lambda = \\lambda_C(1 - \\cos\\theta)$. Giá trị lớn nhất xảy ra khi photon tán xạ ngược chiều ($\\theta = 180^\\circ, \\cos\\theta = -1$), khi đó $\\Delta\\lambda_{\\max} = 2\\lambda_C = \\frac{2h}{m_e c}$.",
+    "topic": "Hiệu ứng Compton",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hạt vi mô khối lượng $m$ chuyển động trong giếng thế một chiều có đáy phẳng và hai thành cao vô hạn, bề rộng $L$ ($0 \\le x \\le L$). Mức năng lượng cơ bản ($n = 1$) của hạt bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{h^2}{2mL^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{h^2}{4mL^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{h^2}{8mL^2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Giải phương trình Schrödinger dừng trong giếng thế $1$D sâu vô hạn thu được các mức năng lượng lượng tử hóa $E_n = \\frac{n^2 h^2}{8mL^2} = \\frac{n^2 \\pi^2 \\hbar^2}{2mL^2}$ ($n = 1, 2, 3, \\dots$). Với trạng thái cơ bản $n = 1$, $E_1 = \\frac{h^2}{8mL^2}$.",
+    "topic": "Hạt trong giếng thế 1D",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hạt nhân Heli $^4_2\\text{He}$ có khối lượng $m_{\\text{He}} = 4.0015\\text{ u}$. Biết khối lượng proton $m_p = 1.0073\\text{ u}$, khối lượng neutron $m_n = 1.0087\\text{ u}$ và $1\\text{ u} = 931.5\\text{ MeV}/c^2$. Năng lượng liên kết của hạt nhân $^4_2\\text{He}$ xấp xỉ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7.10\\text{ MeV}$"
+      },
+      {
+        "key": "B",
+        "text": "$28.41\\text{ MeV}$"
+      },
+      {
+        "key": "C",
+        "text": "$14.21\\text{ MeV}$"
+      },
+      {
+        "key": "D",
+        "text": "$30.50\\text{ MeV}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Độ hụt khối của hạt nhân $^4_2\\text{He}$ (gồm $2$ proton và $2$ neutron): $\\Delta m = 2m_p + 2m_n - m_{\\text{He}} = 2(1.0073) + 2(1.0087) - 4.0015 = 0.0305\\text{ u}$. Năng lượng liên kết là $E_{lk} = \\Delta m \\cdot c^2 = 0.0305 \\cdot 931.5 \\approx 28.41\\text{ MeV}$.",
+    "topic": "Năng lượng liên kết hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chiếu chùm sáng đơn sắc bước sóng $\\lambda$ vuông góc vào một cách tử nhiễu xạ phẳng có chu kỳ $d$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vị trí góc các cực đại chính bậc $k$ thỏa mãn $d\\sin\\varphi = k\\lambda$ ($k = 0, \\pm 1, \\pm 2, \\dots$)."
+      },
+      {
+        "key": "B",
+        "text": "Cực đại chính bậc $0$ luôn nằm ở chính giữa ($\\varphi = 0$) đối với mọi bước sóng $\\lambda$."
+      },
+      {
+        "key": "C",
+        "text": "Tổng số cực đại chính quan sát được tối đa không vượt quá $2\\left\\lfloor \\frac{d}{\\lambda} \\right\\rfloor + 1$."
+      },
+      {
+        "key": "D",
+        "text": "Khi tăng bước sóng $\\lambda$ thì góc lệch của cực đại chính bậc $1$ giảm đi."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A và B đúng theo công thức cách tử $d\\sin\\varphi = k\\lambda$. Vì $|\\sin\\varphi| \\le 1$ (hoặc $< 1$), nên $|k| \\le \\frac{d}{\\lambda}$, suy ra số cực đại tối đa không quá $2\\lfloor d/\\lambda \\rfloor + 1$ (C đúng). Khi $\\lambda$ tăng thì $\\sin\\varphi_1 = \\lambda/d$ tăng nên góc lệch tăng (D sai).",
+    "topic": "Cách tử nhiễu xạ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Theo định luật Stefan–Boltzmann, năng suất phát xạ toàn phần của một vật đen tuyệt đối tỉ lệ thuận với lũy thừa bậc $4$ của nhiệt độ tuyệt đối $T$ ($R_T = \\sigma T^4$).",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Định luật Stefan–Boltzmann khẳng định $R_T = \\sigma T^4$ với hằng số Stefan–Boltzmann $\\sigma \\approx 5.67\\times 10^{-8}\\text{ W/(m}^2\\cdot\\text{K}^4)$.",
+    "topic": "Bức xạ nhiệt (Stefan-Boltzmann)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Chiếu bức xạ đơn sắc có bước sóng $\\lambda = 0.3\\,\\mu\\text{m}$ vào catôt của một tế bào quang điện làm bằng kim loại có công thoát $A = 2.13\\text{ eV}$. Lấy $hc = 1.242\\text{ eV}\\cdot\\mu\\text{m}$. Tính động năng cực đại của quang electron bứt ra (đơn vị $\\text{eV}$).",
+    "options": [],
+    "correctAnswer": 2.01,
+    "tolerance": 0.01,
+    "explanation": "Năng lượng photon tới là $\\varepsilon = \\frac{hc}{\\lambda} = \\frac{1.242}{0.3} = 4.14\\text{ eV}$. Theo công thức Einstein: $W_{đ,\\max} = \\varepsilon - A = 4.14 - 2.13 = 2.01\\text{ eV}$.",
+    "topic": "Hiệu ứng quang điện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một nêm không khí có góc nghiêng rất nhỏ $\\alpha$ được chiếu sáng vuông góc từ trên xuống bởi ánh sáng đơn sắc bước sóng $\\lambda = 0.6\\,\\mu\\text{m}$. Quan sát vân giao thoa phản xạ người ta đo được khoảng cách giữa hai vân tối liên tiếp dọc theo mặt nêm là $i = 1.5\\text{ mm}$. Góc nghiêng $\\alpha$ của nêm bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "key": "B",
+        "text": "$10^{-4}\\text{ rad}$"
+      },
+      {
+        "key": "C",
+        "text": "$4\\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "key": "D",
+        "text": "$3\\times 10^{-4}\\text{ rad}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trong giao thoa nêm không khí ($n = 1$), khoảng vân dọc theo mặt nêm là $i = \\frac{\\lambda}{2n\\alpha} = \\frac{\\lambda}{2\\alpha}$. Suy ra $\\alpha = \\frac{\\lambda}{2i} = \\frac{0.6\\times 10^{-6}}{2 \\cdot 1.5\\times 10^{-3}} = 2\\times 10^{-4}\\text{ rad}$.",
+    "topic": "Giao thoa nêm không khí",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong thí nghiệm vân tròn Newton (thấu kính phẳng–lồi có bán kính cong $R$ đặt tiếp xúc trên bản thủy tinh phẳng trong không khí), chiếu ánh sáng đơn sắc bước sóng $\\lambda$ vuông góc từ trên xuống và quan sát trong ánh sáng phản xạ. Bán kính vân tối thứ $k$ ($k = 1, 2, \\dots$, kể từ tâm tối $r_0 = 0$) được cho bởi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$r_k = \\sqrt{2k R \\lambda}$"
+      },
+      {
+        "key": "B",
+        "text": "$r_k = \\sqrt{\\left(k - \\frac{1}{2}\\right)R\\lambda}$"
+      },
+      {
+        "key": "C",
+        "text": "$r_k = \\sqrt{k R \\lambda}$"
+      },
+      {
+        "key": "D",
+        "text": "$r_k = \\sqrt{\\frac{k R \\lambda}{2}}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tại bán kính $r_k$, bề dày lớp không khí xấp xỉ $d_k \\approx \\frac{r_k^2}{2R}$. Hiệu quang lộ phản xạ là $\\Delta L = 2d_k + \\frac{\\lambda}{2}$. Điều kiện vân tối là $2d_k + \\frac{\\lambda}{2} = (2k + 1)\\frac{\\lambda}{2} \\implies d_k = \\frac{k\\lambda}{2}$. Thay vào $d_k = \\frac{r_k^2}{2R}$ thu được $r_k = \\sqrt{k R\\lambda}$.",
+    "topic": "Vân tròn Newton",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một cách tử nhiễu xạ có chu kỳ cách tử $d = 4b$, trong đó $b$ là bề rộng của mỗi khe hở. Khi chiếu ánh sáng đơn sắc bước sóng $\\lambda$ vuông góc vào cách tử, những cực đại chính bậc $k > 0$ nào sẽ bị mất (triệt tiêu) do trùng vào vị trí cực tiểu nhiễu xạ của một khe?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k = 4, 8, 12, \\dots$"
+      },
+      {
+        "key": "B",
+        "text": "$k = 2, 4, 6, \\dots$"
+      },
+      {
+        "key": "C",
+        "text": "$k = 1, 3, 5, \\dots$"
+      },
+      {
+        "key": "D",
+        "text": "$k = 3, 6, 9, \\dots$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vị trí cực đại chính của cách tử thỏa mãn $d\\sin\\varphi = k\\lambda$, còn vị trí cực tiểu nhiễu xạ của một khe thỏa mãn $b\\sin\\varphi = m\\lambda$ ($m = \\pm 1, \\pm 2, \\dots$). Chia hai phương trình vế theo vế: $\\frac{d}{b} = \\frac{k}{m} \\implies k = m\\frac{d}{b} = 4m$. Với $m = 1, 2, 3, \\dots$ ta mất các bậc $k = 4, 8, 12, \\dots$",
+    "topic": "Cách tử nhiễu xạ và thiếu bậc",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hạt trong giếng thế $1$D sâu vô hạn trên $[0, L]$ đang ở trạng thái dừng có hàm sóng chuẩn hóa $\\psi(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{2\\pi x}{L}\\right)$ với $x \\in [0, L]$ (bằng $0$ ngoài đoạn đó). Xác suất để tìm thấy hạt trong khoảng $\\left[0, \\frac{L}{4}\\right]$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{4} - \\frac{1}{2\\pi}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Xác suất tìm thấy hạt trong $[0, L/4]$ là $P = \\int_0^{L/4} |\\psi(x)|^2\\,dx = \\frac{2}{L}\\int_0^{L/4}\\sin^2\\left(\\frac{2\\pi x}{L}\\right)dx = \\frac{1}{L}\\int_0^{L/4}\\left(1 - \\cos\\frac{4\\pi x}{L}\\right)dx = \\frac{1}{4} - \\left.\\frac{1}{4\\pi}\\sin\\frac{4\\pi x}{L}\\right|_0^{L/4} = \\frac{1}{4}$.",
+    "topic": "Hàm sóng và xác suất lượng tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét nguyên tử Hydro theo mẫu Bohr với năng lượng trạng thái dừng thứ $n$ là $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ và bán kính quỹ đạo Bohr thứ nhất $r_0 = 0.53\\text{ \\AA}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bán kính quỹ đạo dừng thứ $n$ là $r_n = n^2 r_0$."
+      },
+      {
+        "key": "B",
+        "text": "Khi electron chuyển từ mức $n = 3$ về mức $n = 2$, nguyên tử phát ra photon có năng lượng xấp xỉ $1.89\\text{ eV}$."
+      },
+      {
+        "key": "C",
+        "text": "Năng lượng ion hóa nguyên tử Hydro từ trạng thái cơ bản ($n = 1$) là $10.2\\text{ eV}$."
+      },
+      {
+        "key": "D",
+        "text": "Mômen động lượng quỹ đạo của electron trên quỹ đạo dừng thứ $n$ bằng $L_n = n\\hbar$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Trong mẫu Bohr, $L_n = n\\hbar$ (D đúng) và $r_n = n^2 r_0$ (A đúng). Khi chuyển từ $n=3$ về $n=2$, $\\Delta E = E_3 - E_2 = -\\frac{13.6}{9} - \\left(-\\frac{13.6}{4}\\right) = 13.6\\cdot\\frac{5}{36} \\approx 1.89\\text{ eV}$ (B đúng). Năng lượng ion hóa từ $n=1$ lên $n=\\infty$ là $13.6\\text{ eV}$, không phải $10.2\\text{ eV}$ (C sai).",
+    "topic": "Mẫu nguyên tử Bohr",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét hệ thức bất định Heisenberg $\\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không thể đồng thời xác định chính xác tuyệt đối cả tọa độ $x$ và hình chiếu động lượng $p_x$ của một vi hạt."
+      },
+      {
+        "key": "B",
+        "text": "Bản chất của hệ thức bất định bắt nguồn từ lưỡng tính sóng–hạt của vật chất vi mô, không phải do sai số dụng cụ đo."
+      },
+      {
+        "key": "C",
+        "text": "Vi hạt bị giam giữ trong vùng không gian $\\Delta x$ càng hẹp thì độ bất định động lượng $\\Delta p_x$ và năng lượng mức cơ bản càng lớn."
+      },
+      {
+        "key": "D",
+        "text": "Hệ thức bất định chỉ áp dụng cho photon mà không áp dụng cho các hạt có khối lượng nghỉ khác không như electron."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, C đều phản ánh chính xác nội dung và hệ quả vật lý của nguyên lý bất định Heisenberg. Hệ thức này áp dụng cho mọi vi hạt mang lưỡng tính sóng–hạt (cả photon lẫn electron, proton,...), nên D sai.",
+    "topic": "Hệ thức bất định Heisenberg",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu nhúng toàn bộ thí nghiệm giao thoa khe Young từ không khí vào trong nước có chiết suất $n = \\frac{4}{3}$ (giữ nguyên nguồn sáng, $a$ và $D$), khoảng vân giao thoa $i$ sẽ tăng lên $\\frac{4}{3}$ lần.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Trong môi trường chiết suất $n$, bước sóng ánh sáng giảm đi $n$ lần: $\\lambda' = \\frac{\\lambda}{n}$. Do đó khoảng vân $i' = \\frac{\\lambda' D}{a} = \\frac{i}{n}$ sẽ GIẢM đi $\\frac{4}{3}$ lần (bằng $\\frac{3}{4}i$).",
+    "topic": "Giao thoa trong môi trường chiết suất n",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Chiếu đồng thời hai bức xạ đơn sắc có bước sóng $\\lambda_1 = 0.6\\,\\mu\\text{m}$ và $\\lambda_2 = 0.45\\,\\mu\\text{m}$ vào hai khe Young đặt trong không khí với $a = 1\\text{ mm}$ và $D = 2\\text{ m}$. Tính khoảng cách nhỏ nhất từ vân sáng trung tâm đến vị trí có vân sáng cùng màu với vân trung tâm (vân sáng trùng nhau đầu tiên, đơn vị $\\text{mm}$).",
+    "options": [],
+    "correctAnswer": 3.6,
+    "tolerance": 0.01,
+    "explanation": "Điều kiện trùng vân sáng: $k_1 i_1 = k_2 i_2 \\iff \\frac{k_1}{k_2} = \\frac{\\lambda_2}{\\lambda_1} = \\frac{0.45}{0.6} = \\frac{3}{4}$. Cặp số nguyên dương nhỏ nhất là $k_1 = 3,\\ k_2 = 4$. Với $i_1 = \\frac{0.6\\times 10^{-6}\\cdot 2}{10^{-3}} = 1.2\\text{ mm}$, vị trí gần nhất là $x = 3 i_1 = 3.6\\text{ mm}$.",
+    "topic": "Giao thoa ánh sáng đa sắc",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chiếu chùm ánh sáng đơn sắc bước sóng $\\lambda$ dưới góc tới $i$ lên một bản mặt song song trong suốt có bề dày $d$, chiết suất $n$ đặt trong không khí. Hiệu quang lộ giữa hai tia phản xạ đầu tiên ở mặt trên và mặt dưới của bản là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta L = 2nd\\cos i + \\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta L = 2d\\sqrt{n^2 - \\sin^2 i} + \\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta L = 2d\\sqrt{n^2 - \\cos^2 i} + \\frac{\\lambda}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta L = \\frac{2nd}{\\cos i} + \\frac{\\lambda}{2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gọi $r$ là góc khúc xạ trong bản ($\\sin i = n\\sin r$). Hiệu quang lộ hình học giữa tia phản xạ mặt dưới và mặt trên là $\\Delta L_{hh} = \\frac{2nd}{\\cos r} - 2d\\tan r\\sin i = 2nd\\cos r = 2d\\sqrt{n^2 - n^2\\sin^2 r} = 2d\\sqrt{n^2 - \\sin^2 i}$. Cộng thêm $\\frac{\\lambda}{2}$ do phản xạ mặt trên từ không khí sang môi trường chiết quang hơn, thu được $\\Delta L = 2d\\sqrt{n^2 - \\sin^2 i} + \\frac{\\lambda}{2}$.",
+    "topic": "Giao thoa bản mỏng tia xiên",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Khi khảo sát nhiễu xạ đồng thời qua hai khe hẹp song song giống nhau có bề rộng mỗi khe là $b$ và khoảng cách giữa hai tâm khe là $a$ (chiếu vuông góc bằng ánh sáng bước sóng $\\lambda$), phân bố cường độ sáng theo góc nhiễu xạ $\\varphi$ có dạng $I(\\varphi) = 4I_0\\left(\\frac{\\sin u}{u}\\right)^2\\cos^2\\delta$, trong đó $u$ và $\\delta$ lần lượt bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u = \\frac{\\pi a\\sin\\varphi}{\\lambda},\\ \\delta = \\frac{\\pi b\\sin\\varphi}{\\lambda}$"
+      },
+      {
+        "key": "B",
+        "text": "$u = \\frac{2\\pi b\\sin\\varphi}{\\lambda},\\ \\delta = \\frac{\\pi a\\sin\\varphi}{\\lambda}$"
+      },
+      {
+        "key": "C",
+        "text": "$u = \\frac{\\pi b\\sin\\varphi}{\\lambda},\\ \\delta = \\frac{\\pi a\\sin\\varphi}{\\lambda}$"
+      },
+      {
+        "key": "D",
+        "text": "$u = \\frac{\\pi b\\sin\\varphi}{\\lambda},\\ \\delta = \\frac{2\\pi a\\sin\\varphi}{\\lambda}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Thừa số $\\left(\\frac{\\sin u}{u}\\right)^2$ là bao hàm nhiễu xạ của từng khe rộng $b$ với $u = \\frac{\\pi b\\sin\\varphi}{\\lambda}$ (bằng $0$ khi $b\\sin\\varphi = m\\lambda$). Thừa số $\\cos^2\\delta$ là thừa số giao thoa hai khe với hiệu pha $\\Delta\\phi = \\frac{2\\pi a\\sin\\varphi}{\\lambda} = 2\\delta$, suy ra $\\delta = \\frac{\\pi a\\sin\\varphi}{\\lambda}$.",
+    "topic": "Giao thoa và nhiễu xạ kết hợp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chiếu chùm tia X có bước sóng $\\lambda = 0.05\\text{ nm}$ đến tán xạ Compton trên các electron tự do đứng yên và thu được photon tán xạ theo phương vuông góc với phương tia tới ($\\theta = 90^\\circ$). Biết bước sóng Compton $\\lambda_C = 2.426\\text{ pm} = 0.002426\\text{ nm}$ và $hc = 1.24\\text{ keV}\\cdot\\text{nm}$. Động năng của electron giật lùi xấp xỉ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.58\\text{ keV}$"
+      },
+      {
+        "key": "B",
+        "text": "$1.15\\text{ keV}$"
+      },
+      {
+        "key": "C",
+        "text": "$2.30\\text{ keV}$"
+      },
+      {
+        "key": "D",
+        "text": "$24.80\\text{ keV}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Với $\\theta = 90^\\circ$, bước sóng photon sau tán xạ là $\\lambda' = \\lambda + \\lambda_C(1 - \\cos 90^\\circ) = 0.05 + 0.002426 = 0.052426\\text{ nm}$. Theo bảo toàn năng lượng, động năng của electron giật lùi bằng độ giảm năng lượng của photon: $K_e = hc\\left(\\frac{1}{\\lambda} - \\frac{1}{\\lambda'}\\right) = 1.24\\left(\\frac{1}{0.05} - \\frac{1}{0.052426}\\right) \\approx 1.15\\text{ keV}$.",
+    "topic": "Tán xạ Compton",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hạt vi mô bị giam giữ trong giếng thế $1$D sâu vô hạn trên đoạn $[0, L]$ đang ở trạng thái kích thích thứ $2$ (ứng với số lượng tử chính $n = 3$). Số điểm nút (các điểm nằm hẳn bên trong khoảng mở $(0, L)$ mà tại đó mật độ xác suất tìm thấy hạt bằng $0$) và tọa độ của chúng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$ điểm nút tại $x = \\frac{L}{3}$ và $x = \\frac{2L}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$1$ điểm nút tại $x = \\frac{L}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$3$ điểm nút tại $x = \\frac{L}{4},\\ \\frac{L}{2},\\ \\frac{3L}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "Không có điểm nút nào bên trong $(0, L)$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hàm sóng trạng thái $n = 3$ là $\\psi_3(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{3\\pi x}{L}\\right)$. Mật độ xác suất $|\\psi_3(x)|^2 = 0$ trong $(0, L)$ khi $\\frac{3\\pi x}{L} = k\\pi$ với $k \\in \\{1, 2\\}$, tức là tại $2$ điểm nút: $x = \\frac{L}{3}$ và $x = \\frac{2L}{3}$.",
+    "topic": "Cơ học lượng tử (Trạng thái dừng 1D)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét một phản ứng hạt nhân thu năng lượng $A + a \\to B + b$ có năng lượng phản ứng $Q < 0$ (xảy ra khi hạt đạn $a$ bắn vào hạt nhân bia $A$ đang đứng yên trong hệ phòng thí nghiệm). Trong giới hạn phi tương đối tính, những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Động năng ngưỡng tối thiểu của hạt đạn $a$ để phản ứng xảy ra là $K_{th} = |Q|\\left(1 + \\frac{m_a}{m_A}\\right)$."
+      },
+      {
+        "key": "B",
+        "text": "Tại đúng ngưỡng năng lượng, hai hạt sản phẩm $B$ và $b$ đứng yên trong hệ quy chiếu khối tâm (tức chuyển động cùng vận tốc trong hệ phòng thí nghiệm)."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần cung cấp cho hạt đạn $a$ động năng đúng bằng $|Q|$ là phản ứng luôn xảy ra được."
+      },
+      {
+        "key": "D",
+        "text": "Tổng năng lượng nghỉ của các hạt sau phản ứng lớn hơn tổng năng lượng nghỉ của các hạt trước phản ứng một lượng đúng bằng $|Q|$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Vì tổng động lượng của hệ bảo toàn và khác $\\vec{0}$ (hạt đạn có động lượng ban đầu) nên các hạt sau phản ứng không thể đứng yên cùng lúc trong hệ phòng thí nghiệm; ở ngưỡng tối thiểu chúng chuyển động cùng vận tốc (đứng yên trong hệ khối tâm, B đúng). Suy ra cần động năng ngưỡng $K_{th} = |Q|\\left(1 + \\frac{m_a}{m_A}\\right) > |Q|$ (A đúng, C sai). Với phản ứng thu nhiệt $Q = (m_A + m_a - m_B - m_b)c^2 < 0$, tổng năng lượng nghỉ sau lớn hơn trước một lượng $|Q|$ (D đúng).",
+    "topic": "Động học phản ứng hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong hiệu ứng quang điện ngoài, hiệu điện thế hãm $U_h$ (độ lớn điện áp ngược nhỏ nhất đủ để triệt tiêu dòng quang điện) phụ thuộc vào bước sóng ánh sáng kích thích nhưng **không** phụ thuộc vào cường độ chùm sáng kích thích.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Từ phương trình Einstein: $|e|U_h = W_{đ,\\max} = \\frac{hc}{\\lambda} - A$, rõ ràng $U_h$ chỉ phụ thuộc vào bước sóng $\\lambda$ và bản chất kim loại ($A$), hoàn toàn độc lập với cường độ chùm sáng.",
+    "topic": "Hiệu ứng quang điện và thế hãm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong cơ học lượng tử, mật độ xác suất tìm thấy vi hạt tại vị trí $x$ ở thời điểm $t$ tỉ lệ thuận với phần thực của hàm sóng $\\operatorname{Re}\\,\\psi(x, t)$ tại điểm đó.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Theo giải thích xác suất của Max Born, mật độ xác suất tìm thấy vi hạt tại $(x, t)$ bằng bình phương môđun của hàm sóng phức: $\\rho(x, t) = |\\psi(x, t)|^2 = \\psi^*(x, t)\\psi(x, t)$.",
+    "topic": "Ý nghĩa thống kê của hàm sóng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Một chùm electron được gia tốc từ trạng thái nghỉ qua hiệu điện thế $U = 54\\text{ V}$ (bỏ qua hiệu ứng tương đối tính). Cho $h = 6.625\\times 10^{-34}\\text{ J}\\cdot\\text{s}$, khối lượng electron $m_e = 9.1\\times 10^{-31}\\text{ kg}$ và điện tích nguyên tố $e = 1.6\\times 10^{-19}\\text{ C}$. Tính bước sóng de Broglie của electron theo đơn vị Angstrom ($\\text{\\AA}$, biết $1\\text{ \\AA} = 10^{-10}\\text{ m}$; làm tròn kết quả đến $2$ chữ số thập phân).",
+    "options": [],
+    "correctAnswer": 1.67,
+    "tolerance": 0.01,
+    "explanation": "Động năng của electron thu được là $W_đ = eU = \\frac{p^2}{2m_e} \\implies p = \\sqrt{2 m_e e U}$. Bước sóng de Broglie là $\\lambda = \\frac{h}{\\sqrt{2 m_e e U}} = \\frac{6.625\\times 10^{-34}}{\\sqrt{2\\cdot 9.1\\times 10^{-31}\\cdot 1.6\\times 10^{-19}\\cdot 54}} \\approx 1.67\\times 10^{-10}\\text{ m} = 1.67\\text{ \\AA}$.",
+    "topic": "Bước sóng de Broglie và nhiễu xạ electron",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

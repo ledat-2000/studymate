@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong ngôn ngữ C, giá trị của biểu thức `7 / 2 + 7 % 2` là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$4{,}5$" },
+      { "key": "B", "text": "$4$" },
+      { "key": "C", "text": "$3{,}5$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vì `7` và `2` đều là số nguyên `int`, phép chia nguyên `7 / 2` cho kết quả `3` và phép chia lấy dư `7 % 2` cho kết quả `1`. Vậy `3 + 1 = 4`.",
+    "topic": "Toán tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong cấu trúc rẽ nhánh `switch (x)` của ngôn ngữ C, từ khóa nào dùng để thoát ngay khỏi khối `switch` sau khi thực hiện xong một nhánh `case`?",
+    "options": [
+      { "key": "A", "text": "`continue`" },
+      { "key": "B", "text": "`exit`" },
+      { "key": "C", "text": "`break`" },
+      { "key": "D", "text": "`goto`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Từ khóa `break` ngắt khối `switch` để tránh hiện tượng thực thi tiếp sang các nhánh `case` bên dưới (fall-through). `continue` chỉ dùng cho vòng lặp.",
+    "topic": "Rẽ nhánh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Đoạn mã C sau đây in ra màn hình kết quả nào?\n```c\nfor (int i = 1; i <= 5; i += 2) {\n    printf(\"%d \", i);\n}\n```",
+    "options": [
+      { "key": "A", "text": "`1 3 5 `" },
+      { "key": "B", "text": "`1 2 3 4 5 `" },
+      { "key": "C", "text": "`1 3 `" },
+      { "key": "D", "text": "`2 4 `" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Biến `i` bắt đầu từ `1`, mỗi bước tăng `2` đơn vị chừng nào `i <= 5`, nên nhận lần lượt các giá trị `1`, `3`, `5`.",
+    "topic": "Vòng lặp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho khai báo mảng trong C: `int a[5] = {10, 20, 30};`. Giá trị của phần tử `a[3]` là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "Giá trị rác không xác định" },
+      { "key": "B", "text": "$30$" },
+      { "key": "C", "text": "Lỗi biên dịch vì thiếu phần tử" },
+      { "key": "D", "text": "$0$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Trong C, khi khởi tạo một phần mảng với danh sách ít phần tử hơn kích thước khai báo, các phần tử còn lại (`a[3]` và `a[4]`) được tự động khởi tạo bằng `0`.",
+    "topic": "Mảng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Khai báo `char s[] = \"Hello\";` trong ngôn ngữ C sẽ cấp phát mảng `s` có kích thước bao nhiêu byte (tính cả ký tự kết thúc chuỗi)?",
+    "options": [
+      { "key": "A", "text": "$5\\ \\mathrm{byte}$" },
+      { "key": "B", "text": "$6\\ \\mathrm{byte}$" },
+      { "key": "C", "text": "$7\\ \\mathrm{byte}$" },
+      { "key": "D", "text": "$4\\ \\mathrm{byte}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chuỗi `\"Hello\"` gồm $5$ ký tự nhìn thấy (`'H'`, `'e'`, `'l'`, `'l'`, `'o'`) cộng thêm $1$ ký tự null `\\0` ở cuối, tổng cộng là $6\\ \\mathrm{byte}$.",
+    "topic": "Chuỗi ký tự",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những tên định danh (tên biến) nào sau đây HỢP LỆ trong ngôn ngữ C?",
+    "options": [
+      { "key": "A", "text": "`_count1`" },
+      { "key": "B", "text": "`2ndValue`" },
+      { "key": "C", "text": "`total_sum`" },
+      { "key": "D", "text": "`int`" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "Tên định danh trong C chỉ được chứa chữ cái, chữ số và dấu gạch dưới `_`, không được bắt đầu bằng chữ số (`2ndValue` sai) và không được trùng từ khóa của C (`int` sai).",
+    "topic": "Kiểu dữ liệu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Vòng lặp `do { ... } while (condition);` trong C luôn thực hiện khối lệnh bên trong ít nhất $1$ lần ngay cả khi điều kiện `condition` sai ngay từ lần kiểm tra đầu tiên.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Khác với `while` và `for` kiểm tra điều kiện trước khi lặp, vòng lặp `do-while` thực thi thân vòng lặp trước rồi mới kiểm tra điều kiện ở cuối, nên thân luôn chạy tối thiểu $1$ lần.",
+    "topic": "Vòng lặp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Cho khai báo `char s[] = \"StudyMate\";` (đã nạp thư viện `<string.h>`). Giá trị trả về của lời gọi hàm `strlen(s)` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 9,
+    "tolerance": 0,
+    "explanation": "Hàm `strlen` đếm số ký tự đứng trước ký tự kết thúc `\\0`. Chuỗi `\"StudyMate\"` gồm $9$ ký tự (`S-t-u-d-y-M-a-t-e`), nên `strlen(s)` trả về $9$.",
+    "topic": "Chuỗi ký tự",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã C sau:\n```c\nint a = 5, b = 10;\nif (a > 5 && ++b > 10) {\n    a = 1;\n}\nprintf(\"%d %d\", a, b);\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`5 10`" },
+      { "key": "B", "text": "`5 11`" },
+      { "key": "C", "text": "`1 11`" },
+      { "key": "D", "text": "`1 10`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Phép toán logic `&&` thực hiện đánh giá đoản mạch (short-circuit): do `a > 5` sai (`5 > 5` là `0`), vế phải `++b > 10` không được thực thi. Vì vậy `a` vẫn là `5` và `b` vẫn là `10`.",
+    "topic": "Toán tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho chương trình C sau:\n```c\n#include <stdio.h>\nint inc() {\n    static int count = 0;\n    count += 2;\n    return count;\n}\nint main() {\n    int r1 = inc();\n    int r2 = inc();\n    int r3 = inc();\n    printf(\"%d %d %d\", r1, r2, r3);\n    return 0;\n}\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`2 2 2`" },
+      { "key": "B", "text": "`0 2 4`" },
+      { "key": "C", "text": "`2 4 6`" },
+      { "key": "D", "text": "`2 0 0`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Biến `static int count = 0;` chỉ được khởi tạo $1$ lần duy nhất và giữ nguyên giá trị giữa các lần gọi hàm `inc()`. Do đó ba lần gọi liên tiếp trả về `2`, `4`, `6`.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã C sau:\n```c\nint x = 10;\nint *p = &x;\n*p = *p + 5;\nprintf(\"%d\", x);\n```\nGiá trị được in ra màn hình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$10$" },
+      { "key": "B", "text": "$15$" },
+      { "key": "C", "text": "$5$" },
+      { "key": "D", "text": "Địa chỉ ô nhớ của `x`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Con trỏ `p` lưu địa chỉ của `x`, nên `*p` chính là tham chiếu trực tiếp đến biến `x`. Lệnh `*p = *p + 5` làm `x` tăng từ `10` lên `15`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Khi gọi `fopen(\"log.txt\", mode)` để mở một tệp văn bản trong C, giá trị `mode` nào dùng để ghi nối tiếp vào cuối tệp (không xóa nội dung cũ) và tự tạo tệp mới nếu chưa tồn tại?",
+    "options": [
+      { "key": "A", "text": "`\"r\"`" },
+      { "key": "B", "text": "`\"w\"`" },
+      { "key": "C", "text": "`\"rb\"`" },
+      { "key": "D", "text": "`\"a\"`" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Chế độ `\"a\"` (append) mở tệp để ghi nối vào cuối; chế độ `\"w\"` sẽ xóa trắng nội dung cũ nếu tệp đã tồn tại, còn `\"r\"` chỉ đọc và báo lỗi `NULL` nếu tệp chưa có.",
+    "topic": "Xử lý tệp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây đúng về cơ chế truyền tham số vào hàm và con trỏ trong ngôn ngữ C?",
+    "options": [
+      { "key": "A", "text": "Mặc định, C truyền tham số đơn giản (như `int`, `double`) theo cơ chế truyền giá trị (pass-by-value)" },
+      { "key": "B", "text": "Muốn hàm thay đổi giá trị của một biến `int` ở hàm gọi, ta truyền địa chỉ `&x` vào tham số kiểu `int *`" },
+      { "key": "C", "text": "Khi truyền mảng `int a[100]` vào hàm, toàn bộ $100$ phần tử được sao chép sang stack của hàm được gọi" },
+      { "key": "D", "text": "Toán tử `&` dùng để lấy địa chỉ bộ nhớ của một biến" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B, D đều chính xác. Phát biểu C sai vì khi truyền vào hàm, mảng tự động phân rã (decay) thành con trỏ trỏ tới phần tử đầu tiên chứ không sao chép toàn bộ mảng.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Trong C (thư viện `<string.h>`), biểu thức `strcmp(\"abc\", \"abd\") < 0` luôn cho kết quả đúng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Hàm `strcmp` so sánh từng cặp ký tự từ trái sang phải theo mã ASCII. Hai ký tự đầu `'a'` và `'b'` giống nhau; tại vị trí thứ ba, `'c'` ($99$) nhỏ hơn `'d'` ($100$) nên `strcmp` trả về giá trị âm (`< 0`).",
+    "topic": "Chuỗi ký tự",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Trong ngôn ngữ C, ngay sau khi gọi `free(p);` để giải phóng vùng nhớ cấp phát động, con trỏ `p` tự động được đặt về giá trị `NULL`.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Hàm `free(p)` nhận giá trị của con trỏ `p` (truyền theo giá trị) nên không thể thay đổi biến `p` của hàm gọi. `p` vẫn giữ địa chỉ cũ (trở thành con trỏ lơ lửng - dangling pointer) trừ khi lập trình viên tự gán `p = NULL;`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã C sau:\n```c\nint a[] = {2, 4, 6, 8, 10};\nint sum = 0;\nfor (int i = 0; i < 5; i++) {\n    if (i % 2 == 0) {\n        sum += a[i];\n    }\n}\n```\nSau khi vòng lặp kết thúc, giá trị của biến `sum` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 18,
+    "tolerance": 0,
+    "explanation": "Điều kiện `i % 2 == 0` chọn các chỉ số chẵn `i = 0, 2, 4`, tương ứng với các phần tử `a[0] = 2`, `a[2] = 6`, `a[4] = 10`. Tổng `sum = 2 + 6 + 10 = 18`.",
+    "topic": "Mảng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã C sau:\n```c\nint a[] = {10, 20, 30, 40, 50};\nint *p = a + 1;\nprintf(\"%d %d\", *(p + 2), p[1]);\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`30 20`" },
+      { "key": "B", "text": "`40 30`" },
+      { "key": "C", "text": "`30 40`" },
+      { "key": "D", "text": "`40 20`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Con trỏ `p = a + 1` trỏ vào phần tử `a[1]` (giá trị `20`). Khi đó `*(p + 2)` tương đương `a[1 + 2] = a[3] = 40`, và `p[1]` tương đương `*(p + 1) = a[2] = 30`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hai biến `unsigned char a = 12, b = 10;`. Giá trị thập phân của biểu thức `(a & b) | (a ^ b)` bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$8$" },
+      { "key": "B", "text": "$6$" },
+      { "key": "C", "text": "$14$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong hệ nhị phân $4\\ \\mathrm{bit}$ thấp: `a = 1100`, `b = 1010`. Ta có `a & b = 1000` ($8$) và `a ^ b = 0110` ($6$). Thực hiện phép OR theo bit: `1000 | 0110 = 1110` ($14$).",
+    "topic": "Toán tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho khai báo kiểu cấu trúc và con trỏ:\n```c\ntypedef struct {\n    int id;\n    double score;\n} Student;\nStudent sv = {101, 8.5};\nStudent *ptr = &sv;\n```\nBiểu thức nào sau đây truy cập ĐÚNG trường `score` của `sv` thông qua `ptr`?",
+    "options": [
+      { "key": "A", "text": "`ptr.score`" },
+      { "key": "B", "text": "`*ptr.score`" },
+      { "key": "C", "text": "`ptr->score`" },
+      { "key": "D", "text": "`&ptr->score`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Khi truy cập thành viên qua con trỏ kiểu `struct`, ta dùng toán tử mũi tên `ptr->score` (tương đương `(*ptr).score`). Lưu ý `*ptr.score` sai do độ ưu tiên của `.` cao hơn `*`.",
+    "topic": "struct",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm đệ quy sau trong C:\n```c\nint mystery(int n) {\n    if (n == 0) return 0;\n    return (n % 10) + mystery(n / 10);\n}\n```\nLời gọi `mystery(2048)` trả về giá trị bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$14$" },
+      { "key": "B", "text": "$8402$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$16$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hàm tính tổng các chữ số của `n`: `8 + mystery(204) = 8 + 4 + mystery(20) = 8 + 4 + 0 + mystery(2) = 8 + 4 + 0 + 2 + 0 = 14`.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Khi đọc tệp văn bản bằng lệnh `fgets(buf, sizeof(buf), fp);`, hàm `fgets` sẽ dừng đọc khi gặp trường hợp nào?",
+    "options": [
+      { "key": "A", "text": "Chỉ dừng khi gặp ký tự khoảng trắng đầu tiên" },
+      { "key": "B", "text": "Chỉ dừng khi gặp cuối tệp `EOF`" },
+      { "key": "C", "text": "Đọc đủ `sizeof(buf)` ký tự và không ghi thêm `\\0`" },
+      { "key": "D", "text": "Đọc đủ `sizeof(buf) - 1` ký tự, hoặc gặp ký tự xuống dòng `\\n`, hoặc gặp cuối tệp `EOF`" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Hàm `fgets(buf, n, fp)` đọc tối đa `n - 1` ký tự, dừng lại nếu gặp `\\n` (có giữ `\\n` trong `buf`) hoặc `EOF`, và luôn tự động gắn ký tự kết thúc chuỗi `\\0` ở cuối.",
+    "topic": "Xử lý tệp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những hành động nào sau đây gây ra lỗi quản lý bộ nhớ (dangling pointer, double free, hoặc rò rỉ bộ nhớ) trong C?",
+    "options": [
+      { "key": "A", "text": "Hàm trả về địa chỉ của một biến cục bộ không có từ khóa `static`" },
+      { "key": "B", "text": "Gọi `free(p);` hai lần liên tiếp trên cùng một con trỏ `p` chưa được cấp phát lại" },
+      { "key": "C", "text": "Kiểm tra `if (p != NULL)` ngay sau `int *p = malloc(10 * sizeof(int));` trước khi ghi dữ liệu" },
+      { "key": "D", "text": "Gán `p = malloc(20);` khi `p` đang trỏ tới một vùng nhớ cấp phát động chưa được giải phóng" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A tạo con trỏ lơ lửng vì biến cục bộ bị hủy khi hàm kết thúc; B gây lỗi double free (undefined behavior); D làm mất tham chiếu tới vùng nhớ cũ gây rò rỉ bộ nhớ (memory leak). C là thực hành kiểm tra an toàn đúng chuẩn.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Trong C, đoạn mã `char *s = \"hello\"; s[0] = 'H';` luôn hợp lệ theo chuẩn và giúp đổi chuỗi thành `\"Hello\"` giống như khi khai báo `char s[] = \"hello\";`.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Với `char *s = \"hello\";`, con trỏ `s` trỏ tới hằng chuỗi (string literal) thường đặt trong vùng nhớ chỉ đọc, việc sửa `s[0] = 'H'` gây hành vi không xác định (thường bị lỗi Segmentation Fault). Ngược lại `char s[] = \"hello\";` tạo bản sao trên mảng có thể sửa đổi.",
+    "topic": "Chuỗi ký tự",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã C sau:\n```c\nint m[3][3] = {\n    {1, 2, 3},\n    {4, 5, 6},\n    {7, 8, 9}\n};\nint s = 0;\nfor (int i = 0; i < 3; i++) {\n    s += m[i][2 - i];\n}\n```\nSau khi đoạn mã thực thi xong, giá trị của `s` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 15,
+    "tolerance": 0,
+    "explanation": "Vòng lặp cộng các phần tử trên đường chéo phụ: `m[0][2] + m[1][1] + m[2][0] = 3 + 5 + 7 = 15`.",
+    "topic": "Mảng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho chương trình C sử dụng con trỏ cấp $2$ sau:\n```c\n#include <stdio.h>\nvoid swapPtr(int **a, int **b) {\n    int *tmp = *a;\n    *a = *b;\n    *b = tmp;\n}\nint main() {\n    int x = 10, y = 25;\n    int *px = &x, *py = &y;\n    swapPtr(&px, &py);\n    printf(\"%d %d\", *px, *py);\n    return 0;\n}\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`10 25`" },
+      { "key": "B", "text": "`25 10`" },
+      { "key": "C", "text": "`25 25`" },
+      { "key": "D", "text": "Lỗi biên dịch do không gán được con trỏ" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hàm `swapPtr` nhận địa chỉ của hai con trỏ `px` và `py`, rồi hoán đổi địa chỉ mà chúng lưu giữ (`px` chuyển sang trỏ tới `y`, `py` trỏ tới `x`). Do đó `*px` là `25` và `*py` là `10`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Trên kiến trúc 64-bit có `sizeof(int) == 4` và kích thước mọi con trỏ là $8\\ \\mathrm{byte}$, chương trình C sau in ra màn hình giá trị nào?\n```c\n#include <stdio.h>\nvoid inspect(int arr[]) {\n    printf(\"%zu \", sizeof(arr));\n}\nint main() {\n    int a[10] = {0};\n    printf(\"%zu \", sizeof(a));\n    inspect(a);\n    return 0;\n}\n```",
+    "options": [
+      { "key": "A", "text": "`40 40 `" },
+      { "key": "B", "text": "`8 8 `" },
+      { "key": "C", "text": "`40 8 `" },
+      { "key": "D", "text": "`10 8 `" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong `main`, `a` là mảng gồm $10$ phần tử `int`, nên `sizeof(a) = 10 * 4 = 40`. Trong tham số hàm `void inspect(int arr[])`, trình biên dịch xem `arr` như con trỏ `int *arr`, nên `sizeof(arr) = 8`.",
+    "topic": "Mảng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho chương trình C sau:\n```c\n#include <stdio.h>\ntypedef struct Node {\n    int val;\n    struct Node *next;\n} Node;\nint main() {\n    Node n3 = {30, NULL};\n    Node n2 = {20, &n3};\n    Node n1 = {10, &n2};\n    Node *p = &n1;\n    printf(\"%d\", p->next->next->val);\n    return 0;\n}\n```\nGiá trị được in ra màn hình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$10$" },
+      { "key": "B", "text": "$20$" },
+      { "key": "C", "text": "Lỗi truy cập con trỏ NULL" },
+      { "key": "D", "text": "$30$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "`p` trỏ tới `n1`; `p->next` là `&n2`; `p->next->next` là `&n3`; vậy `p->next->next->val` truy cập trường `val` của `n3`, cho giá trị `30`.",
+    "topic": "struct",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã C ghi và đọc tệp nhị phân sau (giả sử việc mở tệp thành công):\n```c\nFILE *f = fopen(\"nums.bin\", \"wb\");\nint a[4] = {10, 20, 30, 40};\nfwrite(a, sizeof(int), 4, f);\nfclose(f);\n\nf = fopen(\"nums.bin\", \"rb\");\nfseek(f, 2 * sizeof(int), SEEK_SET);\nint x = 0;\nfread(&x, sizeof(int), 1, f);\nfclose(f);\nprintf(\"%d\", x);\n```\nGiá trị của `x` được in ra là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$30$" },
+      { "key": "B", "text": "$20$" },
+      { "key": "C", "text": "$40$" },
+      { "key": "D", "text": "$10$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Lệnh `fseek(f, 2 * sizeof(int), SEEK_SET)` dịch chuyển con trỏ vị trí đọc từ đầu tệp bỏ qua $2$ số nguyên (`a[0]` và `a[1]`), dừng tại vị trí của `a[2]`. Lệnh `fread` tiếp theo đọc `1` số nguyên là `30`.",
+    "topic": "Xử lý tệp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây đúng về `struct` và cấp phát bộ nhớ động trong ngôn ngữ C?",
+    "options": [
+      { "key": "A", "text": "Phép gán `s2 = s1;` giữa hai biến cùng kiểu `struct` sao chép toàn bộ giá trị các trường (shallow copy nếu có trường con trỏ)" },
+      { "key": "B", "text": "Giá trị `sizeof(struct S)` luôn bằng chính xác tổng `sizeof` của các trường bên trong, không bao giờ có byte đệm (padding)" },
+      { "key": "C", "text": "Hàm `calloc(n, size)` cấp phát vùng nhớ và khởi tạo toàn bộ các byte về `0`, khác với `malloc` giữ nguyên rác bộ nhớ" },
+      { "key": "D", "text": "Ngôn ngữ C không cho phép một `struct` chứa con trỏ trỏ tới chính kiểu `struct` đó" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "A và C đúng. B sai vì trình biên dịch thường thêm byte đệm (struct padding) để căn chỉnh địa chỉ dữ liệu. D sai vì cấu trúc tự trỏ (`struct Node *next;`) hoàn toàn hợp lệ trong C.",
+    "topic": "struct",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho khai báo `int a = 5, b = 2;`. Những biểu thức nào sau đây cho kết quả kiểu `double` đúng bằng $2{,}5$?",
+    "options": [
+      { "key": "A", "text": "`(double)a / b`" },
+      { "key": "B", "text": "`(double)(a / b)`" },
+      { "key": "C", "text": "`a / (double)b`" },
+      { "key": "D", "text": "`1.0 * a / b`" }
+    ],
+    "correctAnswer": ["A", "C", "D"],
+    "explanation": "Ép kiểu một trong hai toán hạng sang `double` (như A, C) hoặc nhân `1.0 * a` trước khi chia (như D) sẽ thực hiện phép chia số thực cho kết quả `2.5`. Biểu thức B chia nguyên `a / b = 2` trước rồi mới ép sang `2.0`.",
+    "topic": "Kiểu dữ liệu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Trong khai báo `const int *p = &x;`, lập trình viên không được phép thay đổi địa chỉ mà `p` trỏ tới (ví dụ `p = &y;`), nhưng được phép sửa giá trị vùng nhớ qua `*p = 20;`.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "`const int *p` là con trỏ trỏ tới dữ liệu hằng `const int`: ta có thể trỏ `p` sang biến khác (`p = &y;` hợp lệ), nhưng không được phép sửa giá trị qua `*p` (`*p = 20;` báo lỗi biên dịch). Ngược lại, hằng con trỏ mới viết là `int * const p`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã C sau:\n```c\nchar s[] = \"C2026\";\nint sum = 0;\nfor (char *p = s; *p != '\\0'; p++) {\n    if (*p >= '0' && *p <= '9') {\n        sum = sum * 10 + (*p - '0');\n    }\n}\n```\nSau khi vòng lặp kết thúc, giá trị của biến `sum` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 2026,
+    "tolerance": 0,
+    "explanation": "Con trỏ `p` duyệt qua từng ký tự của `\"C2026\"`. Ký tự `'C'` bị bỏ qua; các ký tự số `'2'`, `'0'`, `'2'`, `'6'` được chuyển sang số nguyên bằng `*p - '0'` và ghép dần thành số nguyên `2026`.",
+    "topic": "Con trỏ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

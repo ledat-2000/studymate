@@ -1,0 +1,492 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong quá trình nhân đôi ADN, enzim nào trực tiếp lắp ghép các nuclêôtit tự do của môi trường vào mạch khuôn theo nguyên tắc bổ sung (A–T, G–X) để tổng hợp mạch pôlinuclêôtit mới?",
+    "options": [
+      { "key": "A", "text": "ADN pôlimeraza" },
+      { "key": "B", "text": "ARN pôlimeraza" },
+      { "key": "C", "text": "Ligaza" },
+      { "key": "D", "text": "Enzim tháo xoắn (Hêlicaza)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ADN pôlimeraza có vai trò xúc tác tổng hợp mạch ADN mới theo chiều 5'→3' dựa trên mạch khuôn theo nguyên tắc bổ sung. ARN pôlimeraza dùng trong phiên mã; ligaza nối các đoạn Okazaki; hêlicaza làm đứt các liên kết hiđrô để tháo xoắn.",
+    "topic": "Cơ chế di truyền cấp độ phân tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trên phân tử mARN ở sinh vật nhân thực, bộ ba mã sao nào đóng vai trò là mã mở đầu quá trình dịch mã và quy định axit amin Mêtiônin (Met)?",
+    "options": [
+      { "key": "A", "text": "5'UAA3'" },
+      { "key": "B", "text": "5'AUG3'" },
+      { "key": "C", "text": "5'UGA3'" },
+      { "key": "D", "text": "5'UAG3'" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Mã di truyền có 1 bộ ba mở đầu duy nhất là 5'AUG3' (quy định Mêtiônin ở sinh vật nhân thực và foocmin Mêtiônin ở sinh vật nhân sơ). Ba bộ ba UAA, UAG, UGA là các bộ ba kết thúc dịch mã.",
+    "topic": "Cơ chế di truyền cấp độ phân tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo quy luật phân li của Mendel (trội hoàn toàn), khi cho hai cơ thể dị hợp về một cặp gen lai với nhau (Aa × Aa), tỉ lệ phân li kiểu hình ở đời con F1 theo lí thuyết là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "1 trội : 1 lặn" },
+      { "key": "B", "text": "3 trội : 1 lặn" },
+      { "key": "C", "text": "1 trội : 2 trung gian : 1 lặn" },
+      { "key": "D", "text": "9 trội : 7 lặn" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phép lai Aa × Aa tạo đời con có tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa. Do alen A trội hoàn toàn so với alen a nên kiểu gen AA và Aa biểu hiện cùng kiểu hình trội, cho tỉ lệ kiểu hình là 3 trội : 1 lặn.",
+    "topic": "Quy luật di truyền Mendel",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cặp cơ quan nào sau đây là ví dụ của cơ quan tương đồng trong tiến hóa (có cùng nguồn gốc phát sinh từ một cơ quan ở loài tổ tiên)?",
+    "options": [
+      { "key": "A", "text": "Cánh chim và cánh côn trùng" },
+      { "key": "B", "text": "Tay người và cánh dơi" },
+      { "key": "C", "text": "Mang cá và mang tôm" },
+      { "key": "D", "text": "Gai xương rồng và gai hoa hồng" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tay người và cánh dơi đều phát triển từ chi trước của tổ tiên động vật có xương sống (cùng kiểu cấu tạo xương giải phẫu), thực hiện chức năng khác nhau nên là cơ quan tương đồng. Các cặp còn lại khác nguồn gốc phôi sinh, chỉ giống nhau về hình thái hoặc chức năng (cơ quan tương tự).",
+    "topic": "Tiến hóa – Bằng chứng tiến hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong một hệ sinh thái trên cạn, nhóm sinh vật nào đóng vai trò là sinh vật sản xuất (bậc dinh dưỡng cấp 1)?",
+    "options": [
+      { "key": "A", "text": "Nấm hoại sinh và vi khuẩn phân giải" },
+      { "key": "B", "text": "Động vật ăn thực vật" },
+      { "key": "C", "text": "Thực vật xanh quang hợp" },
+      { "key": "D", "text": "Động vật ăn thịt bậc cao" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sinh vật sản xuất là các sinh vật tự dưỡng (chủ yếu là thực vật xanh, tảo, vi khuẩn quang hợp) có khả năng tổng hợp chất hữu cơ từ chất vô cơ nhờ quang năng hoặc hóa năng, tạo nguồn năng lượng khởi đầu cho toàn bộ lưới thức ăn.",
+    "topic": "Sinh thái học – Hệ sinh thái",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những nhận định nào sau đây ĐÚNG về đột biến điểm (đột biến liên quan đến một cặp nuclêôtit trên gen)?",
+    "options": [
+      { "key": "A", "text": "Gồm các dạng phổ biến là mất, thêm hoặc thay thế một cặp nuclêôtit." },
+      { "key": "B", "text": "Đột biến thay thế một cặp nuclêôtit luôn làm thay đổi toàn bộ các axit amin từ vị trí đột biến đến cuối chuỗi pôlipeptit." },
+      { "key": "C", "text": "Đột biến mất hoặc thêm một cặp nuclêôtit trong vùng mã hóa thường gây hiện tượng dịch khung đọc mã di truyền." },
+      { "key": "D", "text": "Đột biến gen tạo ra các alen mới, là nguồn nguyên liệu sơ cấp chủ yếu cho quá trình tiến hóa." }
+    ],
+    "correctAnswer": ["A", "C", "D"],
+    "explanation": "Đột biến điểm gồm mất, thêm hoặc thay thế 1 cặp nuclêôtit (A đúng); mất/thêm gây dịch khung đọc (C đúng) và đột biến gen tạo alen mới làm nguyên liệu sơ cấp cho tiến hóa (D đúng). Phương án B sai vì thay thế 1 cặp nuclêôtit chỉ ảnh hưởng tối đa 1 bộ ba tại chỗ (thậm chí có thể là đột biến đồng nghĩa không đổi axit amin).",
+    "topic": "Cơ chế di truyền và biến dị",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những đặc điểm nào sau đây ĐÚNG với thể đa bội lẻ (ví dụ thể tam bội 3n, ngũ bội 5n) ở thực vật?",
+    "options": [
+      { "key": "A", "text": "Tế bào sinh dưỡng mang bộ NST là bội số lẻ của bộ đơn bội n (lớn hơn 2n)." },
+      { "key": "B", "text": "Thường hầu như không có khả năng sinh sản hữu tính bình thường (tạo quả không hạt như dưa hấu 3n, chuối nhà 3n)." },
+      { "key": "C", "text": "Cơ quan sinh dưỡng thường có kích thước lớn, sinh trưởng khỏe và chống chịu tốt hơn dạng lưỡng bội." },
+      { "key": "D", "text": "Luôn giảm phân thuận lợi để tạo ra các giao tử n cân đối với tỉ lệ sống 100%." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Ở thể đa bội lẻ (3n, 5n), các NST không thể phân li đồng đều thành các cặp tương đồng khi giảm phân nên hầu như không tạo được giao tử bình thường (bất thụ, quả không hạt). Tuy nhiên lượng ADN tăng gấp bội giúp cơ quan sinh dưỡng to khỏe hơn. Do đó D sai.",
+    "topic": "Đột biến số lượng NST",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong phân tử ADN mạch kép chuẩn, các nuclêôtit giữa hai mạch liên kết với nhau theo nguyên tắc bổ sung: A liên kết với T bằng 2 liên kết hiđrô, G liên kết với X bằng 3 liên kết hiđrô.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Theo mô hình cấu trúc ADN của Watson và Crick, cặp A–T nối với nhau bằng 2 liên kết hiđrô, còn cặp G–X nối với nhau bằng 3 liên kết hiđrô.",
+    "topic": "Cơ chế di truyền cấp độ phân tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong cơ chế điều hòa hoạt động của Operon Lac ở vi khuẩn E. coli, khi môi trường KHÔNG có đường lactôzơ, vì sao các gen cấu trúc (Z, Y, A) không tiến hành phiên mã?",
+    "options": [
+      { "key": "A", "text": "Vì gen điều hòa R bị bất hoạt nên không tổng hợp được prôtêin ức chế" },
+      { "key": "B", "text": "Vì prôtêin ức chế bám vào vùng vận hành (O), ngăn cản enzim ARN pôlimeraza phiên mã nhóm gen cấu trúc" },
+      { "key": "C", "text": "Vì lactôzơ bám chặt vào vùng khởi động (P) làm hỏng cấu trúc của enzim" },
+      { "key": "D", "text": "Vì các gen Z, Y, A bị cắt bỏ hoàn toàn khỏi vùng mã hóa của vi khuẩn" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khi môi trường không có chất cảm ứng lactôzơ, prôtêin ức chế do gen điều hòa R tạo ra vẫn giữ nguyên cấu hình không gian có hoạt tính, liên kết với vùng vận hành O (Operator) và chặn đường đi của ARN pôlimeraza, khiến nhóm gen cấu trúc Z, Y, A ở trạng thái tắt.",
+    "topic": "Điều hòa hoạt động gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Dạng đột biến cấu trúc NST nào sau đây KHÔNG làm thay đổi số lượng gen trên một NST nhưng làm thay đổi trình tự sắp xếp của các gen trên NST đó?",
+    "options": [
+      { "key": "A", "text": "Mất đoạn NST" },
+      { "key": "B", "text": "Lặp đoạn NST" },
+      { "key": "C", "text": "Đảo đoạn NST" },
+      { "key": "D", "text": "Lệch bội thể một (2n - 1)" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đảo đoạn NST là hiện tượng một đoạn NST bị đứt ra, quay 180 độ rồi gắn lại vị trí cũ. Dạng đột biến này giữ nguyên số lượng gen trên NST, chỉ thay đổi trật tự phân bố gen (ít ảnh hưởng sức sống nhất, góp phần tạo ra các nòi/thứ mới trong loài).",
+    "topic": "Đột biến cấu trúc NST",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở một loài thực vật, khi cho cây hoa đỏ có kiểu gen dị hợp hai cặp gen (AaBb) tự thụ phấn, đời con F1 thu được tỉ lệ kiểu hình 9 cây hoa đỏ : 7 cây hoa trắng. Kiểu tương tác giữa hai cặp gen này là gì?",
+    "options": [
+      { "key": "A", "text": "Tương tác át chế trội kiểu 12 : 3 : 1" },
+      { "key": "B", "text": "Tương tác cộng gộp" },
+      { "key": "C", "text": "Tương tác bổ sung kiểu 9 : 7" },
+      { "key": "D", "text": "Tác động đa hiệu của gen" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tỉ lệ 9 : 7 = 9 A_B_ : (3 A_bb + 3 aaB_ + 1 aabb) là kết quả biến dạng của tỉ lệ 9 : 3 : 3 : 1 (tổng 16 tổ hợp). Khi có mặt đồng thời cả hai alen trội A và B mới tổng hợp được sắc tố đỏ, còn thiếu một trong hai (hoặc thiếu cả hai) đều cho hoa trắng – đặc trưng của tương tác bổ sung kiểu 9 : 7.",
+    "topic": "Mở rộng quy luật Mendel – Tương tác gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong công tác chọn giống thực vật, phương pháp nào sau đây giúp tạo ra dòng thuần chủng đồng hợp về tất cả các cặp gen trong thời gian ngắn nhất từ một cây lai F1 dị hợp?",
+    "options": [
+      { "key": "A", "text": "Cho cây lai F1 tự thụ phấn liên tiếp qua 15 thế hệ" },
+      { "key": "B", "text": "Nuôi cấy hạt phấn (tế bào đơn bội n) trong ống nghiệm rồi gây lưỡng bội hóa bằng cônsixin" },
+      { "key": "C", "text": "Chiết cành từ cây lai F1 để nhân bản vô tính" },
+      { "key": "D", "text": "Dung hợp tế bào trần giữa cây F1 và một loài thực vật họ khác" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hạt phấn mang bộ NST đơn bội (n). Khi nuôi cấy hạt phấn phát triển thành mô/cây đơn bội rồi xử lý cônsixin để lưỡng bội hóa thành cây 2n, mọi cặp alen đều ở trạng thái đồng hợp (AA hoặc aa), tạo ngay dòng thuần chủng chỉ trong một thế hệ. Chiết cành tạo cây con giống hệt cây F1 vẫn dị hợp.",
+    "topic": "Ứng dụng di truyền học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG về hiện tượng hoán vị gen do T. H. Morgan phát hiện?",
+    "options": [
+      { "key": "A", "text": "Xảy ra do sự trao đổi chéo giữa các crômatit khác nguồn gốc trong cặp NST tương đồng ở kì đầu giảm phân I." },
+      { "key": "B", "text": "Tần số hoán vị gen tỉ lệ thuận với khoảng cách giữa hai gen trên cùng một NST và không vượt quá 50%." },
+      { "key": "C", "text": "Hoán vị gen làm tăng số biến dị tổ hợp, cung cấp nguyên liệu cho chọn giống và tiến hóa." },
+      { "key": "D", "text": "Hai gen nằm càng gần nhau trên NST thì tần số hoán vị gen càng lớn hơn 50%." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Hoán vị gen xảy ra ở kì đầu giảm phân I nhờ trao đổi chéo giữa hai crômatit khác nguồn trong cặp tương đồng; tần số hoán vị tỉ lệ thuận với khoảng cách (nên gần nhau thì tần số nhỏ) và tối đa không vượt quá 50%. Vì vậy D sai.",
+    "topic": "Liên kết gen và hoán vị gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong quần xã sinh vật, những ví dụ nào sau đây thể hiện mối quan hệ CỘNG SINH (cả hai loài cùng có lợi và gắn bó mật thiết)?",
+    "options": [
+      { "key": "A", "text": "Vi khuẩn cố định đạm Rhizobium sống trong nốt sần rễ cây họ Đậu." },
+      { "key": "B", "text": "Nấm và tảo đơn bào (hoặc vi khuẩn lam) kết hợp tạo thành địa y." },
+      { "key": "C", "text": "Cây tầm gửi sống bám trên thân cây gỗ lớn để hút nước và muối khoáng." },
+      { "key": "D", "text": "Cá ép bám vào thân cá lớn để di chuyển và ăn thức ăn thừa." }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Vi khuẩn Rhizobium cung cấp đạm cho cây họ Đậu và nhận lại chất hữu cơ; nấm cung cấp nước/khoáng cho tảo và nhận chất dinh dưỡng từ tảo quang hợp (địa y) đều là quan hệ cộng sinh. Tầm gửi sống bám cây gỗ là ký sinh (C); cá ép bám cá lớn là hội sinh (D).",
+    "topic": "Sinh thái học – Quần xã sinh vật",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Di truyền ngoài nhân (gen nằm trong ti thể hoặc lục lạp) có đặc điểm kết quả phép lai thuận và phép lai nghịch giống nhau, đồng thời kiểu hình đời con luôn biểu hiện giống bố.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Trong di truyền qua tế bào chất (ngoài nhân), phép lai thuận và phép lai nghịch cho kết quả KHÁC nhau và đời con luôn biểu hiện kiểu hình giống MẸ (vì khi thụ tinh, giao tử đực hầu như chỉ truyền nhân, còn hợp tử nhận tế bào chất chứa ti thể/lục lạp từ tế bào trứng của mẹ).",
+    "topic": "Di truyền ngoài nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Một gen có chiều dài L = 408 nm (tương đương 4080 Å) và có tổng số 3120 liên kết hiđrô. Hãy tính số nuclêôtit loại Guanin (G) của gen này.",
+    "options": [],
+    "correctAnswer": 720,
+    "tolerance": 0.01,
+    "explanation": "Tổng số nuclêôtit của gen là N = (2 × 4080) / 3,4 = 2400 nuclêôtit. Ta có hệ phương trình: 2A + 2G = 2400 và 2A + 3G = 3120. Trừ hai phương trình vế theo vế thu được G = 3120 - 2400 = 720 nuclêôtit.",
+    "topic": "Bài tập ADN – Nuclêôtit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một phân tử mARN trưởng thành dài 5100 Å (gồm 1 bộ ba mở đầu và 1 bộ ba kết thúc) tham gia dịch mã tổng hợp prôtêin. Số lượng axit amin có trong phân tử prôtêin hoàn chỉnh (sau khi cắt bỏ axit amin mở đầu) được tổng hợp từ mARN này là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "500" },
+      { "key": "B", "text": "499" },
+      { "key": "C", "text": "498" },
+      { "key": "D", "text": "1498" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Số ribônuclêôtit của mARN là rN = 5100 / 3,4 = 1500. Số bộ ba trên mARN là 1500 / 3 = 500 bộ ba. Trừ 1 bộ ba kết thúc không mã hóa axit amin và trừ thêm 1 axit amin mở đầu bị cắt bỏ ở prôtêin hoàn chỉnh: 500 - 2 = 498 axit amin.",
+    "topic": "Cơ chế di truyền cấp độ phân tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở người, bệnh mù màu đỏ – lục do gen lặn (m) nằm trên vùng không tương đồng của NST giới tính X quy định, alen trội (M) quy định nhìn màu bình thường. Một cặp vợ chồng đều nhìn màu bình thường sinh được một người con trai bị mù màu. Kết luận nào sau đây CHẮC CHẮN ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Người bố mang kiểu gen dị hợp X^M X^m" },
+      { "key": "B", "text": "Người mẹ mang kiểu gen dị hợp X^M X^m và đã truyền alen X^m cho con trai" },
+      { "key": "C", "text": "Tất cả các người con gái của cặp vợ chồng này đều sẽ bị bệnh mù màu" },
+      { "key": "D", "text": "Người con trai nhận alen bệnh X^m từ người bố" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Người bố nhìn bình thường có kiểu gen X^M Y, truyền NST Y cho con trai. Người con trai bị bệnh có kiểu gen X^m Y nên chắc chắn nhận giao tử X^m từ mẹ. Vì mẹ nhìn bình thường nên mẹ phải có kiểu gen dị hợp X^M X^m.",
+    "topic": "Di truyền liên kết với giới tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo học thuyết tiến hóa tổng hợp hiện đại, nhân tố tiến hóa nào sau đây làm thay đổi tần số alen một cách vô hướng và có thể nhanh chóng làm nghèo vốn gen ở các quần thể có kích thước nhỏ?",
+    "options": [
+      { "key": "A", "text": "Chọn lọc tự nhiên" },
+      { "key": "B", "text": "Các yếu tố ngẫu nhiên (phiêu bạt di truyền)" },
+      { "key": "C", "text": "Giao phối ngẫu nhiên" },
+      { "key": "D", "text": "Cách li địa lí" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Các yếu tố ngẫu nhiên (bão, lũ, cháy rừng, hiệu ứng thắt cổ chai hay kẻ sáng lập) làm thay đổi tần số alen không theo một chiều hướng xác định (vô hướng), thậm chí có thể loại bỏ hoàn toàn một alen có lợi ở quần thể kích thước nhỏ, làm nghèo vốn gen.",
+    "topic": "Tiến hóa – Các nhân tố tiến hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong quy trình công nghệ gen tạo ADN tái tổ hợp để sản xuất hoocmôn insulin người ở vi khuẩn E. coli, vai trò của enzim ligaza (ADN ligaza) là gì?",
+    "options": [
+      { "key": "A", "text": "Cắt plasmit và ADN tế bào cho tại các trình tự nuclêôtit xác định" },
+      { "key": "B", "text": "Nối đoạn gen mã hóa insulin với phân tử thể truyền (plasmit) đã mở vòng tạo thành ADN tái tổ hợp" },
+      { "key": "C", "text": "Phân hủy màng tế bào vi khuẩn để đưa plasmit vào bên trong" },
+      { "key": "D", "text": "Kích thích vi khuẩn nhân đôi nhanh hơn trong môi trường nuôi cấy" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Enzim cắt giới hạn (restrictaza) cắt gen cần chuyển và thể truyền tạo các đầu dính khớp nhau; sau đó enzim nối ligaza xúc tác hình thành liên kết phôtphođieste để ghép nối hai đoạn ADN thành phân tử ADN tái tổ hợp hoàn chỉnh.",
+    "topic": "Ứng dụng di truyền học – Công nghệ gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét một chuỗi thức ăn trên đồng cỏ: Cỏ → Châu chấu → Ếch đồng → Rắn → Đại bàng. Giả sử hiệu suất sinh thái giữa hai bậc dinh dưỡng kế tiếp đều là 10%. Nếu sản lượng sinh vật của bậc dinh dưỡng cấp 1 (Cỏ) đạt 20 000 kcal, năng lượng tích lũy ở bậc dinh dưỡng của Rắn là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "2 000 kcal" },
+      { "key": "B", "text": "200 kcal" },
+      { "key": "C", "text": "20 kcal" },
+      { "key": "D", "text": "2 kcal" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bậc 1 (Cỏ) = 20 000 kcal → Bậc 2 (Châu chấu) = 20 000 × 10% = 2 000 kcal → Bậc 3 (Ếch đồng) = 2 000 × 10% = 200 kcal → Bậc 4 (Rắn) = 200 × 10% = 20 kcal.",
+    "topic": "Sinh thái học – Dòng năng lượng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG theo quan điểm của học thuyết tiến hóa tổng hợp hiện đại?",
+    "options": [
+      { "key": "A", "text": "Tiến hóa nhỏ là quá trình làm biến đổi cấu trúc di truyền của quần thể (tần số alen và thành phần kiểu gen)." },
+      { "key": "B", "text": "Cách li sinh sản đánh dấu sự hình thành loài mới từ các quần thể phân li." },
+      { "key": "C", "text": "Chọn lọc tự nhiên tác động trực tiếp lên kiểu gen, hoàn toàn không phụ thuộc vào kiểu hình." },
+      { "key": "D", "text": "Giao phối không ngẫu nhiên không làm thay đổi tần số alen nhưng làm tăng tỉ lệ kiểu gen đồng hợp tử và giảm tỉ lệ dị hợp tử." }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Tiến hóa nhỏ biến đổi vốn gen quần thể; cách li sinh sản chốt lại quá trình hình thành loài; giao phối không ngẫu nhiên chỉ đổi thành phần kiểu gen (tăng đồng hợp, giảm dị hợp) mà giữ nguyên tần số alen. Phương án C sai vì chọn lọc tự nhiên tác động trực tiếp lên kiểu hình, gián tiếp chọn lọc kiểu gen.",
+    "topic": "Tiến hóa – Học thuyết tiến hóa hiện đại",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Diễn thế nguyên sinh luôn khởi đầu từ môi trường chưa có sinh vật (như đảo đá mới nổi hoặc tro tàn núi lửa) và nếu điều kiện thuận lợi sẽ hình thành quần xã đỉnh cực tương đối ổn định.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Khác với diễn thế thứ sinh (khởi đầu từ môi trường đã có quần xã sinh vật từng sống), diễn thế nguyên sinh bắt đầu từ nơi trống trơn chưa có sinh vật và biến đổi tuần tự đến quần xã tương đối ổn định (quần xã đỉnh cực).",
+    "topic": "Sinh thái học – Diễn thế sinh thái",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Một quần thể thực vật tự thụ phấn có cấu trúc di truyền ở thế hệ xuất phát (P) là: 0,4 AA : 0,4 Aa : 0,2 aa. Giả sử không chịu tác động của các nhân tố tiến hóa khác. Theo lí thuyết, tỉ lệ kiểu gen đồng hợp trội (AA) trong quần thể ở thế hệ F2 là bao nhiêu (nhập số thập phân, ví dụ 0.45)?",
+    "options": [],
+    "correctAnswer": 0.55,
+    "tolerance": 0.01,
+    "explanation": "Sau n = 2 thế hệ tự thụ phấn, tỉ lệ dị hợp Aa giảm còn 0,4 / (2^2) = 0,1. Phần dị hợp giảm đi (0,4 - 0,1 = 0,3) được chia đều cho hai kiểu gen đồng hợp, tức AA tăng thêm 0,3 / 2 = 0,15. Do đó ở F2, tỉ lệ AA = 0,4 + 0,15 = 0,55.",
+    "topic": "Di truyền học quần thể",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở một loài thực vật, alen A (thân cao) trội hoàn toàn so với a (thân thấp), alen B (hoa đỏ) trội hoàn toàn so với b (hoa trắng), hai cặp gen cùng nằm trên một cặp NST thường. Cho cây dị hợp 2 cặp gen có kiểu gen AB/ab lai phân tích (× ab/ab), thu được ở đời con Fa tổng cộng 400 cây, trong đó có 40 cây thân cao, hoa trắng (Ab/ab). Tần số hoán vị gen (f) trong phép lai trên là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "10%" },
+      { "key": "B", "text": "20%" },
+      { "key": "C", "text": "40%" },
+      { "key": "D", "text": "25%" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trong phép lai phân tích, cây đồng hợp lặn ab/ab chỉ cho 1 loại giao tử ab (100%). Cây thân cao, hoa trắng (Ab/ab) có tỉ lệ = 40 / 400 = 10%, bằng đúng tỉ lệ giao tử hoán vị Ab tạo ra từ cây AB/ab. Vì hai giao tử hoán vị Ab và aB có tỉ lệ bằng nhau (= f/2), nên tần số hoán vị gen f = 2 × 10% = 20%.",
+    "topic": "Bài tập Hoán vị gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở ruồi giấm (Drosophila melanogaster), lai ruồi cái thân xám, cánh dài thuần chủng với ruồi đực thân đen, cánh cụt thu được F1 đồng loạt thân xám, cánh dài. Cho ruồi đực F1 lai phân tích với ruồi cái thân đen, cánh cụt thu được đời con Fa có tỉ lệ 1 thân xám, cánh dài : 1 thân đen, cánh cụt. Kết quả này chứng tỏ điều gì?",
+    "options": [
+      { "key": "A", "text": "Hai cặp gen phân li độc lập trên hai cặp NST thường khác nhau" },
+      { "key": "B", "text": "Hai gen cùng nằm trên một cặp NST thường và ở ruồi giấm đực không xảy ra hoán vị gen (liên kết hoàn toàn)" },
+      { "key": "C", "text": "Hai tính trạng di truyền theo quy luật tương tác cộng gộp" },
+      { "key": "D", "text": "Gen quy định tính trạng nằm trong ti thể của ruồi giấm đực" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nếu phân li độc lập, phép lai phân tích dị hợp 2 cặp gen sẽ cho tỉ lệ 1:1:1:1. Việc chỉ xuất hiện 2 kiểu hình giống bố mẹ ban đầu (tỉ lệ 1:1) chứng tỏ hai gen cùng nằm trên một cặp NST thường (BV/bv) và ở ruồi giấm đực không xảy ra trao đổi chéo (liên kết gen hoàn toàn).",
+    "topic": "Liên kết gen và hoán vị gen",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở một loài thực vật, thực hiện phép lai giữa cây tứ bội có kiểu gen AAaa với cây lưỡng bội có kiểu gen Aa. Biết các cây giảm phân bình thường, cây tứ bội chỉ tạo giao tử 2n có sức sống, cây lưỡng bội tạo giao tử n có sức sống. Theo lí thuyết, tỉ lệ cây có kiểu gen đồng hợp lặn (aaa) ở đời con là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "1/4" },
+      { "key": "B", "text": "1/6" },
+      { "key": "C", "text": "1/12" },
+      { "key": "D", "text": "1/36" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cây tứ bội AAaa giảm phân bình thường tạo giao tử 2n với tỉ lệ: 1/6 AA : 4/6 Aa : 1/6 aa. Cây lưỡng bội Aa giảm phân cho 1/2 A : 1/2 a. Hợp tử đồng hợp lặn aaa được tạo thành từ sự kết hợp (1/6 aa) × (1/2 a) = 1/12.",
+    "topic": "Di truyền đa bội",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Phân tích một phả hệ bệnh di truyền P ở người: cặp vợ chồng ở thế hệ I đều hoàn toàn bình thường nhưng sinh được một người con gái ở thế hệ II mắc bệnh P. Người con gái mắc bệnh này kết hôn với một người đàn ông bình thường có kiểu gen dị hợp mang alen gây bệnh. Nhận định nào sau đây ĐÚNG về quy luật di truyền của bệnh P và xác suất sinh con đầu lòng bị bệnh của cặp vợ chồng thế hệ II?",
+    "options": [
+      { "key": "A", "text": "Bệnh do gen trội trên NST thường quy định; xác suất sinh con bệnh là 25%" },
+      { "key": "B", "text": "Bệnh do gen lặn nằm trên vùng không tương đồng của NST X quy định; xác suất sinh con bệnh là 50%" },
+      { "key": "C", "text": "Bệnh do gen lặn nằm trên NST thường quy định; xác suất sinh con đầu lòng bị bệnh là 50%" },
+      { "key": "D", "text": "Bệnh do gen lặn nằm trên NST thường quy định; xác suất sinh con đầu lòng bị bệnh là 25%" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bố mẹ bình thường sinh con gái bị bệnh → bệnh do gen lặn quy định (bố mẹ đều dị hợp). Nếu gen lặn nằm trên NST X, người bố bình thường (X^A Y) không thể sinh con gái bị bệnh (X^a X^a), nên gen chắc chắn nằm trên NST thường. Cặp vợ chồng II gồm vợ (aa) × chồng dị hợp (Aa) sinh con có tỉ lệ 1 Aa : 1 aa, tức xác suất con đầu lòng bị bệnh là 50%.",
+    "topic": "Di truyền học người – Phả hệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những nhận định nào sau đây ĐÚNG về sinh thái học quần thể và quần xã sinh vật?",
+    "options": [
+      { "key": "A", "text": "Khi kích thước quần thể giảm xuống dưới mức tối thiểu, quần thể dễ bị suy thoái do giao phối gần và mất hiệu quả nhóm." },
+      { "key": "B", "text": "Đường cong tăng trưởng hình chữ J chỉ xảy ra trong điều kiện môi trường không bị giới hạn nguồn sống và không gian." },
+      { "key": "C", "text": "Quần xã có độ đa dạng loài càng cao và lưới thức ăn càng phức tạp thì tính ổn định trước biến động càng lớn." },
+      { "key": "D", "text": "Khi mật độ cá thể vượt quá sức chứa môi trường, sự cạnh tranh cùng loài giảm xuống để đảm bảo mọi cá thể đều sinh trưởng tối đa." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Cả A, B, C đều là những nguyên lý chuẩn của sinh thái học quần thể và quần xã. Phương án D sai vì khi mật độ vượt quá sức chứa, cạnh tranh cùng loài tăng rất mạnh nhằm tự điều chỉnh mật độ quần thể trở về trạng thái cân bằng.",
+    "topic": "Sinh thái học – Quần thể & Quần xã",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khi xảy ra đột biến mất 1 cặp nuclêôtit tại vị trí bộ ba thứ 3 sau bộ ba mở đầu trong vùng mã hóa của gen, trình tự các axit amin từ vị trí đột biến đến cuối chuỗi pôlipeptit vẫn được giữ nguyên hoàn toàn.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Đột biến mất 1 cặp nuclêôtit trong vùng mã hóa gây ra hiện tượng dịch khung đọc mã di truyền (frameshift), làm thay đổi toàn bộ các bộ ba từ điểm đột biến trở về cuối gen nên trình tự axit amin phía sau thường bị thay đổi nghiêm trọng (hoặc xuất hiện bộ ba kết thúc sớm).",
+    "topic": "Cơ chế di truyền và biến dị",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong các nhân tố tiến hóa theo học thuyết hiện đại, đột biến, di – nhập gen, chọn lọc tự nhiên và các yếu tố ngẫu nhiên đều có thể làm thay đổi tần số alen của quần thể; riêng giao phối không ngẫu nhiên không làm thay đổi tần số alen mà chỉ làm biến đổi thành phần kiểu gen.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Giao phối không ngẫu nhiên (tự thụ phấn, giao phối cận huyết, giao phối có chọn lọc) chỉ phân bố lại các alen thành tỉ lệ kiểu gen đồng hợp tăng dần và dị hợp giảm dần, giữ nguyên tần số tương đối của các alen qua các thế hệ.",
+    "topic": "Tiến hóa – Các nhân tố tiến hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Ở một loài thực vật giao phấn ngẫu nhiên, alen A quy định hoa đỏ trội hoàn toàn so với alen a quy định hoa trắng. Một quần thể đang ở trạng thái cân bằng di truyền Hardy–Weinberg có tỉ lệ cây hoa trắng chiếm 36%. Theo lí thuyết, trong tổng số các cây hoa đỏ của quần thể này, tỉ lệ cây hoa đỏ có kiểu gen dị hợp (Aa) là bao nhiêu (nhập dưới dạng số thập phân, ví dụ 0.25)?",
+    "options": [],
+    "correctAnswer": 0.75,
+    "tolerance": 0.01,
+    "explanation": "Quần thể cân bằng có aa = q^2 = 0,36 → q(a) = 0,6 và p(A) = 1 - 0,6 = 0,4. Cấu trúc di truyền quần thể là: 0,16 AA : 0,48 Aa : 0,36 aa. Tổng số cây hoa đỏ chiếm 0,16 + 0,48 = 0,64. Do đó, tỉ lệ cây dị hợp Aa trong tổng số cây hoa đỏ là 0,48 / 0,64 = 0,75.",
+    "topic": "Bài tập Di truyền học quần thể",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

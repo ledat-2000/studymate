@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ có phần đặt trong ngoặc vuông [ed] được phát âm KHÁC với các từ còn lại:",
+    "options": [
+      { "key": "A", "text": "work[ed]" },
+      { "key": "B", "text": "wash[ed]" },
+      { "key": "C", "text": "need[ed]" },
+      { "key": "D", "text": "laugh[ed]" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quy tắc phát âm đuôi -ed: phát âm là /ɪd/ sau âm /t/ hoặc /d/ (need -> needed /ˈniːdɪd/). Các từ worked (/wɜːrkt/), washed (/wɒʃt/) và laughed (/lɑːft/) đều kết thúc bằng phụ âm vô thanh (/k/, /ʃ/, /f/) nên -ed phát âm là /t/.",
+    "topic": "Ngữ âm – Phát âm đuôi -ed",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ có trọng âm chính rơi vào âm tiết KHÁC với ba từ còn lại:",
+    "options": [
+      { "key": "A", "text": "happy" },
+      { "key": "B", "text": "mother" },
+      { "key": "C", "text": "decide" },
+      { "key": "D", "text": "teacher" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Danh từ và tính từ hai âm tiết thường có trọng âm rơi vào âm tiết thứ nhất: 'happy /ˈhæpi/, 'mother /ˈmʌðə(r)/, 'teacher /ˈtiːtʃə(r)/. Riêng động từ hai âm tiết de'cide /dɪˈsaɪd/ có trọng âm rơi vào âm tiết thứ hai.",
+    "topic": "Ngữ âm – Trọng âm từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng hoàn thành câu sau (Thì động từ):\n\"When I ______ home yesterday evening, my mother was cooking dinner.\"",
+    "options": [
+      { "key": "A", "text": "come" },
+      { "key": "B", "text": "came" },
+      { "key": "C", "text": "was coming" },
+      { "key": "D", "text": "have come" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Diễn tả một hành động ngắn xảy ra chen ngang (\"came home\") trong khi một hành động khác đang diễn ra tại một thời điểm quá khứ (\"was cooking\"). Hành động chen ngang chia ở thì quá khứ đơn (came).",
+    "topic": "Ngữ pháp – Thì động từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đại từ quan hệ thích hợp điền vào chỗ trống:\n\"The student ______ won the first prize in the English contest is my classmate.\"",
+    "options": [
+      { "key": "A", "text": "which" },
+      { "key": "B", "text": "whom" },
+      { "key": "C", "text": "who" },
+      { "key": "D", "text": "whose" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Danh từ đứng trước là \"The student\" (chỉ người) và đại từ quan hệ đóng vai trò chủ ngữ cho động từ \"won\" phía sau, nên phải dùng \"who\". (\"whom\" chỉ làm tân ngữ, \"which\" chỉ vật, \"whose\" chỉ sở hữu).",
+    "topic": "Ngữ pháp – Mệnh đề quan hệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn dạng đúng của động từ trong câu điều kiện loại 1:\n\"If we plant more trees around the school, the air ______ much fresher.\"",
+    "options": [
+      { "key": "A", "text": "will become" },
+      { "key": "B", "text": "would become" },
+      { "key": "C", "text": "became" },
+      { "key": "D", "text": "would have become" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Câu điều kiện loại 1 diễn tả giả thiết có thật ở hiện tại hoặc tương lai: If + S + V(hiện tại đơn), S + will/can + V(nguyên thể). Mệnh đề điều kiện có động từ \"plant\" (hiện tại đơn) nên mệnh đề chính dùng \"will become\".",
+    "topic": "Ngữ pháp – Câu điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong chủ điểm \"The Green Movement\" (Sống xanh – Lớp 12), những từ/cụm từ tiếng Anh nào sau đây gắn với ý nghĩa bảo vệ môi trường tích cực?",
+    "options": [
+      { "key": "A", "text": "renewable energy (năng lượng tái tạo)" },
+      { "key": "B", "text": "eco-friendly (thân thiện với môi trường)" },
+      { "key": "C", "text": "biodegradable (có thể phân hủy sinh học)" },
+      { "key": "D", "text": "deforestation (nạn phá rừng)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Các khái niệm \"renewable energy\", \"eco-friendly\" và \"biodegradable\" đều chỉ giải pháp tích cực bảo vệ hệ sinh thái. Riêng \"deforestation\" là nạn chặt phá rừng, tác nhân gây hại cho môi trường.",
+    "topic": "Từ vựng THPT – Sống xanh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG cấu trúc câu bị động (Passive Voice) trong tiếng Anh:",
+    "options": [
+      { "key": "A", "text": "This bridge was built in 2010." },
+      { "key": "B", "text": "English is spoken in many countries around the world." },
+      { "key": "C", "text": "The homework is doing by Tom at the moment." },
+      { "key": "D", "text": "The letter was wrote yesterday afternoon." }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Công thức bị động chuẩn là be + V3/ed (quá khứ phân từ): \"was built\" và \"is spoken\" đều đúng. Câu C sai vì thiếu \"being\" và sai dạng động từ (phải là \"is being done\"); câu D sai phân từ của \"write\" (phải là \"was written\").",
+    "topic": "Ngữ pháp – Câu bị động",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong câu điều kiện loại 2 (diễn tả giả thiết không có thật ở hiện tại), động từ ở mệnh đề \"if\" được chia ở thì quá khứ đơn, và động từ \"to be\" có thể dùng \"were\" cho tất cả các ngôi.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Công thức câu điều kiện loại 2 là: If + S + V2/ed (to be dùng were cho mọi ngôi trong văn phong chuẩn), S + would/could + V(nguyên thể).",
+    "topic": "Ngữ pháp – Câu điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ có phần nguyên âm đặt trong ngoặc vuông [a] được phát âm KHÁC với các từ còn lại:",
+    "options": [
+      { "key": "A", "text": "c[a]re" },
+      { "key": "B", "text": "sh[a]re" },
+      { "key": "C", "text": "prep[a]re" },
+      { "key": "D", "text": "st[a]rt" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Trong ba từ care /keə(r)/, share /ʃeə(r)/ và prepare /prɪˈpeə(r)/, phần chữ cái \"a\" (trong nhóm -are) phát âm là /eə/. Riêng start /stɑːt/ phát âm là /ɑː/.",
+    "topic": "Ngữ âm – Nguyên âm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ có vị trí trọng âm chính KHÁC với ba từ còn lại:",
+    "options": [
+      { "key": "A", "text": "environment" },
+      { "key": "B", "text": "pollution" },
+      { "key": "C", "text": "energy" },
+      { "key": "D", "text": "development" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Từ en'vironment /ɪnˈvaɪrənmənt/, pol'lution /pəˈluːʃn/, và de'velopment /dɪˈveləpmənt/ đều có trọng âm chính rơi vào âm tiết thứ 2. Riêng 'energy /ˈenədʒi/ có trọng âm rơi vào âm tiết thứ 1.",
+    "topic": "Ngữ âm – Trọng âm từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng hoàn thành câu bị động ở thì hiện tại hoàn thành:\n\"Many endangered species ______ by strict wildlife protection laws in recent years.\"",
+    "options": [
+      { "key": "A", "text": "have saved" },
+      { "key": "B", "text": "have been saved" },
+      { "key": "C", "text": "were saved" },
+      { "key": "D", "text": "are saving" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cụm từ \"in recent years\" là dấu hiệu của thì hiện tại hoàn thành; chủ ngữ \"Many endangered species\" chịu tác động (được cứu) nên dùng thể bị động: have + been + V3/ed -> \"have been saved\".",
+    "topic": "Ngữ pháp – Câu bị động",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ vựng phù hợp nhất theo chủ điểm lớp 12 để điền vào chỗ trống:\n\"Rapid ______ has pushed millions of rural residents to move into big cities in search of better job opportunities.\"",
+    "options": [
+      { "key": "A", "text": "urbanisation" },
+      { "key": "B", "text": "extinction" },
+      { "key": "C", "text": "irrigation" },
+      { "key": "D", "text": "hospitality" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"Urbanisation\" nghĩa là quá trình đô thị hóa, khớp với ngữ cảnh người dân nông thôn di cư lên thành phố lớn tìm việc làm. Các từ còn lại: extinction (sự tuyệt chủng), irrigation (tưới tiêu), hospitality (lòng hiếu khách).",
+    "topic": "Từ vựng THPT – Đô thị hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu có nghĩa GẦN NHẤT với câu gốc sau đây:\n\"Nam didn't review the grammar notes carefully, so he made several mistakes in the mock test.\"",
+    "options": [
+      { "key": "A", "text": "If Nam had reviewed the grammar notes carefully, he wouldn't have made several mistakes in the mock test." },
+      { "key": "B", "text": "If Nam reviewed the grammar notes carefully, he wouldn't make several mistakes in the mock test." },
+      { "key": "C", "text": "Had Nam reviewed the grammar notes carefully, he would have made several mistakes in the mock test." },
+      { "key": "D", "text": "If Nam hasn't reviewed the grammar notes carefully, he won't make several mistakes in the mock test." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Câu gốc diễn tả nguyên nhân – kết quả đã xảy ra trong quá khứ (\"didn't review... made\"). Khi viết lại bằng câu điều kiện giả định trái với quá khứ, phải dùng câu điều kiện loại 3: If + S + had + V3/ed, S + would (not) + have + V3/ed.",
+    "topic": "Viết lại câu – Câu điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng đại từ hoặc trạng từ quan hệ ĐÚNG quy tắc ngữ pháp tiếng Anh:",
+    "options": [
+      { "key": "A", "text": "Ha Noi, which is the capital of Viet Nam, attracts millions of tourists every year." },
+      { "key": "B", "text": "The man that you met yesterday is our new English teacher." },
+      { "key": "C", "text": "My brother, that works in Da Nang, will visit us next week." },
+      { "key": "D", "text": "This is the peaceful village where I grew up." }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Câu A dùng \"which\" đúng trong mệnh đề quan hệ không xác định (có dấu phẩy). Câu B dùng \"that\" đúng trong mệnh đề quan hệ xác định. Câu D dùng trạng từ quan hệ \"where\" thay cho \"in which\" chỉ nơi chốn. Câu C sai vì KHÔNG được dùng \"that\" trong mệnh đề quan hệ không xác định sau dấu phẩy (phải dùng \"who\").",
+    "topic": "Ngữ pháp – Mệnh đề quan hệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khi chuyển câu trực tiếp \"I will submit the assignment tomorrow,\" Lan said. sang câu gián tiếp với động từ tường thuật \"said\" ở quá khứ, ta viết là \"Lan said she would submit the assignment the next day.\"",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Khi chuyển sang câu gián tiếp với động từ tường thuật ở quá khứ: đại từ \"I\" đổi thành \"she\", \"will\" lùi thì thành \"would\", và trạng từ thời gian \"tomorrow\" đổi thành \"the next day\" (hoặc \"the following day\").",
+    "topic": "Ngữ pháp – Câu tường thuật",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong văn viết chuẩn, ta có thể đặt đại từ quan hệ \"who\" ngay sau giới từ để chỉ người, ví dụ: \"The teacher to who I spoke is very kind.\"",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Khi giới từ được đặt ngay trước đại từ quan hệ chỉ người, bắt buộc phải dùng \"whom\" (\"The teacher to whom I spoke...\"), không dùng \"who\" hay \"that\".",
+    "topic": "Ngữ pháp – Mệnh đề quan hệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng hoàn thành cấu trúc so sánh kép (Double Comparative):\n\"The more we learn about artificial intelligence, ______ we understand its potential impact on future careers.\"",
+    "options": [
+      { "key": "A", "text": "the best" },
+      { "key": "B", "text": "the better" },
+      { "key": "C", "text": "better than" },
+      { "key": "D", "text": "more better" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cấu trúc so sánh kép \"càng... càng...\": The + dạng so sánh hơn + S + V, the + dạng so sánh hơn + S + V. Dạng so sánh hơn của trạng từ \"well\" là \"better\", do đó đáp án đúng là \"the better\".",
+    "topic": "Ngữ pháp – So sánh kép",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn phân từ thích hợp để rút gọn mệnh đề trạng ngữ cùng chủ ngữ:\n\"______ from the top of the mountain, the coastal city looks breathtaking at sunset.\"",
+    "options": [
+      { "key": "A", "text": "Seeing" },
+      { "key": "B", "text": "Having seen" },
+      { "key": "C", "text": "Seen" },
+      { "key": "D", "text": "To see" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Chủ ngữ của mệnh đề chính là \"the coastal city\" (thành phố ven biển). Thành phố không tự thực hiện hành động nhìn mà \"được nhìn\" từ đỉnh núi (nghĩa bị động), nên ta dùng quá khứ phân từ (V3/ed): \"Seen\".",
+    "topic": "Ngữ pháp – Rút gọn mệnh đề",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cụm động từ (phrasal verb) phù hợp nhất với chủ điểm \"Lifelong Learning\" (Học tập suốt đời):\n\"To keep ______ rapid technological changes, workers need to engage in lifelong learning.\"",
+    "options": [
+      { "key": "A", "text": "up with" },
+      { "key": "B", "text": "away from" },
+      { "key": "C", "text": "down on" },
+      { "key": "D", "text": "out of" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"Keep up with\" có nghĩa là bắt kịp, theo kịp với cái gì đó (như sự thay đổi nhanh chóng của công nghệ). Các cụm khác: keep away from (tránh xa), keep out of (tránh dính líu vào).",
+    "topic": "Từ vựng THPT – Cụm động từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn văn ngắn sau và trả lời câu hỏi:\n\"Artificial intelligence tools are increasingly used in high schools to provide instant feedback on students' writing and personalize practice exercises. By analyzing common mistakes, adaptive platforms allow learners to focus on weak areas at their own pace. Nevertheless, educators emphasize that AI cannot replace human teachers, whose empathy, moral guidance, and ability to inspire critical thinking remain irreplaceable in the classroom.\"\nÝ chính đúng nhất theo đoạn văn trên là gì?",
+    "options": [
+      { "key": "A", "text": "Công cụ AI sẽ sớm thay thế hoàn toàn giáo viên phổ thông trong tương lai gần." },
+      { "key": "B", "text": "AI hỗ trợ cá nhân hóa việc học hiệu quả, nhưng không thể thay thế sự đồng cảm và vai trò định hướng tư duy của giáo viên." },
+      { "key": "C", "text": "Học sinh trung học không nên dùng phần mềm học tập thích ứng vì dễ mắc lỗi viết." },
+      { "key": "D", "text": "Giáo viên hiện đại chỉ tập trung giảng đạo đức mà không cần ứng dụng công nghệ." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn văn nêu rõ lợi ích của AI (phản hồi tức thì, cá nhân hóa bài tập), đồng thời nhấn mạnh quan điểm của các nhà giáo dục: AI không thể thay thế sự đồng cảm, định hướng giá trị và khả năng truyền cảm hứng tư duy phản biện của giáo viên.",
+    "topic": "Đọc hiểu ngắn – Trí tuệ nhân tạo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ nối thích hợp chỉ sự nhượng bộ để hoàn thành câu:\n\"______ the heavy traffic during rush hour, she managed to arrive at the examination room on time.\"",
+    "options": [
+      { "key": "A", "text": "Although" },
+      { "key": "B", "text": "Even though" },
+      { "key": "C", "text": "Despite" },
+      { "key": "D", "text": "Because of" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Phía sau chỗ trống là một cụm danh từ (\"the heavy traffic during rush hour\"), không phải một mệnh đề S + V, nên loại \"Although\" và \"Even though\". Về nghĩa tương phản (giao thông đông đúc nhưng vẫn đến đúng giờ), ta chọn \"Despite\" (mặc dù), không dùng \"Because of\" (vì).",
+    "topic": "Ngữ pháp – Liên từ & Mệnh đề nhượng bộ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG cấu trúc đảo ngữ và sự hòa hợp chủ – vị:",
+    "options": [
+      { "key": "A", "text": "Not only does social media connect people globally, but it also spreads news rapidly." },
+      { "key": "B", "text": "Neither the students nor the teacher was informed about the schedule change." },
+      { "key": "C", "text": "No sooner had the bell rung than the students left the classroom." },
+      { "key": "D", "text": "Hardly had he arrived at the station than the train left." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A đảo ngữ đúng với \"Not only + trợ động từ + S + V\". Câu B chia động từ \"was\" hòa hợp đúng theo chủ ngữ gần nhất (\"the teacher\" – số ít) trong cấu trúc \"Neither... nor...\". Câu C dùng đúng cặp \"No sooner... than...\". Câu D sai vì \"Hardly\" phải đi với \"when\", không đi với \"than\".",
+    "topic": "Ngữ pháp – Đảo ngữ & Hòa hợp chủ vị",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong câu \"Governments must take urgent action to mitigate the effects of climate change.\", những từ nào sau đây có nghĩa GẦN NHẤT với từ \"mitigate\"?",
+    "options": [
+      { "key": "A", "text": "alleviate" },
+      { "key": "B", "text": "lessen" },
+      { "key": "C", "text": "aggravate" },
+      { "key": "D", "text": "intensify" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Động từ \"mitigate\" có nghĩa là làm giảm nhẹ, xoa dịu tác động tiêu cực. Hai từ đồng nghĩa gần nhất là \"alleviate\" và \"lessen\". Ngược lại, \"aggravate\" và \"intensify\" mang nghĩa làm trầm trọng hoặc dữ dội thêm.",
+    "topic": "Từ vựng THPT – Đồng nghĩa & Trái nghĩa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Câu \"She suggested that the school organize an environmental campaign next month.\" dùng động từ \"organize\" ở dạng nguyên thể không \"to\" là hoàn toàn đúng ngữ pháp.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Sau các động từ chỉ đề nghị, yêu cầu như \"suggest / recommend / insist + that + S + (should) + V(nguyên thể)\", động từ trong mệnh đề \"that\" có thể dùng dạng giả định thức nguyên thể không \"to\" cho mọi chủ ngữ (kể cả số ít như \"the school\").",
+    "topic": "Ngữ pháp – Thức giả định",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng hoàn thành câu đảo ngữ điều kiện loại 3 thể bị động:\n\"______ earlier, the coastal town would not have suffered such severe flood damage.\"",
+    "options": [
+      { "key": "A", "text": "Had the warning been issued" },
+      { "key": "B", "text": "If the warning issued" },
+      { "key": "C", "text": "Were the warning issued" },
+      { "key": "D", "text": "Should the warning be issued" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mệnh đề chính dùng \"would not have suffered\" là dấu hiệu của câu điều kiện loại 3. Khi đảo ngữ loại 3 (bỏ \"If\"), ta đưa \"Had\" lên đầu câu: Had + S + (been) + V3/ed. Vì \"the warning\" (cảnh báo) phải \"được ban hành\", đáp án chuẩn là \"Had the warning been issued\".",
+    "topic": "Ngữ pháp – Đảo ngữ câu điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cấu trúc đảo ngữ đúng sau cụm từ \"Not until\":\n\"Not until the final report was published ______ how serious the water contamination had become.\"",
+    "options": [
+      { "key": "A", "text": "local residents realized" },
+      { "key": "B", "text": "did local residents realize" },
+      { "key": "C", "text": "had local residents realized" },
+      { "key": "D", "text": "were local residents realized" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Với cấu trúc \"Not until + mệnh đề thời gian + mệnh đề chính đảo ngữ\", ta KHÔNG đảo ngữ ở mệnh đề ngay sau \"Not until\", mà chỉ đảo ngữ ở mệnh đề chính phía sau: trợ động từ + S + V(nguyên thể). Vì hành động ở quá khứ đơn nên đáp án là \"did local residents realize\".",
+    "topic": "Ngữ pháp – Đảo ngữ nâng cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ đúng tạo thành cụm kết hợp từ tự nhiên (collocation) trong ngữ cảnh nghề nghiệp lớp 12:\n\"Despite fierce competition in the job market, Mai's bilingual fluency and internship experience gave her a distinct ______ over other applicants.\"",
+    "options": [
+      { "key": "A", "text": "border" },
+      { "key": "B", "text": "edge" },
+      { "key": "C", "text": "rim" },
+      { "key": "D", "text": "frame" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thành ngữ/collocation \"give someone an edge over someone else\" (hoặc \"have a distinct edge over\") có nghĩa là mang lại lợi thế vượt trội so với những người khác. Các từ border, rim, frame chỉ cạnh/khung theo nghĩa vật lý, không dùng trong thành ngữ này.",
+    "topic": "Từ vựng THPT – Collocations & Thành ngữ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"For decades, conservation efforts largely relied on establishing isolated national parks. While these reserves protect core habitats, modern ecological studies indicate that fragmented sanctuaries restrict animal migration and reduce genetic diversity over generations. Consequently, biologists increasingly advocate wildlife corridors—continuous strips of natural habitat linking separate reserves—coupled with community-based stewardship so local residents benefit directly from preserving biodiversity.\"\nTheo đoạn văn, hạn chế cốt lõi của các vườn quốc gia biệt lập là gì?",
+    "options": [
+      { "key": "A", "text": "Chúng hoàn toàn không thể bảo vệ bất kỳ vùng sinh cảnh cốt lõi nào." },
+      { "key": "B", "text": "Sự chia cắt sinh cảnh hạn chế khả năng di cư của động vật và làm suy giảm đa dạng di truyền qua các thế hệ." },
+      { "key": "C", "text": "Chi phí xây dựng hành lang động vật hoang dã quá đắt đỏ đối với cư dân địa phương." },
+      { "key": "D", "text": "Các nhà sinh vật học phản đối sự tham gia của cộng đồng bản địa vào công tác bảo tồn." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Câu thứ hai trong đoạn nêu trực tiếp: \"fragmented sanctuaries restrict animal migration and reduce genetic diversity over generations\" (các khu bảo tồn bị chia cắt hạn chế sự di cư của động vật và làm giảm đa dạng di truyền qua các thế hệ).",
+    "topic": "Đọc hiểu ngắn – Bảo tồn đa dạng sinh học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu kết hợp ĐÚNG và tự nhiên nhất từ hai câu đơn sau:\n\"He had barely finished his presentation. The audience burst into thunderous applause.\"",
+    "options": [
+      { "key": "A", "text": "Hardly had he finished his presentation when the audience burst into thunderous applause." },
+      { "key": "B", "text": "Hardly had he finished his presentation than the audience burst into thunderous applause." },
+      { "key": "C", "text": "No sooner he had finished his presentation than the audience burst into thunderous applause." },
+      { "key": "D", "text": "Scarcely did he finish his presentation than the audience burst into thunderous applause." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cặp cấu trúc đảo ngữ diễn tả \"vừa mới... thì đã...\" đúng là \"Hardly/Scarcely + had + S + V3/ed + when + S + V2/ed\" hoặc \"No sooner + had + S + V3/ed + than + S + V2/ed\". B sai vì Hardly đi với when; C sai vì thiếu đảo \"had\" lên trước \"he\"; D sai vì Scarcely phải đi với when và chia quá khứ hoàn thành.",
+    "topic": "Viết lại câu – Kết hợp câu đảo ngữ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu đảo ngữ viết ĐÚNG ngữ pháp ở trình độ nâng cao THPT:",
+    "options": [
+      { "key": "A", "text": "Were I to win the scholarship, I would pursue a degree in environmental engineering." },
+      { "key": "B", "text": "Little did she know that her voluntary project would inspire thousands of students." },
+      { "key": "C", "text": "Only by investing in clean technology can nations achieve net-zero emissions." },
+      { "key": "D", "text": "Scarcely she had entered the hall when the opening ceremony began." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A là đảo ngữ điều kiện loại 2 (Were + S + to V). Câu B là đảo ngữ với từ phủ định \"Little\" đặt đầu câu (Little + did + S + V). Câu C đảo ngữ sau \"Only by + V-ing\" (can + S + V). Câu D sai vì chưa đảo trợ động từ \"had\" lên trước chủ ngữ \"she\".",
+    "topic": "Ngữ pháp – Đảo ngữ nâng cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Câu \"Had it not been for her timely advice, I would be struggling with my career choice now.\" là một câu điều kiện hỗn hợp (mixed conditional) hoàn toàn đúng ngữ pháp.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Vế đầu \"Had it not been for her timely advice\" là đảo ngữ điều kiện loại 3 (giả thiết trái với quá khứ: nếu lúc đó không có lời khuyên kịp thời), kết hợp với vế kết quả trái với hiện tại \"would be struggling... now\" (thì bây giờ tôi vẫn đang loay hoay).",
+    "topic": "Ngữ pháp – Câu điều kiện hỗn hợp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Câu \"Walking through the ancient town, the colorful lanterns amazed the tourists.\" đạt chuẩn ngữ pháp rút gọn mệnh đề bằng hiện tại phân từ.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Khi rút gọn mệnh đề bằng cụm phân từ \"Walking through the ancient town\", chủ ngữ ở mệnh đề chính bắt buộc phải là đối tượng thực hiện hành động \"walking\". Tuy nhiên chủ ngữ trong câu là \"the colorful lanterns\" (những chiếc đèn lồng không thể tự đi dạo), tạo thành lỗi phân từ lơ lửng (dangling participle). Câu đúng phải sửa vế sau thành \"the tourists were amazed by the colorful lanterns.\"",
+    "topic": "Ngữ pháp – Rút gọn mệnh đề",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

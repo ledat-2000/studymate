@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong Python 3, giá trị của biểu thức `7 // 2 + 2 ** 3` là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$11{,}5$" },
+      { "key": "B", "text": "$11$" },
+      { "key": "C", "text": "$9$" },
+      { "key": "D", "text": "$10$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trong Python, toán tử `//` là chia lấy phần nguyên (`7 // 2 = 3`) và toán tử `**` là lũy thừa (`2 ** 3 = 8`). Thứ tự ưu tiên lũy thừa cao hơn phép cộng nên kết quả là `3 + 8 = 11`.",
+    "topic": "Biến và kiểu dữ liệu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho danh sách `nums = [10, 20, 30, 40, 50]`. Giá trị của biểu thức `nums[-2]` là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$20$" },
+      { "key": "B", "text": "$30$" },
+      { "key": "C", "text": "$40$" },
+      { "key": "D", "text": "Lỗi `IndexError`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Python hỗ trợ chỉ số âm đếm từ cuối danh sách: `nums[-1]` là `50`, `nums[-2]` là phần tử kế cuối có giá trị `40`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong câu lệnh điều kiện nhiều nhánh của Python, từ khóa nào dùng để kiểm tra điều kiện thay thế ngay sau `if`?",
+    "options": [
+      { "key": "A", "text": "`elif`" },
+      { "key": "B", "text": "`else if`" },
+      { "key": "C", "text": "`elseif`" },
+      { "key": "D", "text": "`switch`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Python sử dụng từ khóa viết gọn `elif` (viết tắt của `else if`) để kiểm tra thêm các nhánh điều kiện nối tiếp sau `if`.",
+    "topic": "Câu lệnh điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Đoạn mã Python sau in ra màn hình dãy số nào?\n```python\nfor i in range(1, 6, 2):\n    print(i, end=\" \")\n```",
+    "options": [
+      { "key": "A", "text": "`1 2 3 4 5 `" },
+      { "key": "B", "text": "`1 3 5 6 `" },
+      { "key": "C", "text": "`2 4 6 `" },
+      { "key": "D", "text": "`1 3 5 `" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Hàm `range(1, 6, 2)` sinh các số bắt đầu từ `1`, bước nhảy `2`, và dừng trước cận trên `6`, tức gồm `1`, `3`, `5`.",
+    "topic": "Vòng lặp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho chuỗi `s = \"python\"`. Phương thức nào sau đây trả về chuỗi mới `\"Python\"` (viết hoa chữ cái đầu tiên, các chữ cái còn lại viết thường)?",
+    "options": [
+      { "key": "A", "text": "`s.upper()`" },
+      { "key": "B", "text": "`s.capitalize()`" },
+      { "key": "C", "text": "`s.lower()`" },
+      { "key": "D", "text": "`s.strip()`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phương thức `capitalize()` chuyển ký tự đầu tiên thành chữ hoa và các ký tự sau thành chữ thường; `upper()` chuyển toàn bộ thành chữ hoa.",
+    "topic": "Xử lý chuỗi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những kiểu dữ liệu dựng sẵn nào sau đây trong Python có tính chất khả biến (mutable — có thể thêm, xóa, sửa phần tử tại chỗ sau khi khởi tạo)?",
+    "options": [
+      { "key": "A", "text": "`list`" },
+      { "key": "B", "text": "`tuple`" },
+      { "key": "C", "text": "`dict`" },
+      { "key": "D", "text": "`set`" }
+    ],
+    "correctAnswer": ["A", "C", "D"],
+    "explanation": "`list`, `dict` và `set` là các cấu trúc dữ liệu khả biến (mutable). Riêng `tuple` (cũng như `str`, `int`, `float`) là kiểu bất biến (immutable).",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Trong Python, chuỗi (`str`) là kiểu dữ liệu bất biến (immutable), do đó đoạn mã `s = \"abc\"; s[0] = \"A\"` sẽ phát sinh lỗi `TypeError`.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Kiểu `str` không hỗ trợ gán trực tiếp theo chỉ số (`item assignment`). Muốn đổi chuỗi, ta phải tạo một chuỗi mới (ví dụ `\"A\" + s[1:]`).",
+    "topic": "Xử lý chuỗi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã Python sau:\n```python\ntotal = 0\nfor x in range(1, 10, 2):\n    total += x\n```\nSau khi vòng lặp kết thúc, giá trị của biến `total` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 25,
+    "tolerance": 0,
+    "explanation": "`range(1, 10, 2)` sinh ra các số lẻ `1, 3, 5, 7, 9`. Tổng `total = 1 + 3 + 5 + 7 + 9 = 25`.",
+    "topic": "Vòng lặp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho chuỗi `s = \"StudyMate\"`. Kết quả của phép cắt chuỗi `s[1:6:2]` là gì?",
+    "options": [
+      { "key": "A", "text": "`\"tud\"`" },
+      { "key": "B", "text": "`\"tdM\"`" },
+      { "key": "C", "text": "`\"uyM\"`" },
+      { "key": "D", "text": "`\"tdMa\"`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cắt lát `s[1:6:2]` lấy các ký tự tại chỉ số `1`, `3`, `5` (dừng trước `6`): `s[1]='t'`, `s[3]='d'`, `s[5]='M'`, ghép lại thành `\"tdM\"`.",
+    "topic": "Xử lý chuỗi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python sau:\n```python\nd = {\"a\": 1, \"b\": 2}\nx = d.get(\"c\", 10)\nprint(x + len(d))\n```\nGiá trị được in ra màn hình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$13$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$12$" },
+      { "key": "D", "text": "Lỗi `KeyError`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Phương thức `d.get(\"c\", 10)` trả về giá trị mặc định `10` vì khóa `\"c\"` không tồn tại, và không thêm khóa `\"c\"` vào từ điển `d`. Do đó `len(d)` vẫn là `2`, và `10 + 2 = 12`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Biểu thức list comprehension `[x * x for x in range(1, 6) if x % 2 == 0]` tạo ra danh sách nào?",
+    "options": [
+      { "key": "A", "text": "`[4, 16]`" },
+      { "key": "B", "text": "`[1, 4, 9, 16, 25]`" },
+      { "key": "C", "text": "`[4, 16, 36]`" },
+      { "key": "D", "text": "`[2, 4]`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`range(1, 6)` gồm `1, 2, 3, 4, 5`. Bộ lọc `x % 2 == 0` chỉ giữ lại `2` và `4`, bình phương lên thu được `[4, 16]`.",
+    "topic": "List comprehension",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong cấu trúc xử lý ngoại lệ `try ... except ... else ... finally` của Python, khối lệnh `finally` được thực thi khi nào?",
+    "options": [
+      { "key": "A", "text": "Chỉ khi có ngoại lệ xảy ra trong khối `try`" },
+      { "key": "B", "text": "Chỉ khi không có ngoại lệ nào xảy ra trong khối `try`" },
+      { "key": "C", "text": "Chỉ khi khối `except` xử lý không thành công" },
+      { "key": "D", "text": "Luôn được thực thi dù có hay không có ngoại lệ xảy ra" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Khối `finally` luôn chạy trước khi rời khỏi cấu trúc `try` (kể cả khi không có lỗi, khi lỗi đã được bắt, hoặc trước khi ngoại lệ chưa bắt bị ném ra ngoài), thường dùng để dọn dẹp tài nguyên.",
+    "topic": "File và ngoại lệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khi kiểm tra tính đúng/sai bằng câu lệnh `if x:` trong Python, những giá trị nào của `x` được xem là **Falsy** (đánh giá tương đương `False`)?",
+    "options": [
+      { "key": "A", "text": "`0`" },
+      { "key": "B", "text": "`[]` (danh sách rỗng)" },
+      { "key": "C", "text": "`\"False\"` (chuỗi ký tự chứa chữ `False`)" },
+      { "key": "D", "text": "`None`" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Trong Python, `0`, `0.0`, `None`, `False`, và các tập hợp/chuỗi rỗng (`\"\"`, `[]`, `()`, `{}`, `set()`) đều là Falsy. Mọi chuỗi khác rỗng (kể cả `\"False\"` hay `\"0\"`) đều là Truthy.",
+    "topic": "Câu lệnh điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khi mở tệp bằng trình quản lý ngữ cảnh `with open(\"data.txt\", \"r\", encoding=\"utf-8\") as f:`, Python tự động đóng tệp ngay khi thoát khỏi khối `with`, kể cả khi bên trong khối có phát sinh ngoại lệ.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Câu lệnh `with` gọi phương thức `__exit__()` của đối tượng tệp khi kết thúc khối lệnh (bình thường hoặc do ngoại lệ), đảm bảo `f.close()` luôn được thực thi an toàn.",
+    "topic": "File và ngoại lệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Trong Python, tập hợp `set` có thể chứa các phần tử kiểu `list`, ví dụ lệnh `s = {[1, 2], [3, 4]}` chạy bình thường.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Các phần tử của `set` bắt buộc phải băm được (hashable) và bất biến. Vì `list` là kiểu khả biến và không hashable, lệnh `s = {[1, 2], [3, 4]}` gây ra lỗi `TypeError: unhashable type: 'list'`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã Python sau:\n```python\ns = \"  hoc,lap,trinh,python  \"\nparts = s.strip().split(\",\")\nans = sum(len(w) for w in parts)\n```\nGiá trị của biến `ans` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 17,
+    "tolerance": 0,
+    "explanation": "`s.strip()` xóa khoảng trắng ở hai đầu còn `\"hoc,lap,trinh,python\"`. Lệnh `split(\",\")` tách thành `[\"hoc\", \"lap\", \"trinh\", \"python\"]`. Tổng độ dài là `3 + 3 + 5 + 6 = 17`.",
+    "topic": "Xử lý chuỗi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python sau:\n```python\na = [1, 2, 3]\nb = a\nc = a[:]\nb.append(4)\nc.append(5)\nprint(len(a), len(c))\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`3 4`" },
+      { "key": "B", "text": "`4 4`" },
+      { "key": "C", "text": "`4 5`" },
+      { "key": "D", "text": "`3 5`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`b = a` chỉ gán thêm tham chiếu tới cùng danh sách với `a`, nên `b.append(4)` làm `a` trở thành `[1, 2, 3, 4]` (`len(a) == 4`). Còn `c = a[:]` tạo bản sao nông mới tại thời điểm đó nên `c` trở thành `[1, 2, 3, 5]` (`len(c) == 4`).",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python sử dụng tham số mặc định cho hàm:\n```python\ndef add_item(val, box=[]):\n    box.append(val)\n    return box\n\nr1 = add_item(1)\nr2 = add_item(2)\nprint(r2)\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`[2]`" },
+      { "key": "B", "text": "`[1]`" },
+      { "key": "C", "text": "`[1, 2]`" },
+      { "key": "D", "text": "`[2, 1]`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Giá trị mặc định `box=[]` được khởi tạo một lần duy nhất khi định nghĩa hàm `def add_item`, không phải mỗi lần gọi. Vì vậy `r1` và `r2` dùng chung một danh sách `box`, kết quả là `[1, 2]`.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python sau:\n```python\nnames = [\"An\", \"Binh\", \"Chi\"]\nscores = [8, 9, 7]\nres = [f\"{n}:{s}\" for n, s in zip(names, scores) if s >= 8]\nprint(res)\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`['An:8', 'Binh:9']`" },
+      { "key": "B", "text": "`['An:8', 'Binh:9', 'Chi:7']`" },
+      { "key": "C", "text": "`['Binh:9']`" },
+      { "key": "D", "text": "`[('An', 8), ('Binh', 9)]`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`zip(names, scores)` ghép từng cặp `(\"An\", 8)`, `(\"Binh\", 9)`, `(\"Chi\", 7)`. Điều kiện `s >= 8` giữ lại hai cặp đầu và định dạng thành chuỗi `['An:8', 'Binh:9']`.",
+    "topic": "List comprehension",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python xử lý ngoại lệ sau:\n```python\ndef calc(x):\n    try:\n        res = 10 // x\n    except ZeroDivisionError:\n        return -1\n    else:\n        return res + 1\n    finally:\n        pass\n\nprint(calc(2), calc(0))\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`5 -1`" },
+      { "key": "B", "text": "`6 0`" },
+      { "key": "C", "text": "`5 0`" },
+      { "key": "D", "text": "`6 -1`" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Với `calc(2)`, `10 // 2 = 5` không có ngoại lệ nên khối `else` chạy và trả về `5 + 1 = 6`. Với `calc(0)`, ngoại lệ `ZeroDivisionError` được bắt ở `except` và trả về `-1`.",
+    "topic": "File và ngoại lệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python đếm tần suất từ:\n```python\nwords = [\"py\", \"c\", \"py\", \"java\", \"py\", \"c\"]\nfreq = {}\nfor w in words:\n    freq[w] = freq.get(w, 0) + 1\nprint(freq[\"py\"], len(freq))\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`3 6`" },
+      { "key": "B", "text": "`3 3`" },
+      { "key": "C", "text": "`2 3`" },
+      { "key": "D", "text": "`1 3`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Từ điển `freq` đếm số lần xuất hiện của từng từ phân biệt: `\"py\": 3`, `\"c\": 2`, `\"java\": 1`. Do đó `freq[\"py\"]` bằng `3` và số khóa phân biệt `len(freq)` cũng bằng `3`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG về hàm trong ngôn ngữ Python?",
+    "options": [
+      { "key": "A", "text": "Trong định nghĩa `def f(a, *args, **kwargs):`, `args` nhận các đối số vị trí dư dạng `tuple`, còn `kwargs` nhận các đối số từ khóa dư dạng `dict`" },
+      { "key": "B", "text": "Biểu thức `lambda` có thể chứa nhiều câu lệnh gán và vòng lặp `for` nhiều dòng bên trong thân hàm" },
+      { "key": "C", "text": "Một hàm Python không có lệnh `return` sẽ mặc định trả về giá trị `None`" },
+      { "key": "D", "text": "Python không cho phép truyền một hàm làm tham số cho một hàm khác" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "A và C đúng. B sai vì hàm vô danh `lambda` chỉ cho phép chứa đúng một biểu thức duy nhất (không chứa câu lệnh vòng lặp hay gán nhiều dòng). D sai vì hàm trong Python là đối tượng bậc nhất (first-class object), hoàn toàn truyền làm tham số được.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Trong Python, biểu thức `(x * 2 for x in range(5))` tạo ra một `tuple` chứa $5$ phần tử `(0, 2, 4, 6, 8)`.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Cú pháp ngoặc đơn `(x * 2 for x in range(5))` tạo ra một đối tượng `generator` (tính toán lười), không phải `tuple`. Muốn tạo `tuple`, phải viết `tuple(x * 2 for x in range(5))`.",
+    "topic": "List comprehension",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho hai tập hợp `A = {1, 2, 3, 4, 5}` và `B = {4, 5, 6, 7}` trong Python. Tính tổng tất cả các phần tử có trong kết quả của phép toán hiệu đối xứng `A ^ B`.",
+    "options": [],
+    "correctAnswer": 19,
+    "tolerance": 0,
+    "explanation": "Phép toán `A ^ B` (symmetric difference) trả về tập các phần tử chỉ thuộc `A` hoặc chỉ thuộc `B`: `{1, 2, 3, 6, 7}`. Tổng các phần tử là `1 + 2 + 3 + 6 + 7 = 19`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python minh họa phạm vi biến (scope):\n```python\nx = 10\ndef outer():\n    x = 20\n    def inner():\n        nonlocal x\n        x += 5\n    inner()\n    return x\n\nres = outer()\nprint(res, x)\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`25 10`" },
+      { "key": "B", "text": "`20 10`" },
+      { "key": "C", "text": "`25 25`" },
+      { "key": "D", "text": "`20 15`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Từ khóa `nonlocal x` trong `inner()` ràng buộc `x` với biến cục bộ của hàm bao ngoài gần nhất (`outer`), nên `x += 5` sửa `x` của `outer` từ `20` thành `25`, còn biến toàn cục `x = 10` không bị ảnh hưởng.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python khởi tạo mảng $2$ chiều:\n```python\ngrid = [[0] * 3] * 2\ngrid[0][1] = 7\nprint(grid)\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`[[0, 7, 0], [0, 0, 0]]`" },
+      { "key": "B", "text": "`[[0, 0, 0], [0, 7, 0]]`" },
+      { "key": "C", "text": "`[[0, 7, 0], [0, 7, 0]]`" },
+      { "key": "D", "text": "`[[7, 7, 7], [7, 7, 7]]`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Biểu thức `[[0] * 3] * 2` nhân bản tham chiếu đến cùng một danh sách con `[0, 0, 0]` cho cả hai hàng `grid[0]` và `grid[1]`. Do đó khi sửa `grid[0][1] = 7`, cả hai hàng đều thay đổi thành `[[0, 7, 0], [0, 7, 0]]`.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã Python sau:\n```python\ndef test():\n    try:\n        return 1\n    finally:\n        return 2\n\nprint(test())\n```\nGiá trị được in ra màn hình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "`None`" },
+      { "key": "C", "text": "Lỗi cú pháp `SyntaxError`" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Trước khi hàm trả về `1` từ khối `try`, khối `finally` bắt buộc phải thực thi. Vì trong `finally` có lệnh `return 2`, giá trị trả về `2` sẽ ghi đè giá trị `1` trước đó.",
+    "topic": "File và ngoại lệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho ma trận và biểu thức list comprehension sau:\n```python\nmatrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nres = [row[-1] for row in matrix[::-1]]\nprint(res)\n```\nKết quả in ra màn hình là gì?",
+    "options": [
+      { "key": "A", "text": "`[3, 6, 9]`" },
+      { "key": "B", "text": "`[9, 6, 3]`" },
+      { "key": "C", "text": "`[7, 4, 1]`" },
+      { "key": "D", "text": "`[9, 8, 7]`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`matrix[::-1]` đảo ngược thứ tự các hàng thành `[[7, 8, 9], [4, 5, 6], [1, 2, 3]]`. Với mỗi hàng, `row[-1]` lấy phần tử cuối cùng, thu được `[9, 6, 3]`.",
+    "topic": "List comprehension",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những đối tượng nào sau đây có thể dùng làm khóa (key) trong một từ điển (`dict`) của Python mà không gây lỗi `TypeError`?",
+    "options": [
+      { "key": "A", "text": "`(1, \"An\")`" },
+      { "key": "B", "text": "`[1, 2]`" },
+      { "key": "C", "text": "`frozenset({1, 2})`" },
+      { "key": "D", "text": "`([1, 2], 3)`" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "Khóa của `dict` phải hashable (và toàn bộ thành phần bên trong cũng phải hashable). `(1, \"An\")` và `frozenset({1, 2})` đều bất biến và hashable. `[1, 2]` là `list` không hashable, và `([1, 2], 3)` tuy là `tuple` nhưng chứa phần tử `list` nên cũng không hashable.",
+    "topic": "List, tuple, dict, set",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét đoạn mã đọc và chuyển đổi dữ liệu tệp sau trong Python:\n```python\ntry:\n    with open(\"missing.txt\", \"r\", encoding=\"utf-8\") as f:\n        data = int(f.read().strip())\nexcept FileNotFoundError:\n    print(\"A\")\nexcept ValueError:\n    print(\"B\")\nexcept Exception:\n    print(\"C\")\n```\nNhững nhận định nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Nếu tệp `missing.txt` không tồn tại, chương trình in ra `A`" },
+      { "key": "B", "text": "Nếu tệp `missing.txt` tồn tại và chỉ chứa chữ `\"abc\"`, chương trình in ra `B`" },
+      { "key": "C", "text": "Nếu chuyển nhánh `except Exception:` lên đầu danh sách `except`, nhánh `except FileNotFoundError:` sẽ không bao giờ chạy tới vì `FileNotFoundError` kế thừa từ `Exception`" },
+      { "key": "D", "text": "Nếu tệp chứa `\"42\"`, khối `except Exception:` vẫn được thực thi ở cuối" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "A đúng vì `open` ném `FileNotFoundError`. B đúng vì `int(\"abc\")` ném `ValueError`. C đúng theo thứ tự khớp ngoại lệ từ trên xuống và quan hệ kế thừa lớp ngoại lệ trong Python. D sai vì khi không có lỗi, các nhánh `except` đều bị bỏ qua.",
+    "topic": "File và ngoại lệ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Trong Python, lời gọi `sorted(words, key=lambda s: (len(s), s))` sẽ sắp xếp danh sách chuỗi `words` theo thứ tự độ dài tăng dần; nếu hai chuỗi có cùng độ dài thì sắp xếp tiếp theo thứ tự từ điển tăng dần.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Khi `key` trả về một `tuple` `(len(s), s)`, Python so sánh phần tử đầu tiên `len(s)` trước; nếu bằng nhau sẽ so sánh tiếp phần tử thứ hai `s` theo thứ tự từ điển (lexicographical order).",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Cho hàm đệ quy có ghi nhớ (memoization) trong Python:\n```python\ndef calc(n, memo={}):\n    if n <= 1:\n        return n\n    if n not in memo:\n        memo[n] = calc(n - 1) + calc(n - 2)\n    return memo[n]\n```\nGiá trị của biểu thức `calc(6) + calc(7)` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 21,
+    "tolerance": 0,
+    "explanation": "Hàm `calc(n)` tính số Fibonacci thứ `n` với `calc(0)=0, calc(1)=1`. Ta có `calc(2)=1, calc(3)=2, calc(4)=3, calc(5)=5, calc(6)=8, calc(7)=13`. Vậy `calc(6) + calc(7) = 8 + 13 = 21`.",
+    "topic": "Hàm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

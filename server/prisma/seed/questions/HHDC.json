@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Số electron tối đa có thể chứa trên phân lớp $3d$ của một nguyên tử là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "6" },
+      { "key": "B", "text": "10" },
+      { "key": "C", "text": "14" },
+      { "key": "D", "text": "18" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phân lớp $d$ ứng với số lượng tử phụ $l = 2$, có $2l + 1 = 5$ orbital. Mỗi orbital chứa tối đa $2$ electron nên phân lớp $3d$ chứa tối đa $5 \\times 2 = 10$ electron.",
+    "topic": "Cấu tạo nguyên tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Nguyên tử của nguyên tố X có cấu hình electron lớp ngoài cùng là $3s^2 3p^4$. Trong bảng tuần hoàn, nguyên tố X thuộc chu kỳ và nhóm nào?",
+    "options": [
+      { "key": "A", "text": "Chu kỳ 3, nhóm IVA" },
+      { "key": "B", "text": "Chu kỳ 4, nhóm VIA" },
+      { "key": "C", "text": "Chu kỳ 3, nhóm VIA" },
+      { "key": "D", "text": "Chu kỳ 3, nhóm VIB" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Số lớp electron là $3$ nên X thuộc chu kỳ $3$. Số electron hóa trị ở lớp ngoài cùng là $2 + 4 = 6$ (thuộc nguyên tố $p$) nên X thuộc nhóm VIA (nhóm 16).",
+    "topic": "Bảng tuần hoàn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chất nào sau đây có liên kết hóa học chủ yếu là liên kết ion?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{NaCl}$" },
+      { "key": "B", "text": "$\\mathrm{HCl}$" },
+      { "key": "C", "text": "$\\mathrm{CO_2}$" },
+      { "key": "D", "text": "$\\mathrm{NH_3}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "$\\mathrm{NaCl}$ được tạo thành từ kim loại điển hình ($\\mathrm{Na}$) và phi kim điển hình ($\\mathrm{Cl}$), có hiệu độ âm điện lớn ($\\Delta \\chi > 1{,}7$) nên liên kết chủ yếu là liên kết ion.",
+    "topic": "Liên kết hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Đối với một phản ứng hóa học xảy ra ở điều kiện áp suất không đổi, phản ứng tỏa nhiệt luôn có đặc điểm nào sau đây?",
+    "options": [
+      { "key": "A", "text": "$\\Delta H > 0$" },
+      { "key": "B", "text": "$\\Delta H < 0$" },
+      { "key": "C", "text": "$\\Delta S < 0$" },
+      { "key": "D", "text": "$\\Delta H = 0$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo quy ước nhiệt động hóa học, khi hệ giải phóng nhiệt ra môi trường ở áp suất không đổi, enthalpy của hệ giảm nên biến thiên enthalpy $\\Delta H < 0$.",
+    "topic": "Nhiệt động hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giá trị $\\mathrm{pH}$ của dung dịch $\\mathrm{HCl}$ có nồng độ $0{,}01\\ \\mathrm{M}$ ở $25^\\circ\\mathrm{C}$?",
+    "options": [
+      { "key": "A", "text": "$0{,}01$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$12$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "$\\mathrm{HCl}$ là axit mạnh điện ly hoàn toàn nên $[\\mathrm{H^+}] = 0{,}01 = 10^{-2}\\ \\mathrm{M}$. Do đó $\\mathrm{pH} = -\\log(10^{-2}) = 2$.",
+    "topic": "Dung dịch điện ly",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những bộ bốn số lượng tử $(n, l, m_l, m_s)$ nào sau đây hợp lệ để mô tả trạng thái của một electron trong nguyên tử?",
+    "options": [
+      { "key": "A", "text": "$(3, 2, -1, +\\frac{1}{2})$" },
+      { "key": "B", "text": "$(2, 2, 0, -\\frac{1}{2})$" },
+      { "key": "C", "text": "$(4, 1, +1, -\\frac{1}{2})$" },
+      { "key": "D", "text": "$(3, 1, -2, +\\frac{1}{2})$" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "Điều kiện hợp lệ: $n \\ge 1$, $0 \\le l \\le n - 1$, $-l \\le m_l \\le +l$ và $m_s = \\pm \\frac{1}{2}$. Bộ B sai vì $l = n = 2$; bộ D sai vì $|m_l| = 2 > l = 1$. Bộ A và C thỏa mãn đầy đủ.",
+    "topic": "Cấu tạo nguyên tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Chất xúc tác làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa của phản ứng, nhưng không làm thay đổi hằng số cân bằng $K$ của phản ứng thuận nghịch.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Chất xúc tác làm giảm năng lượng hoạt hóa của cả chiều thuận và chiều nghịch như nhau, giúp phản ứng nhanh đạt cân bằng hơn nhưng không làm thay đổi trạng thái cân bằng hay giá trị $K$.",
+    "topic": "Tốc độ phản ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Nguyên tử sắt ($\\mathrm{Fe}$) có số hiệu nguyên tử $Z = 26$. Ở trạng thái cơ bản, nguyên tử $\\mathrm{Fe}$ có bao nhiêu electron độc thân?",
+    "options": [],
+    "correctAnswer": 4,
+    "tolerance": 0,
+    "explanation": "Cấu hình electron của $\\mathrm{Fe}$ ($Z=26$) là $[\\mathrm{Ar}] 3d^6 4s^2$. Phân lớp $3d$ có $5$ orbital; theo quy tắc Hund, $6$ electron được sắp xếp thành $1$ cặp ghép đôi và $4$ electron độc thân.",
+    "topic": "Cấu tạo nguyên tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trạng thái lai hóa của nguyên tử trung tâm $\\mathrm{B}$ và dạng hình học của phân tử $\\mathrm{BF_3}$ theo thuyết VSEPR là gì?",
+    "options": [
+      { "key": "A", "text": "Lai hóa $sp^3$, tứ diện" },
+      { "key": "B", "text": "Lai hóa $sp^2$, tam giác phẳng" },
+      { "key": "C", "text": "Lai hóa $sp$, đường thẳng" },
+      { "key": "D", "text": "Lai hóa $sp^3$, chóp tam giác" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nguyên tử $\\mathrm{B}$ có $3$ electron hóa trị tạo $3$ liên kết $\\sigma$ với $3$ nguyên tử $\\mathrm{F}$ và không còn cặp electron tự do ($AX_3E_0$), do đó lai hóa $sp^2$ và có dạng tam giác phẳng với góc liên kết $120^\\circ$.",
+    "topic": "Liên kết hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Phản ứng $2\\mathrm{NO}(g) + \\mathrm{O_2}(g) \\rightarrow 2\\mathrm{NO_2}(g)$ có phương trình động học $v = k[\\mathrm{NO}]^2[\\mathrm{O_2}]$. Ở nhiệt độ không đổi, nếu tăng nồng độ $\\mathrm{NO}$ lên $2$ lần và giữ nguyên nồng độ $\\mathrm{O_2}$ thì tốc độ phản ứng thay đổi như thế nào?",
+    "options": [
+      { "key": "A", "text": "Tăng $2$ lần" },
+      { "key": "B", "text": "Tăng $8$ lần" },
+      { "key": "C", "text": "Tăng $4$ lần" },
+      { "key": "D", "text": "Giảm $2$ lần" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tốc độ mới $v' = k(2[\\mathrm{NO}])^2[\\mathrm{O_2}] = 4 k[\\mathrm{NO}]^2[\\mathrm{O_2}] = 4v$. Vậy tốc độ phản ứng tăng $4$ lần.",
+    "topic": "Tốc độ phản ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét hệ cân bằng hóa học: $2\\mathrm{SO_2}(g) + \\mathrm{O_2}(g) \\rightleftharpoons 2\\mathrm{SO_3}(g)$ với $\\Delta_r H^\\circ = -198\\ \\mathrm{kJ}$. Biện pháp nào sau đây làm cân bằng chuyển dịch theo chiều thuận?",
+    "options": [
+      { "key": "A", "text": "Tăng áp suất chung của hệ" },
+      { "key": "B", "text": "Tăng nhiệt độ của hệ" },
+      { "key": "C", "text": "Thêm chất xúc tác $\\mathrm{V_2O_5}$" },
+      { "key": "D", "text": "Lấy bớt khí $\\mathrm{SO_2}$ ra khỏi hệ" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Chiều thuận làm giảm số mol khí ($3\\ \\mathrm{mol} \\rightarrow 2\\ \\mathrm{mol}$), nên tăng áp suất làm cân bằng chuyển dịch theo chiều thuận. Phản ứng tỏa nhiệt nên tăng nhiệt độ dịch chuyển chiều nghịch; xúc tác không làm dịch chuyển cân bằng.",
+    "topic": "Cân bằng hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho pin Galvani: $\\mathrm{Zn}(s) \\mid \\mathrm{Zn^{2+}}(1\\ \\mathrm{M}) \\parallel \\mathrm{Cu^{2+}}(1\\ \\mathrm{M}) \\mid \\mathrm{Cu}(s)$, biết $E^\\circ_{\\mathrm{Zn^{2+}/Zn}} = -0{,}76\\ \\mathrm{V}$ và $E^\\circ_{\\mathrm{Cu^{2+}/Cu}} = +0{,}34\\ \\mathrm{V}$. Sức điện động chuẩn $E^\\circ_{\\text{pin}}$ của pin bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}42\\ \\mathrm{V}$" },
+      { "key": "B", "text": "$-1{,}10\\ \\mathrm{V}$" },
+      { "key": "C", "text": "$0{,}76\\ \\mathrm{V}$" },
+      { "key": "D", "text": "$1{,}10\\ \\mathrm{V}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Catot là cực có thế lớn hơn ($\\mathrm{Cu^{2+}/Cu}$), anot là cực có thế nhỏ hơn ($\\mathrm{Zn^{2+}/Zn}$). Sức điện động chuẩn: $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{catot}} - E^\\circ_{\\text{anot}} = 0{,}34 - (-0{,}76) = 1{,}10\\ \\mathrm{V}$.",
+    "topic": "Điện hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phân tử nào sau đây có nguyên tử trung tâm ở trạng thái lai hóa $sp^3$?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{CH_4}$" },
+      { "key": "B", "text": "$\\mathrm{NH_3}$" },
+      { "key": "C", "text": "$\\mathrm{CO_2}$" },
+      { "key": "D", "text": "$\\mathrm{H_2O}$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Tổng số liên kết $\\sigma$ và cặp electron tự do ở nguyên tử trung tâm của $\\mathrm{CH_4}$ ($4+0$), $\\mathrm{NH_3}$ ($3+1$), $\\mathrm{H_2O}$ ($2+2$) đều bằng $4$ nên đều lai hóa $sp^3$. Riêng $\\mathrm{CO_2}$ có tổng bằng $2$ nên lai hóa $sp$.",
+    "topic": "Liên kết hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Một phản ứng hóa học có $\\Delta H^\\circ > 0$ và $\\Delta S^\\circ < 0$ có thể tự diễn biến ở điều kiện chuẩn khi nhiệt độ đủ cao.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Theo hệ thức $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, khi $\\Delta H^\\circ > 0$ và $\\Delta S^\\circ < 0$ thì $-T\\Delta S^\\circ > 0$, dẫn đến $\\Delta G^\\circ > 0$ ở mọi nhiệt độ $T > 0$, phản ứng không tự diễn biến.",
+    "topic": "Nhiệt động hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khi pha loãng dung dịch axit yếu $\\mathrm{CH_3COOH}$ ở nhiệt độ không đổi, độ điện ly $\\alpha$ của axit tăng lên nhưng hằng số điện ly $K_a$ không thay đổi.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Theo định luật pha loãng Ostwald, $\\alpha \\approx \\sqrt{K_a / C}$, khi nồng độ $C$ giảm thì $\\alpha$ tăng. Trong khi đó $K_a$ là hằng số cân bằng chỉ phụ thuộc vào bản chất chất điện ly và nhiệt độ.",
+    "topic": "Dung dịch điện ly",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Cho phản ứng thuận nghịch ở $300\\ \\mathrm{K}$: $\\mathrm{N_2O_4}(g) \\rightleftharpoons 2\\mathrm{NO_2}(g)$ có hằng số cân bằng nồng độ $K_c = 0{,}10$. Lấy $R = 0{,}082\\ \\mathrm{L\\cdot atm/(mol\\cdot K)}$, hãy tính hằng số cân bằng $K_p$ của phản ứng ở nhiệt độ trên.",
+    "options": [],
+    "correctAnswer": 2.46,
+    "tolerance": 0.01,
+    "explanation": "Ta có $\\Delta n = 2 - 1 = 1$. Áp dụng công thức $K_p = K_c (RT)^{\\Delta n} = 0{,}10 \\times (0{,}082 \\times 300)^1 = 0{,}10 \\times 24{,}6 = 2{,}46$.",
+    "topic": "Cân bằng hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho nhiệt tạo thành chuẩn ở $298\\ \\mathrm{K}$: $\\Delta_f H^\\circ(\\mathrm{CO_2}, g) = -393{,}5\\ \\mathrm{kJ/mol}$, $\\Delta_f H^\\circ(\\mathrm{H_2O}, l) = -285{,}8\\ \\mathrm{kJ/mol}$, $\\Delta_f H^\\circ(\\mathrm{CH_4}, g) = -74{,}8\\ \\mathrm{kJ/mol}$. Biến thiên enthalpy chuẩn $\\Delta_r H^\\circ_{298}$ của phản ứng $\\mathrm{CH_4}(g) + 2\\mathrm{O_2}(g) \\rightarrow \\mathrm{CO_2}(g) + 2\\mathrm{H_2O}(l)$ là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$-890{,}3\\ \\mathrm{kJ}$" },
+      { "key": "B", "text": "$-604{,}5\\ \\mathrm{kJ}$" },
+      { "key": "C", "text": "$-1039{,}9\\ \\mathrm{kJ}$" },
+      { "key": "D", "text": "$+890{,}3\\ \\mathrm{kJ}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng định luật Hess với $\\Delta_f H^\\circ(\\mathrm{O_2}, g) = 0$: $\\Delta_r H^\\circ = [-393{,}5 + 2(-285{,}8)] - [-74{,}8 + 0] = -965{,}1 + 74{,}8 = -890{,}3\\ \\mathrm{kJ}$.",
+    "topic": "Nhiệt động hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một phản ứng bậc nhất có hằng số tốc độ $k = 0{,}0231\\ \\mathrm{phút^{-1}}$ ở $25^\\circ\\mathrm{C}$ (lấy $\\ln 2 \\approx 0{,}693$). Thời gian để nồng độ chất phản ứng giảm xuống còn $25\\%$ giá trị ban đầu là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$30\\ \\mathrm{phút}$" },
+      { "key": "B", "text": "$45\\ \\mathrm{phút}$" },
+      { "key": "C", "text": "$60\\ \\mathrm{phút}$" },
+      { "key": "D", "text": "$120\\ \\mathrm{phút}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Chu kỳ bán hủy phản ứng bậc nhất: $t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0{,}693}{0{,}0231} = 30\\ \\mathrm{phút}$. Nồng độ giảm từ $100\\%$ xuống $25\\% = (\\frac{1}{2})^2$ ứng với $2$ chu kỳ bán hủy: $t = 2 \\times 30 = 60\\ \\mathrm{phút}$.",
+    "topic": "Tốc độ phản ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính $\\mathrm{pH}$ của dung dịch đệm chứa $\\mathrm{CH_3COOH}\\ 0{,}10\\ \\mathrm{M}$ và $\\mathrm{CH_3COONa}\\ 0{,}10\\ \\mathrm{M}$ ở $25^\\circ\\mathrm{C}$, biết axit axetic có $K_a = 1{,}8 \\times 10^{-5}$ ($\\mathrm{p}K_a \\approx 4{,}74$).",
+    "options": [
+      { "key": "A", "text": "$2{,}87$" },
+      { "key": "B", "text": "$4{,}74$" },
+      { "key": "C", "text": "$5{,}74$" },
+      { "key": "D", "text": "$7{,}00$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo phương trình Henderson-Hasselbalch: $\\mathrm{pH} = \\mathrm{p}K_a + \\log\\frac{[\\mathrm{CH_3COO^-}]}{[\\mathrm{CH_3COOH}]} = 4{,}74 + \\log\\frac{0{,}10}{0{,}10} = 4{,}74$.",
+    "topic": "Dung dịch điện ly",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo thuyết orbital phân tử (MO), bậc liên kết và tính chất từ của phân tử $\\mathrm{O_2}$ ở trạng thái cơ bản là gì?",
+    "options": [
+      { "key": "A", "text": "Bậc liên kết bằng $2$, nghịch từ" },
+      { "key": "B", "text": "Bậc liên kết bằng $2$, thuận từ" },
+      { "key": "C", "text": "Bậc liên kết bằng $1{,}5$, thuận từ" },
+      { "key": "D", "text": "Bậc liên kết bằng $3$, nghịch từ" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cấu hình MO lớp hóa trị của $\\mathrm{O_2}$ là $(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p_z})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\pi^*_{2p_x})^1(\\pi^*_{2p_y})^1$. Bậc liên kết $= \\frac{8 - 4}{2} = 2$ và có $2$ electron độc thân trên hai orbital $\\pi^*$ suy biến nên $\\mathrm{O_2}$ thuận từ.",
+    "topic": "Liên kết hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Điện phân dung dịch $\\mathrm{CuSO_4}$ bằng điện cực trơ với cường độ dòng điện không đổi $I = 5{,}0\\ \\mathrm{A}$ trong thời gian $1930\\ \\mathrm{giây}$ (lấy $F = 96500\\ \\mathrm{C/mol}$, $M_{\\mathrm{Cu}} = 64\\ \\mathrm{g/mol}$). Khối lượng kim loại $\\mathrm{Cu}$ bám trên catot là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$1{,}60\\ \\mathrm{g}$" },
+      { "key": "B", "text": "$6{,}40\\ \\mathrm{g}$" },
+      { "key": "C", "text": "$0{,}80\\ \\mathrm{g}$" },
+      { "key": "D", "text": "$3{,}20\\ \\mathrm{g}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo định luật Faraday: $m = \\frac{M \\cdot I \\cdot t}{n \\cdot F} = \\frac{64 \\times 5{,}0 \\times 1930}{2 \\times 96500} = \\frac{64 \\times 9650}{2 \\times 96500} = 3{,}20\\ \\mathrm{g}$.",
+    "topic": "Điện hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho cân bằng phân ly $\\mathrm{PCl_5}(g) \\rightleftharpoons \\mathrm{PCl_3}(g) + \\mathrm{Cl_2}(g)$ có $\\Delta_r H^\\circ > 0$. Những thay đổi nào sau đây làm tăng độ phân ly $\\alpha$ của $\\mathrm{PCl_5}$ tại trạng thái cân bằng?",
+    "options": [
+      { "key": "A", "text": "Tăng nhiệt độ của hệ" },
+      { "key": "B", "text": "Tăng áp suất bằng cách nén giảm thể tích bình" },
+      { "key": "C", "text": "Giảm áp suất bằng cách tăng thể tích bình ở nhiệt độ không đổi" },
+      { "key": "D", "text": "Bơm thêm khí trơ $\\mathrm{Ar}$ vào bình giữ nguyên thể tích và nhiệt độ" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "Phản ứng thu nhiệt ($\\Delta_r H^\\circ > 0$) nên tăng nhiệt độ làm cân bằng dịch chuyển theo chiều thuận (tăng $\\alpha$). Chiều thuận làm tăng số mol khí ($1 \\rightarrow 2$) nên tăng thể tích/giảm áp suất cũng tăng $\\alpha$. Thêm khí trơ ở $V, T$ không đổi không làm thay đổi áp suất riêng phần nên không dịch chuyển cân bằng.",
+    "topic": "Cân bằng hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Ở $25^\\circ\\mathrm{C}$, độ tan của muối ít tan $\\mathrm{AgCl}$ trong dung dịch $\\mathrm{NaCl}\\ 0{,}1\\ \\mathrm{M}$ lớn hơn độ tan của $\\mathrm{AgCl}$ trong nước nguyên chất.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Do hiệu ứng ion chung ($\\mathrm{Cl^-}$ có sẵn từ $\\mathrm{NaCl}$), cân bằng $\\mathrm{AgCl}(s) \\rightleftharpoons \\mathrm{Ag^+} + \\mathrm{Cl^-}$ bị đẩy mạnh về phía nghịch, làm độ tan của $\\mathrm{AgCl}$ giảm đi rất nhiều so với trong nước nguyên chất.",
+    "topic": "Dung dịch điện ly",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho phản ứng nhiệt phân ở $298\\ \\mathrm{K}$: $\\mathrm{CaCO_3}(s) \\rightarrow \\mathrm{CaO}(s) + \\mathrm{CO_2}(g)$ có $\\Delta_r H^\\circ = +178{,}3\\ \\mathrm{kJ}$ và $\\Delta_r S^\\circ = +160{,}4\\ \\mathrm{J/K}$. Tính biến thiên năng lượng tự do Gibbs chuẩn $\\Delta_r G^\\circ$ ở $298\\ \\mathrm{K}$ (đơn vị: $\\mathrm{kJ}$, làm tròn đến hàng phần trăm).",
+    "options": [],
+    "correctAnswer": 130.5,
+    "tolerance": 0.01,
+    "explanation": "Đổi $\\Delta_r S^\\circ = 0{,}1604\\ \\mathrm{kJ/K}$. Ta có $\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ = 178{,}3 - 298 \\times 0{,}1604 = 178{,}3 - 47{,}7992 = 130{,}5008 \\approx 130{,}50\\ \\mathrm{kJ}$.",
+    "topic": "Nhiệt động hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Nạp $1{,}00\\ \\mathrm{mol}$ khí $\\mathrm{HI}$ vào bình kín dung tích $1{,}0\\ \\mathrm{L}$ ở nhiệt độ $T$. Khi phản ứng thuận nghịch $2\\mathrm{HI}(g) \\rightleftharpoons \\mathrm{H_2}(g) + \\mathrm{I_2}(g)$ đạt trạng thái cân bằng, có $20\\%$ lượng $\\mathrm{HI}$ ban đầu đã bị phân hủy. Hằng số cân bằng $K_c$ ở nhiệt độ $T$ là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}0625$" },
+      { "key": "B", "text": "$0{,}2500$" },
+      { "key": "C", "text": "$0{,}0156$" },
+      { "key": "D", "text": "$0{,}0313$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Nồng độ ban đầu $[\\mathrm{HI}]_0 = 1{,}00\\ \\mathrm{M}$. Lượng phản ứng là $0{,}20\\ \\mathrm{M}$, nên tại cân bằng: $[\\mathrm{HI}] = 0{,}80\\ \\mathrm{M}$, $[\\mathrm{H_2}] = [\\mathrm{I_2}] = 0{,}10\\ \\mathrm{M}$. Vậy $K_c = \\frac{0{,}10 \\times 0{,}10}{0{,}80^2} = \\frac{1}{64} = 0{,}015625 \\approx 0{,}0156$.",
+    "topic": "Cân bằng hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Nhúng thanh đồng vào dung dịch $\\mathrm{CuSO_4}$ nồng độ $0{,}01\\ \\mathrm{M}$ ở $25^\\circ\\mathrm{C}$. Biết $E^\\circ_{\\mathrm{Cu^{2+}/Cu}} = +0{,}340\\ \\mathrm{V}$ và $\\frac{RT\\ln 10}{F} = 0{,}0592\\ \\mathrm{V}$. Thế điện cực $E_{\\mathrm{Cu^{2+}/Cu}}$ của nửa pin này bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$+0{,}399\\ \\mathrm{V}$" },
+      { "key": "B", "text": "$+0{,}281\\ \\mathrm{V}$" },
+      { "key": "C", "text": "$+0{,}222\\ \\mathrm{V}$" },
+      { "key": "D", "text": "$+0{,}310\\ \\mathrm{V}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo phương trình Nernst cho cặp $\\mathrm{Cu^{2+} + 2e \\rightleftharpoons Cu}$: $E = E^\\circ + \\frac{0{,}0592}{2}\\log[\\mathrm{Cu^{2+}}] = 0{,}340 + 0{,}0296 \\times \\log(10^{-2}) = 0{,}340 - 0{,}0592 = +0{,}2808 \\approx +0{,}281\\ \\mathrm{V}$.",
+    "topic": "Điện hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giá trị $\\mathrm{pH}$ của dung dịch axit yếu $\\mathrm{CH_3COOH}$ nồng độ $0{,}10\\ \\mathrm{M}$ ở $25^\\circ\\mathrm{C}$, biết hằng số axit $K_a = 1{,}8 \\times 10^{-5}$.",
+    "options": [
+      { "key": "A", "text": "$2{,}87$" },
+      { "key": "B", "text": "$1{,}00$" },
+      { "key": "C", "text": "$3{,}74$" },
+      { "key": "D", "text": "$4{,}74$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vì $C/K_a = 0{,}10/(1{,}8\\times 10^{-5}) \\approx 5556 > 400$, ta dùng phép gần đúng: $[\\mathrm{H^+}] \\approx \\sqrt{K_a C} = \\sqrt{1{,}8 \\times 10^{-6}} \\approx 1{,}3416 \\times 10^{-3}\\ \\mathrm{M}$. Do đó $\\mathrm{pH} = -\\log(1{,}3416 \\times 10^{-3}) \\approx 2{,}87$.",
+    "topic": "Dung dịch điện ly",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một phản ứng có năng lượng hoạt hóa $E_a = 50{,}0\\ \\mathrm{kJ/mol}$. Theo phương trình Arrhenius, khi tăng nhiệt độ từ $300\\ \\mathrm{K}$ lên $310\\ \\mathrm{K}$, tỷ số hằng số tốc độ $k_2/k_1$ bằng bao nhiêu (lấy $R = 8{,}314\\ \\mathrm{J/(mol\\cdot K)}$)?",
+    "options": [
+      { "key": "A", "text": "$1{,}45$" },
+      { "key": "B", "text": "$2{,}50$" },
+      { "key": "C", "text": "$1{,}22$" },
+      { "key": "D", "text": "$1{,}91$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Áp dụng $\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right) = \\frac{50000}{8{,}314}\\left(\\frac{1}{300} - \\frac{1}{310}\\right) \\approx 0{,}6467$. Suy ra $k_2/k_1 = e^{0{,}6467} \\approx 1{,}91$.",
+    "topic": "Tốc độ phản ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho các thế điện cực chuẩn ở $25^\\circ\\mathrm{C}$: $E^\\circ_{\\mathrm{Ag^+/Ag}} = +0{,}80\\ \\mathrm{V}$; $E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}} = +0{,}77\\ \\mathrm{V}$; $E^\\circ_{\\mathrm{Cu^{2+}/Cu}} = +0{,}34\\ \\mathrm{V}$; $E^\\circ_{\\mathrm{Zn^{2+}/Zn}} = -0{,}76\\ \\mathrm{V}$. Trong điều kiện chuẩn, những phát biểu nào sau đây đúng?",
+    "options": [
+      { "key": "A", "text": "Ion $\\mathrm{Fe^{3+}}$ oxi hóa được kim loại $\\mathrm{Cu}$ thành $\\mathrm{Cu^{2+}}$" },
+      { "key": "B", "text": "Kim loại $\\mathrm{Ag}$ khử được ion $\\mathrm{Fe^{3+}}$ thành $\\mathrm{Fe^{2+}}$" },
+      { "key": "C", "text": "Trong pin $\\mathrm{Zn - Cu}$, tại anot xảy ra quá trình oxi hóa $\\mathrm{Zn} \\rightarrow \\mathrm{Zn^{2+}} + 2e$" },
+      { "key": "D", "text": "Sức điện động chuẩn của pin $\\mathrm{Cu - Ag}$ lớn hơn sức điện động chuẩn của pin $\\mathrm{Zn - Cu}$" }
+    ],
+    "correctAnswer": ["A", "C"],
+    "explanation": "Vì $E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}} (+0{,}77\\ \\mathrm{V}) > E^\\circ_{\\mathrm{Cu^{2+}/Cu}} (+0{,}34\\ \\mathrm{V})$ nên $\\mathrm{Fe^{3+}}$ oxi hóa được $\\mathrm{Cu}$ (A đúng). Ngược lại $E^\\circ_{\\mathrm{Ag^+/Ag}} > E^\\circ_{\\mathrm{Fe^{3+}/Fe^{2+}}}$ nên $\\mathrm{Ag}$ không khử được $\\mathrm{Fe^{3+}}$ (B sai). Pin $\\mathrm{Zn-Cu}$ có $E^\\circ = 1{,}10\\ \\mathrm{V} > E^\\circ_{\\mathrm{Cu-Ag}} = 0{,}46\\ \\mathrm{V}$ (D sai, C đúng).",
+    "topic": "Điện hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét mối quan hệ nhiệt động $\\Delta_r G^\\circ = -RT\\ln K$ và $\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ$. Những nhận định nào sau đây đúng?",
+    "options": [
+      { "key": "A", "text": "Nếu $\\Delta_r G^\\circ < 0$ ở nhiệt độ $T$ thì hằng số cân bằng $K > 1$" },
+      { "key": "B", "text": "Khi $\\Delta_r G^\\circ = 0$ thì hằng số cân bằng $K = 1$" },
+      { "key": "C", "text": "Một phản ứng có $\\Delta_r G^\\circ > 0$ không bao giờ xảy ra theo chiều thuận dù thay đổi nồng độ các chất" },
+      { "key": "D", "text": "Nếu $\\Delta_r H^\\circ > 0$ và $\\Delta_r S^\\circ > 0$, phản ứng có $\\Delta_r G^\\circ < 0$ khi $T > \\frac{\\Delta_r H^\\circ}{\\Delta_r S^\\circ}$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Từ $\\Delta_r G^\\circ = -RT\\ln K$, $\\Delta_r G^\\circ < 0 \\Leftrightarrow K > 1$ (A đúng) và $\\Delta_r G^\\circ = 0 \\Leftrightarrow K = 1$ (B đúng). C sai vì chiều diễn biến thực tế phụ thuộc vào $\\Delta_r G = \\Delta_r G^\\circ + RT\\ln Q$; khi $Q < K$ thì $\\Delta_r G < 0$ dù $\\Delta_r G^\\circ > 0$. D đúng theo bất đẳng thức $\\Delta_r H^\\circ - T\\Delta_r S^\\circ < 0$.",
+    "topic": "Nhiệt động hóa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Năng lượng ion hóa thứ nhất ($I_1$) của nguyên tử nitơ ($Z = 7$) lớn hơn của nguyên tử oxi ($Z = 8$).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nguyên tử nitơ có cấu hình $2s^2 2p^3$ (phân lớp $2p$ bán bão hòa đối xứng, khá bền vững), trong khi oxi có cấu hình $2s^2 2p^4$ (xuất hiện cặp electron ghép đôi trên một orbital $2p$ gây lực đẩy tương hỗ), nên tách electron đầu tiên khỏi $\\mathrm{N}$ cần năng lượng lớn hơn $\\mathrm{O}$ ($1402$ so với $1314\\ \\mathrm{kJ/mol}$).",
+    "topic": "Bảng tuần hoàn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Tính sức điện động $E_{\\text{pin}}$ (đơn vị: $\\mathrm{V}$, làm tròn đến hàng phần trăm) của pin Galvani ở $25^\\circ\\mathrm{C}$: $\\mathrm{Zn}(s) \\mid \\mathrm{Zn^{2+}}(0{,}01\\ \\mathrm{M}) \\parallel \\mathrm{Cu^{2+}}(1{,}0\\ \\mathrm{M}) \\mid \\mathrm{Cu}(s)$, biết $E^\\circ_{\\mathrm{Zn^{2+}/Zn}} = -0{,}76\\ \\mathrm{V}$, $E^\\circ_{\\mathrm{Cu^{2+}/Cu}} = +0{,}34\\ \\mathrm{V}$ và $\\frac{RT\\ln 10}{F} = 0{,}0592\\ \\mathrm{V}$.",
+    "options": [],
+    "correctAnswer": 1.16,
+    "tolerance": 0.01,
+    "explanation": "Ta có $E^\\circ_{\\text{pin}} = 0{,}34 - (-0{,}76) = 1{,}10\\ \\mathrm{V}$ và phản ứng tổng cộng $\\mathrm{Zn} + \\mathrm{Cu^{2+}} \\rightarrow \\mathrm{Zn^{2+}} + \\mathrm{Cu}$ ($n=2$). Theo phương trình Nernst: $E_{\\text{pin}} = 1{,}10 - \\frac{0{,}0592}{2}\\log\\frac{[\\mathrm{Zn^{2+}}]}{[\\mathrm{Cu^{2+}}]} = 1{,}10 - 0{,}0296\\log(0{,}01) = 1{,}10 + 0{,}0592 = 1{,}1592 \\approx 1{,}16\\ \\mathrm{V}$.",
+    "topic": "Điện hóa",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

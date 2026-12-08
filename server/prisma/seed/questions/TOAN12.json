@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $y = x^3 - 3x + 2$. Hàm số nghịch biến trên khoảng nào dưới đây?",
+    "options": [
+      { "key": "A", "text": "$(-\\infty; -1)$" },
+      { "key": "B", "text": "$(-1; 1)$" },
+      { "key": "C", "text": "$(1; +\\infty)$" },
+      { "key": "D", "text": "$(0; +\\infty)$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đạo hàm $y' = 3x^2 - 3$. Giải bất phương trình $y' < 0 \\Leftrightarrow 3(x^2 - 1) < 0 \\Leftrightarrow -1 < x < 1$. Vậy hàm số nghịch biến trên khoảng $(-1; 1)$.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Với $a$ là số thực dương khác $1$, giá trị của biểu thức $\\log_a\\left(a^3 \\cdot \\sqrt{a}\\right)$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{3}{2}$" },
+      { "key": "B", "text": "$\\frac{5}{2}$" },
+      { "key": "C", "text": "$\\frac{7}{2}$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ta có $a^3 \\cdot \\sqrt{a} = a^3 \\cdot a^{\\frac{1}{2}} = a^{\\frac{7}{2}}$. Do đó $\\log_a\\left(a^{\\frac{7}{2}}\\right) = \\frac{7}{2}$.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Họ tất cả các nguyên hàm của hàm số $f(x) = 3x^2 + \\cos x$ trên $\\mathbb{R}$ là gì?",
+    "options": [
+      { "key": "A", "text": "$x^3 + \\sin x + C$" },
+      { "key": "B", "text": "$x^3 - \\sin x + C$" },
+      { "key": "C", "text": "$6x + \\sin x + C$" },
+      { "key": "D", "text": "$3x^3 + \\sin x + C$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng bảng nguyên hàm cơ bản: $\\int 3x^2\\,dx = x^3 + C_1$ và $\\int \\cos x\\,dx = \\sin x + C_2$. Vậy $\\int f(x)\\,dx = x^3 + \\sin x + C$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, mặt phẳng $(P): 2x - 3y + z - 5 = 0$ có một vectơ pháp tuyến là vectơ nào sau đây?",
+    "options": [
+      { "key": "A", "text": "$\\vec{n}_1 = (2; 3; 1)$" },
+      { "key": "B", "text": "$\\vec{n}_2 = (2; -3; -5)$" },
+      { "key": "C", "text": "$\\vec{n}_3 = (-2; 3; 1)$" },
+      { "key": "D", "text": "$\\vec{n}_4 = (2; -3; 1)$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Mặt phẳng dạng tổng quát $Ax + By + Cz + D = 0$ có một vectơ pháp tuyến là $\\vec{n} = (A; B; C)$. Với $(P): 2x - 3y + 1z - 5 = 0$, ta được $\\vec{n} = (2; -3; 1)$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hai biến cố $A$ và $B$ thỏa mãn $P(B) = 0{,}5$ và $P(A \\cap B) = 0{,}2$. Tính xác suất có điều kiện $P(A \\mid B)$.",
+    "options": [
+      { "key": "A", "text": "$0{,}1$" },
+      { "key": "B", "text": "$0{,}4$" },
+      { "key": "C", "text": "$0{,}7$" },
+      { "key": "D", "text": "$0{,}25$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo định nghĩa xác suất có điều kiện (khi $P(B) > 0$): $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}2}{0{,}5} = 0{,}4$.",
+    "topic": "Xác suất có điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $y = \\frac{2x - 1}{x + 3}$. Những khẳng định nào sau đây ĐÚNG về các đường tiệm cận của đồ thị hàm số?",
+    "options": [
+      { "key": "A", "text": "Đồ thị có đường tiệm cận đứng là $x = -3$" },
+      { "key": "B", "text": "Đồ thị có đường tiệm cận ngang là $y = 2$" },
+      { "key": "C", "text": "Đồ thị có đường tiệm cận ngang là $y = -\\frac{1}{3}$" },
+      { "key": "D", "text": "Đồ thị có đường tiệm cận đứng là $x = \\frac{1}{2}$" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Vì $\\lim_{x \\to -3^+} y = -\\infty$ và $\\lim_{x \\to -3^-} y = +\\infty$ nên $x = -3$ là tiệm cận đứng. Vì $\\lim_{x \\to \\pm\\infty} y = 2$ nên $y = 2$ là tiệm cận ngang.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Tập nghiệm của bất phương trình $2^x > 8$ là khoảng $(3; +\\infty)$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Viết lại $2^x > 2^3$. Vì cơ số $2 > 1$ nên bất phương trình tương đương với $x > 3$, tức tập nghiệm là $(3; +\\infty)$.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tính giá trị của tích phân $I = \\int_0^2 (3x^2 + 2x)\\,dx$.",
+    "options": [],
+    "correctAnswer": 12,
+    "tolerance": 0,
+    "explanation": "Ta có $I = \\left.(x^3 + x^2)\\right|_0^2 = (2^3 + 2^2) - (0^3 + 0^2) = 8 + 4 = 12$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Giá trị lớn nhất của hàm số $y = x^3 - 3x^2 + 5$ trên đoạn $[0; 3]$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$5$" },
+      { "key": "D", "text": "$7$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ta có $y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2 \\in [0; 3]$. Tính các giá trị: $y(0) = 5$, $y(2) = 8 - 12 + 5 = 1$, $y(3) = 27 - 27 + 5 = 5$. Vậy $\\max_{[0;3]} y = 5$.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tổng tất cả các nghiệm thực của phương trình $\\log_2(x^2 - 3x + 2) = 1$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$1$" },
+      { "key": "D", "text": "$-3$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Điều kiện xác định: $x^2 - 3x + 2 > 0$. Phương trình tương đương $x^2 - 3x + 2 = 2^1 = 2 \\Leftrightarrow x^2 - 3x = 0 \\Leftrightarrow x = 0$ hoặc $x = 3$. Cả hai giá trị đều thỏa mãn điều kiện ($2 > 0$). Tổng hai nghiệm là $0 + 3 = 3$.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = x^2 - 2x$, trục hoành $Ox$ và hai đường thẳng $x = 0, x = 2$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{4}{3}$" },
+      { "key": "B", "text": "$-\\frac{4}{3}$" },
+      { "key": "C", "text": "$\\frac{8}{3}$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trên $[0; 2]$, $x^2 - 2x \\le 0$ nên $S = \\int_0^2 |x^2 - 2x|\\,dx = \\int_0^2 (2x - x^2)\\,dx = \\left.\\left(x^2 - \\frac{x^3}{3}\\right)\\right|_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, phương trình mặt cầu $(S)$ có tâm $I(1; -2; 3)$ và đi qua điểm $M(3; 0; 2)$ là phương trình nào?",
+    "options": [
+      { "key": "A", "text": "$(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 3$" },
+      { "key": "B", "text": "$(x + 1)^2 + (y - 2)^2 + (z + 3)^2 = 9$" },
+      { "key": "C", "text": "$(x - 3)^2 + y^2 + (z - 2)^2 = 9$" },
+      { "key": "D", "text": "$(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 9$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Bán kính mặt cầu là $R = IM = \\sqrt{(3 - 1)^2 + (0 + 2)^2 + (2 - 3)^2} = \\sqrt{4 + 4 + 1} = 3$, suy ra $R^2 = 9$. Phương trình mặt cầu là $(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 9$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 3}{-1} = \\frac{z}{4}$. Những khẳng định nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Một vectơ chỉ phương của $d$ là $\\vec{u} = (2; -1; 4)$" },
+      { "key": "B", "text": "Điểm $A(1; -3; 0)$ nằm trên đường thẳng $d$" },
+      { "key": "C", "text": "Điểm $B(3; -4; 4)$ nằm trên đường thẳng $d$" },
+      { "key": "D", "text": "Đường thẳng $d$ vuông góc với trục $Oz$" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Từ phương trình chính tắc, $\\vec{u} = (2; -1; 4)$ và điểm đi qua là $A(1; -3; 0)$ (A, B đúng). Thay tọa độ $B(3; -4; 4)$ vào phương trình ta có $\\frac{3-1}{2} = \\frac{-4+3}{-1} = \\frac{4}{4} = 1$ (C đúng). D sai vì $\\vec{u} \\cdot \\vec{k} = 4 \\ne 0$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nếu $A$ và $B$ là hai biến cố độc lập với $0 < P(A) < 1$ và $0 < P(B) < 1$, thì $P(A \\mid B) = P(A)$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Khi $A$ và $B$ độc lập thì $P(A \\cap B) = P(A)\\cdot P(B)$. Do đó $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)\\cdot P(B)}{P(B)} = P(A)$.",
+    "topic": "Xác suất có điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nếu hàm số $y = f(x)$ có đạo hàm tại $x_0$ và thỏa mãn $f'(x_0) = 0$ thì $x_0$ chắc chắn là một điểm cực trị của hàm số $y = f(x)$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "$f'(x_0) = 0$ chỉ là điều kiện cần (nếu hàm có đạo hàm tại $x_0$). Để $x_0$ là điểm cực trị thì $f'(x)$ phải đổi dấu khi qua $x_0$. Ví dụ $f(x) = x^3$ có $f'(0) = 0$ nhưng không có cực trị tại $x = 0$.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Tìm nghiệm thực $x$ của phương trình $3^{2x - 1} = 27\\sqrt{3}$ (nhập kết quả dưới dạng số thập phân).",
+    "options": [],
+    "correctAnswer": 2.25,
+    "tolerance": 0.01,
+    "explanation": "Biến đổi vế phải: $27\\sqrt{3} = 3^3 \\cdot 3^{0{,}5} = 3^{3{,}5}$. Phương trình trở thành $2x - 1 = 3{,}5 \\Leftrightarrow 2x = 4{,}5 \\Leftrightarrow x = 2{,}25$.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đường tiệm cận xiên của đồ thị hàm số $y = \\frac{2x^2 - 3x + 5}{x - 1}$ có phương trình là gì?",
+    "options": [
+      { "key": "A", "text": "$y = 2x + 1$" },
+      { "key": "B", "text": "$y = 2x - 1$" },
+      { "key": "C", "text": "$y = 2x - 3$" },
+      { "key": "D", "text": "$y = x - 1$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chia đa thức tử cho mẫu: $\\frac{2x^2 - 3x + 5}{x - 1} = 2x - 1 + \\frac{4}{x - 1}$. Vì $\\lim_{x \\to \\pm\\infty} [y - (2x - 1)] = \\lim_{x \\to \\pm\\infty} \\frac{4}{x - 1} = 0$, nên đường tiệm cận xiên là $y = 2x - 1$.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = \\sqrt{x}$, trục hoành $Ox$ và hai đường thẳng $x = 1, x = 4$. Thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{15}{2}$" },
+      { "key": "B", "text": "$\\frac{17\\pi}{2}$" },
+      { "key": "C", "text": "$\\frac{15\\pi}{2}$" },
+      { "key": "D", "text": "$15\\pi$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Áp dụng công thức thể tích khối tròn xoay quanh trục $Ox$: $V = \\pi \\int_1^4 (\\sqrt{x})^2\\,dx = \\pi \\int_1^4 x\\,dx = \\pi \\left.\\frac{x^2}{2}\\right|_1^4 = \\pi\\left(8 - \\frac{1}{2}\\right) = \\frac{15\\pi}{2}$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, khoảng cách từ điểm $M(1; 2; -1)$ đến mặt phẳng $(P): 2x - y + 2z + 7 = 0$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{5}{3}$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$\\frac{7}{3}$" },
+      { "key": "D", "text": "$5$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $d(M, (P)) = \\frac{|2(1) - 2 + 2(-1) + 7|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|2 - 2 - 2 + 7|}{\\sqrt{9}} = \\frac{5}{3}$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hộp kín chứa $6$ viên bi đỏ và $4$ viên bi xanh có cùng kích thước và khối lượng. Lấy ngẫu nhiên lần lượt không hoàn lại $2$ viên bi từ hộp. Xác suất để viên bi lấy ra lần thứ hai là bi đỏ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{3}$" },
+      { "key": "B", "text": "$\\frac{2}{5}$" },
+      { "key": "C", "text": "$\\frac{1}{2}$" },
+      { "key": "D", "text": "$\\frac{3}{5}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Gọi $A_1, A_2$ là biến cố viên thứ nhất, thứ hai màu đỏ. Theo công thức xác suất toàn phần: $P(A_2) = P(A_1)P(A_2 \\mid A_1) + P(\\overline{A_1})P(A_2 \\mid \\overline{A_1}) = \\frac{6}{10}\\cdot\\frac{5}{9} + \\frac{4}{10}\\cdot\\frac{6}{9} = \\frac{30 + 24}{90} = \\frac{54}{90} = \\frac{3}{5}$.",
+    "topic": "Xác suất có điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Có bao nhiêu giá trị nguyên của tham số $m \\in [-10; 10]$ để bất phương trình $\\log_{0{,}5}(x^2 - 2x + m) \\le -3$ nghiệm đúng với mọi $x \\in \\mathbb{R}$?",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$3$" },
+      { "key": "D", "text": "$11$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Do cơ số $0{,}5 \\in (0; 1)$, bất phương trình tương đương $x^2 - 2x + m \\ge (0{,}5)^{-3} = 8$ (tự động thỏa điều kiện $> 0$). Yêu cầu bài toán tương đương $(x - 1)^2 + m - 9 \\ge 0\\ \\forall x \\in \\mathbb{R} \\Leftrightarrow m \\ge 9$. Vì $m \\in \\mathbb{Z} \\cap [-10; 10]$ nên $m \\in \\{9, 10\\}$, có $2$ giá trị.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_0^4 f(x)\\,dx = 10$ và $\\int_2^4 f(x)\\,dx = 3$. Những đẳng thức nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "$\\int_0^2 f(x)\\,dx = 7$" },
+      { "key": "B", "text": "$\\int_0^4 [2f(x) + 1]\\,dx = 24$" },
+      { "key": "C", "text": "$\\int_4^0 f(x)\\,dx = 10$" },
+      { "key": "D", "text": "$\\int_0^2 f(2x)\\,dx = 5$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "$\\int_0^2 f(x)\\,dx = \\int_0^4 f(x)\\,dx - \\int_2^4 f(x)\\,dx = 10 - 3 = 7$ (A đúng). $\\int_0^4 [2f(x)+1]\\,dx = 2\\cdot 10 + 4 = 24$ (B đúng). $\\int_4^0 f(x)\\,dx = -10$ (C sai). Đặt $u = 2x \\Rightarrow \\int_0^2 f(2x)\\,dx = \\frac{1}{2}\\int_0^4 f(u)\\,du = 5$ (D đúng).",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x + 2y - 2z + 1 = 0$ và mặt phẳng $(Q): 2x + my + nz - 5 = 0$. Nếu $(P)$ song song với $(Q)$ thì tổng $m + n$ bằng $0$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Điều kiện để hai mặt phẳng song song là $\\frac{2}{1} = \\frac{m}{2} = \\frac{n}{-2} \\ne \\frac{-5}{1}$. Giải ra được $m = 4$ và $n = -4$ (thỏa $2 \\ne -5$). Do đó $m + n = 4 + (-4) = 0$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Một nhà máy có hai phân xưởng I và II cùng sản xuất một loại linh kiện. Phân xưởng I chiếm $60\\%$ tổng sản lượng với tỷ lệ phế phẩm là $3\\%$; phân xưởng II chiếm $40\\%$ tổng sản lượng với tỷ lệ phế phẩm là $8\\%$. Chọn ngẫu nhiên một linh kiện của nhà máy thì thấy đó là phế phẩm. Tính xác suất để phế phẩm này do phân xưởng I sản xuất (nhập số thập phân chính xác đến hàng phần trăm).",
+    "options": [],
+    "correctAnswer": 0.36,
+    "tolerance": 0.01,
+    "explanation": "Gọi $B_1, B_2$ là biến cố sản phẩm thuộc phân xưởng I, II; $D$ là biến cố phế phẩm. Xác suất toàn phần: $P(D) = 0{,}6\\cdot 0{,}03 + 0{,}4\\cdot 0{,}08 = 0{,}018 + 0{,}032 = 0{,}050$. Theo công thức Bayes: $P(B_1 \\mid D) = \\frac{0{,}018}{0{,}050} = 0{,}36$.",
+    "topic": "Xác suất có điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Có bao nhiêu giá trị nguyên của tham số $m \\in [-10; 10]$ để hàm số $y = \\frac{1}{3}x^3 - mx^2 + (m + 2)x - 5$ đồng biến trên toàn trục số $\\mathbb{R}$?",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$5$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đạo hàm $y' = x^2 - 2mx + m + 2$. Để hàm số đồng biến trên $\\mathbb{R}$ cần $y' \\ge 0\\ \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = m^2 - (m + 2) \\le 0 \\Leftrightarrow -1 \\le m \\le 2$. Các giá trị nguyên thỏa mãn là $\\{-1, 0, 1, 2\\}$, gồm $4$ giá trị.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $f(1) = 2$ và $\\int_0^1 x f'(x)\\,dx = 5$. Giá trị của tích phân $I = \\int_0^1 f(x)\\,dx$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$-3$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$7$" },
+      { "key": "D", "text": "$-7$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng tích phân từng phần với $u = x, dv = f'(x)\\,dx \\Rightarrow du = dx, v = f(x)$: ta có $\\int_0^1 x f'(x)\\,dx = \\left.x f(x)\\right|_0^1 - \\int_0^1 f(x)\\,dx = f(1) - I$. Suy ra $5 = 2 - I \\Rightarrow I = -3$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 1)^2 = 9$ và mặt phẳng $(P): 2x - 2y + z + 10 = 0$. Khi điểm $M$ di động trên mặt cầu $(S)$, khoảng cách từ $M$ đến mặt phẳng $(P)$ đạt giá trị lớn nhất bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\frac{7}{3}$" },
+      { "key": "B", "text": "$\\frac{2}{3}$" },
+      { "key": "C", "text": "$6$" },
+      { "key": "D", "text": "$\\frac{16}{3}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Mặt cầu $(S)$ có tâm $I(1; 2; -1)$ và bán kính $R = 3$. Khoảng cách từ tâm $I$ đến $(P)$ là $d(I, (P)) = \\frac{|2(1) - 2(2) + (-1) + 10|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{7}{3}$. Giá trị lớn nhất của khoảng cách từ $M \\in (S)$ tới $(P)$ là $d(I, (P)) + R = \\frac{7}{3} + 3 = \\frac{16}{3}$.",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét các số thực dương $x, y$ thỏa mãn $\\log_3\\left(\\frac{6x + 8y}{x^2 + y^2 + 21}\\right) = x^2 + y^2 - 6x - 8y + 21$. Giá trị lớn nhất của biểu thức $P = 3x + 4y$ bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$25$" },
+      { "key": "B", "text": "$35$" },
+      { "key": "C", "text": "$30$" },
+      { "key": "D", "text": "$40$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Biến đổi phương trình về dạng $\\log_3(6x + 8y) + (6x + 8y) = \\log_3(x^2 + y^2 + 21) + (x^2 + y^2 + 21)$. Xét hàm đặc trưng $g(t) = \\log_3 t + t$ đồng biến trên $(0; +\\infty)$, suy ra $x^2 + y^2 + 21 = 6x + 8y \\Leftrightarrow (x - 3)^2 + (y - 4)^2 = 4$. Áp dụng bất đẳng thức Bunyakovsky: $P - 25 = 3(x - 3) + 4(y - 4) \\le \\sqrt{(3^2 + 4^2)\\cdot 4} = 10$, suy ra $P_{\\max} = 35$.",
+    "topic": "Mũ và Logarit",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm số $f(x) = x^3 - 3x^2 + 2$. Những khẳng định nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Đồ thị hàm số có điểm cực đại là $(0; 2)$ và điểm cực tiểu là $(2; -2)$" },
+      { "key": "B", "text": "Phương trình $f(x) = 1$ có đúng $3$ nghiệm thực phân biệt" },
+      { "key": "C", "text": "Đồ thị hàm số nhận điểm $I(1; 0)$ làm tâm đối xứng" },
+      { "key": "D", "text": "Giá trị nhỏ nhất của $f(x)$ trên đoạn $[0; 3]$ bằng $2$" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "$f'(x) = 3x^2 - 6x = 0 \\Leftrightarrow x = 0$ ($f(0) = 2$, cực đại) hoặc $x = 2$ ($f(2) = -2$, cực tiểu) nên A đúng. Do $-2 < 1 < 2$, đường thẳng $y = 1$ cắt đồ thị tại $3$ điểm phân biệt (B đúng). Điểm uốn thỏa $f''(x) = 6x - 6 = 0 \\Rightarrow x = 1, f(1) = 0$ là tâm đối xứng (C đúng). D sai vì $\\min_{[0;3]} f(x) = f(2) = -2$.",
+    "topic": "Khảo sát hàm số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong không gian $Oxyz$, cho ba điểm $A(1; 0; 0)$, $B(0; 2; 0)$, $C(0; 0; 3)$. Những khẳng định nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Phương trình mặt phẳng $(ABC)$ là $6x + 3y + 2z - 6 = 0$" },
+      { "key": "B", "text": "Thể tích khối tứ diện $OABC$ bằng $1$" },
+      { "key": "C", "text": "Diện tích tam giác $ABC$ bằng $\\frac{7}{2}$" },
+      { "key": "D", "text": "Khoảng cách từ gốc tọa độ $O$ đến mặt phẳng $(ABC)$ bằng $1$" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Phương trình đoạn chắn của $(ABC)$ là $\\frac{x}{1} + \\frac{y}{2} + \\frac{z}{3} = 1 \\Leftrightarrow 6x + 3y + 2z - 6 = 0$ (A đúng). Vì $OA, OB, OC$ đôi một vuông góc nên $V_{OABC} = \\frac{1}{6}\\cdot 1 \\cdot 2 \\cdot 3 = 1$ (B đúng). Ta có $\\vec{AB} \\times \\vec{AC} = (6; 3; 2)$ nên $S_{\\triangle ABC} = \\frac{1}{2}\\sqrt{6^2 + 3^2 + 2^2} = \\frac{7}{2}$ (C đúng). Khoảng cách $d(O, (ABC)) = \\frac{6}{7} \\ne 1$ (D sai).",
+    "topic": "Hình học không gian Oxyz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Cho hàm số $y = f(x)$ liên tục và là hàm số lẻ trên đoạn $[-a; a]$ ($a > 0$), tức $f(-x) = -f(x)$ với mọi $x \\in [-a; a]$. Khi đó $\\int_{-a}^{a} f(x)\\,dx = 0$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Tách $\\int_{-a}^{a} f(x)\\,dx = \\int_{-a}^{0} f(x)\\,dx + \\int_0^a f(x)\\,dx$. Ở tích phân đầu đặt $x = -t$ ta thu được $-\\int_0^a f(t)\\,dt$, triệt tiêu hoàn toàn với tích phân thứ hai nên tổng bằng $0$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Biết $\\int_0^3 \\frac{2x + 1}{x + 1}\\,dx = a + b\\ln 2$, với $a, b$ là các số nguyên. Tính giá trị của biểu thức $T = a + b$.",
+    "options": [],
+    "correctAnswer": 4,
+    "tolerance": 0,
+    "explanation": "Phân tích $\\frac{2x + 1}{x + 1} = 2 - \\frac{1}{x + 1}$. Khi đó $\\int_0^3 \\left(2 - \\frac{1}{x + 1}\\right)\\,dx = \\left.(2x - \\ln|x + 1|)\\right|_0^3 = 6 - \\ln 4 = 6 - 2\\ln 2$. Do $a, b \\in \\mathbb{Z}$ và $\\ln 2$ là số vô tỷ nên $a = 6, b = -2$. Vậy $T = a + b = 6 + (-2) = 4$.",
+    "topic": "Nguyên hàm - Tích phân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Số nhị phân $(10110)_2$ khi đổi sang hệ thập phân có giá trị bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$20$" },
+      { "key": "B", "text": "$22$" },
+      { "key": "C", "text": "$24$" },
+      { "key": "D", "text": "$26$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ta có $(10110)_2 = 1 \\times 2^4 + 0 \\times 2^3 + 1 \\times 2^2 + 1 \\times 2^1 + 0 \\times 2^0 = 16 + 0 + 4 + 2 + 0 = 22$.",
+    "topic": "Hệ đếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo quy ước nhị phân ($1\\ \\mathrm{KB} = 1024\\ \\mathrm{byte}$), dung lượng $1\\ \\mathrm{KB}$ tương ứng với bao nhiêu bit?",
+    "options": [
+      { "key": "A", "text": "$1024\\ \\mathrm{bit}$" },
+      { "key": "B", "text": "$4096\\ \\mathrm{bit}$" },
+      { "key": "C", "text": "$8192\\ \\mathrm{bit}$" },
+      { "key": "D", "text": "$8000\\ \\mathrm{bit}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Mỗi byte gồm $8\\ \\mathrm{bit}$, do đó $1\\ \\mathrm{KB} = 1024 \\times 8 = 8192\\ \\mathrm{bit}$.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong bộ xử lý trung tâm (CPU), khối chức năng nào chịu trách nhiệm thực hiện trực tiếp các phép tính số học và phép toán logic?",
+    "options": [
+      { "key": "A", "text": "ALU (Arithmetic Logic Unit)" },
+      { "key": "B", "text": "CU (Control Unit)" },
+      { "key": "C", "text": "ROM (Read-Only Memory)" },
+      { "key": "D", "text": "DMA (Direct Memory Access)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ALU (Bộ số học và logic) thực hiện các phép toán số học (cộng, trừ, nhân, chia) và logic (AND, OR, NOT, so sánh); còn CU thực hiện giải mã lệnh và điều phối tín hiệu điều khiển.",
+    "topic": "Kiến trúc máy tính cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Loại phần mềm hệ thống nào đóng vai trò quản lý tài nguyên phần cứng máy tính và làm cầu nối giữa người dùng/ứng dụng với phần cứng?",
+    "options": [
+      { "key": "A", "text": "Trình biên dịch (Compiler)" },
+      { "key": "B", "text": "Phần mềm bảng tính" },
+      { "key": "C", "text": "Hệ quản trị cơ sở dữ liệu" },
+      { "key": "D", "text": "Hệ điều hành (Operating System)" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Hệ điều hành là phần mềm hệ thống cốt lõi quản lý CPU, bộ nhớ, thiết bị vào/ra, hệ thống tệp và cung cấp môi trường thực thi cho các phần mềm ứng dụng.",
+    "topic": "Hệ điều hành",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong lưu đồ thuật toán (Flowchart), ký hiệu hình thoi được sử dụng để biểu diễn bước nào?",
+    "options": [
+      { "key": "A", "text": "Bắt đầu hoặc kết thúc thuật toán" },
+      { "key": "B", "text": "Kiểm tra điều kiện và rẽ nhánh" },
+      { "key": "C", "text": "Thực hiện phép gán hoặc tính toán" },
+      { "key": "D", "text": "Nhập hoặc xuất dữ liệu" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trong lưu đồ chuẩn: hình oval dùng cho Bắt đầu/Kết thúc, hình bình hành dùng cho Nhập/Xuất, hình chữ nhật dùng cho Xử lý/Tính toán, và hình thoi dùng cho Kiểm tra điều kiện (Đúng/Sai).",
+    "topic": "Thuật toán và lưu đồ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những loại bộ nhớ nào sau đây bị mất toàn bộ dữ liệu đang lưu trữ khi ngắt nguồn điện (bộ nhớ khả biến - volatile memory)?",
+    "options": [
+      { "key": "A", "text": "Bộ nhớ chính RAM" },
+      { "key": "B", "text": "Bộ nhớ đệm Cache (SRAM)" },
+      { "key": "C", "text": "Ổ đĩa thể rắn SSD" },
+      { "key": "D", "text": "Bộ nhớ chỉ đọc ROM" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "RAM và Cache (SRAM) là bộ nhớ khả biến, cần duy trì nguồn điện để giữ dữ liệu. SSD (NAND Flash) và ROM là bộ nhớ bất khả biến (non-volatile), vẫn giữ dữ liệu khi tắt máy.",
+    "topic": "Kiến trúc máy tính cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Trong mạng máy tính, giao thức HTTP sử dụng cổng (port) mặc định là $80$, còn giao thức HTTPS sử dụng cổng mặc định là $443$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Theo chuẩn IANA, dịch vụ web không mã hóa HTTP mặc định chạy trên cổng TCP $80$, còn dịch vụ web bảo mật qua TLS/SSL (HTTPS) mặc định chạy trên cổng TCP $443$.",
+    "topic": "Mạng máy tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Đổi số ở hệ thập lục phân $(\\mathrm{2F})_{16}$ sang hệ thập phân.",
+    "options": [],
+    "correctAnswer": 47,
+    "tolerance": 0,
+    "explanation": "Trong hệ thập lục phân, $\\mathrm{F}$ ứng với giá trị $15$. Do đó $(\\mathrm{2F})_{16} = 2 \\times 16^1 + 15 \\times 16^0 = 32 + 15 = 47$.",
+    "topic": "Hệ đếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Thực hiện phép cộng hai số nhị phân không dấu $(1011)_2 + (0111)_2$. Kết quả ở hệ nhị phân là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$(10000)_2$" },
+      { "key": "B", "text": "$(10100)_2$" },
+      { "key": "C", "text": "$(10010)_2$" },
+      { "key": "D", "text": "$(11010)_2$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "$(1011)_2 = 11$ và $(0111)_2 = 7$. Tổng $11 + 7 = 18 = 16 + 2 = (10010)_2$.",
+    "topic": "Hệ đếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Với cách biểu diễn số nguyên có dấu bằng phương pháp bù 2 sử dụng $8\\ \\mathrm{bit}$, dải giá trị số nguyên biểu diễn được là khoảng nào?",
+    "options": [
+      { "key": "A", "text": "Từ $-127$ đến $+127$" },
+      { "key": "B", "text": "Từ $-128$ đến $+127$" },
+      { "key": "C", "text": "Từ $-128$ đến $+128$" },
+      { "key": "D", "text": "Từ $0$ đến $+255$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Biểu diễn bù 2 trên $n$ bit có dải giá trị từ $-2^{n-1}$ đến $2^{n-1} - 1$. Với $n = 8$, dải giá trị là từ $-2^7 = -128$ đến $2^7 - 1 = +127$.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Giao thức nào ở tầng Giao vận (Transport layer) đảm bảo truyền dữ liệu tin cậy, đúng thứ tự thông qua thiết lập kết nối bắt tay 3 bước và cơ chế xác nhận ACK?",
+    "options": [
+      { "key": "A", "text": "TCP" },
+      { "key": "B", "text": "UDP" },
+      { "key": "C", "text": "ICMP" },
+      { "key": "D", "text": "ARP" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "TCP (Transmission Control Protocol) là giao thức hướng kết nối, dùng bắt tay 3 bước (SYN, SYN-ACK, ACK), đánh số thứ tự gói tin và truyền lại khi mất gói, khác với UDP là giao thức không kết nối.",
+    "topic": "Mạng máy tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đoạn mã giả sau đây:\n```text\ns = 0\nfor i = 1 to 5:\n    if i % 2 == 1:\n        s = s + i\nprint(s)\n```\nGiá trị được in ra màn hình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$6$" },
+      { "key": "B", "text": "$15$" },
+      { "key": "C", "text": "$8$" },
+      { "key": "D", "text": "$9$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Điều kiện `i % 2 == 1` chọn các số lẻ trong đoạn $[1, 5]$, tức $i \\in \\{1, 3, 5\\}$. Vậy $s = 1 + 3 + 5 = 9$.",
+    "topic": "Cơ sở lập trình",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong mô hình kiến trúc mạng TCP/IP ($4$ tầng), những giao thức nào sau đây hoạt động ở tầng Ứng dụng (Application layer)?",
+    "options": [
+      { "key": "A", "text": "HTTP" },
+      { "key": "B", "text": "DNS" },
+      { "key": "C", "text": "IP" },
+      { "key": "D", "text": "SMTP" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "HTTP (truyền tải web), DNS (phân giải tên miền) và SMTP (gửi thư điện tử) đều thuộc tầng Ứng dụng. Giao thức IP hoạt động ở tầng Mạng (Internet layer).",
+    "topic": "Mạng máy tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Trong bảng mã ASCII chuẩn, mã thập phân của ký tự `'A'` là $65$ và ký tự `'a'` là $97$, chênh lệch đúng $32$ đơn vị.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Trong bảng mã ASCII, các chữ cái hoa `'A'..'Z'` nằm từ $65..90$ và chữ cái thường `'a'..'z'` nằm từ $97..122$. Khoảng cách giữa chữ thường và chữ hoa tương ứng luôn là $32$ (khác nhau đúng bit thứ $5$).",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Theo kiến trúc Von Neumann, lệnh chương trình và dữ liệu bắt buộc phải lưu trữ trên hai bộ nhớ vật lý hoàn toàn tách biệt với hai bus riêng biệt.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Đặc trưng cốt lõi của kiến trúc Von Neumann (khái niệm chương trình lưu trữ - stored-program) là lệnh và dữ liệu được lưu trữ chung trong cùng một bộ nhớ chính và dùng chung đường bus. Kiến trúc tách riêng bộ nhớ lệnh và dữ liệu là kiến trúc Harvard.",
+    "topic": "Kiến trúc máy tính cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Một bức ảnh bitmap không nén có độ phân giải $1024 \\times 768$ điểm ảnh (pixel), mỗi điểm ảnh sử dụng $16\\ \\mathrm{bit}$ màu. Tính dung lượng thô của bức ảnh theo đơn vị Kilobyte (quy ước $1\\ \\mathrm{KB} = 1024\\ \\mathrm{byte}$).",
+    "options": [],
+    "correctAnswer": 1536,
+    "tolerance": 0,
+    "explanation": "Mỗi điểm ảnh chiếm $16\\ \\mathrm{bit} = 2\\ \\mathrm{byte}$. Tổng số byte là $1024 \\times 768 \\times 2\\ \\mathrm{byte}$. Chia cho $1024\\ \\mathrm{byte/KB}$ ta được $768 \\times 2 = 1536\\ \\mathrm{KB}$.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Biểu diễn số nguyên âm $-25$ bằng phương pháp bù 2 trên $8\\ \\mathrm{bit}$ là dãy bit nào sau đây?",
+    "options": [
+      { "key": "A", "text": "$10011001$" },
+      { "key": "B", "text": "$11100111$" },
+      { "key": "C", "text": "$11100110$" },
+      { "key": "D", "text": "$00011001$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Số dương $+25$ trên $8\\ \\mathrm{bit}$ là $00011001$. Lấy bù 1 (đảo tất cả các bit) được $11100110$, sau đó cộng thêm $1$ thu được bù 2 là $11100111$.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đổi số nhị phân $8\\ \\mathrm{bit}$ $(11010110)_2$ sang hệ thập lục phân (cơ số 16) ta được kết quả nào?",
+    "options": [
+      { "key": "A", "text": "$\\mathrm{B6}_{16}$" },
+      { "key": "B", "text": "$\\mathrm{D4}_{16}$" },
+      { "key": "C", "text": "$\\mathrm{D6}_{16}$" },
+      { "key": "D", "text": "$\\mathrm{C6}_{16}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tách thành từng nhóm $4\\ \\mathrm{bit}$ từ phải sang trái: $(1101)_2 = 13 = \\mathrm{D}_{16}$ và $(0110)_2 = 6 = 6_{16}$. Ghép lại được $\\mathrm{D6}_{16}$.",
+    "topic": "Hệ đếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Ba tiến trình $P_1, P_2, P_3$ cùng xuất hiện vào hàng đợi tại thời điểm $t = 0$ với thời gian cần CPU (burst time) lần lượt là $9\\ \\mathrm{ms}$, $3\\ \\mathrm{ms}$ và $6\\ \\mathrm{ms}$. Nếu hệ điều hành dùng thuật toán lập lịch SJF không độc quyền (Shortest Job First - non-preemptive), thời gian chờ trung bình của $3$ tiến trình là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$4\\ \\mathrm{ms}$" },
+      { "key": "B", "text": "$6\\ \\mathrm{ms}$" },
+      { "key": "C", "text": "$5\\ \\mathrm{ms}$" },
+      { "key": "D", "text": "$3\\ \\mathrm{ms}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Thuật toán SJF chạy tiến trình ngắn nhất trước theo thứ tự: $P_2\\ (3\\ \\mathrm{ms}) \\rightarrow P_3\\ (6\\ \\mathrm{ms}) \\rightarrow P_1\\ (9\\ \\mathrm{ms})$. Thời gian chờ tương ứng: $W(P_2) = 0$, $W(P_3) = 3$, $W(P_1) = 3 + 6 = 9$. Thời gian chờ trung bình: $(0 + 3 + 9) / 3 = 4\\ \\mathrm{ms}$.",
+    "topic": "Hệ điều hành",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một mạng con IPv4 có địa chỉ mạng `192.168.10.0/26`. Số lượng địa chỉ IP hợp lệ tối đa có thể gán cho các máy trạm (host) trong mạng con này là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$64$" },
+      { "key": "B", "text": "$30$" },
+      { "key": "C", "text": "$126$" },
+      { "key": "D", "text": "$62$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Mặt nạ `/26` dành $32 - 26 = 6\\ \\mathrm{bit}$ cho phần host. Tổng số địa chỉ là $2^6 = 64$. Trừ $1$ địa chỉ mạng và $1$ địa chỉ broadcast, số địa chỉ gán cho host là $64 - 2 = 62$.",
+    "topic": "Mạng máy tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét thuật toán nhận đầu vào là số nguyên dương $n > 1$: khởi tạo $i = 2$; trong khi $i \\times i \\le n$, nếu $n \\bmod i = 0$ thì trả về `FALSE` và kết thúc, ngược lại tăng $i$ lên $1$; nếu thoát khỏi vòng lặp thì trả về `TRUE`. Thuật toán trên giải quyết bài toán nào?",
+    "options": [
+      { "key": "A", "text": "Kiểm tra $n$ có phải là số chính phương" },
+      { "key": "B", "text": "Kiểm tra $n$ có phải là số nguyên tố" },
+      { "key": "C", "text": "Tìm ước chung lớn nhất của $n$ và $2$" },
+      { "key": "D", "text": "Kiểm tra $n$ có phải là số hoàn hảo" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nếu $n$ là hợp số thì nó phải có ít nhất một ước $i$ thỏa $2 \\le i \\le \\sqrt{n}$ (tức $i \\times i \\le n$). Do đó việc kiểm tra không có ước nào trong đoạn $[2, \\lfloor\\sqrt{n}\\rfloor]$ xác định chính xác $n$ là số nguyên tố.",
+    "topic": "Thuật toán và lưu đồ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây đúng về cơ chế bộ nhớ ảo (Virtual Memory) sử dụng phân trang (Paging) trong hệ điều hành hiện đại?",
+    "options": [
+      { "key": "A", "text": "Cho phép thực thi chương trình có tổng kích thước lớn hơn dung lượng RAM vật lý" },
+      { "key": "B", "text": "Loại bỏ hoàn toàn hiện tượng phân mảnh ngoại (external fragmentation) trong bộ nhớ vật lý" },
+      { "key": "C", "text": "Tốc độ truy xuất bộ nhớ ảo trên đĩa cứng nhanh hơn thanh ghi CPU" },
+      { "key": "D", "text": "Không gian địa chỉ logic được chia thành các trang (page) có kích thước bằng kích thước khung trang (frame)" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Phân trang chia địa chỉ logic thành các trang và RAM thành các khung trang cùng kích thước (D đúng), giúp cấp phát không liên tục nên triệt tiêu phân mảnh ngoại (B đúng) và cho phép nạp từng phần chương trình vào RAM (A đúng). Truy xuất đĩa cứng chậm hơn RAM và thanh ghi rất nhiều nên C sai.",
+    "topic": "Hệ điều hành",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Một thuật toán hợp lệ không nhất thiết phải có tính dừng (có thể lặp vô hạn miễn là cho phép người dùng tự ngắt chương trình).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Tính dừng (Finiteness) là một trong các tính chất bắt buộc của thuật toán: với mọi đầu vào hợp lệ, thuật toán phải kết thúc sau một số hữu hạn bước thực hiện.",
+    "topic": "Thuật toán và lưu đồ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho đoạn mã giả sau:\n```text\ns = 0\ni = 1\nwhile i <= 10:\n    if i % 3 == 0:\n        s = s + i * 2\n    else:\n        s = s + 1\n    i = i + 1\n```\nSau khi vòng lặp kết thúc, biến `s` có giá trị bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 43,
+    "tolerance": 0,
+    "explanation": "Từ $i = 1$ đến $10$, các giá trị chia hết cho $3$ là $3, 6, 9$ đóng góp $(3+6+9)\\times 2 = 36$. Bảy giá trị còn lại ($1,2,4,5,7,8,10$) mỗi lần cộng thêm $1$ đóng góp $7$. Tổng cộng $s = 36 + 7 = 43$.",
+    "topic": "Cơ sở lập trình",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo chuẩn số thực dấu phẩy động IEEE 754 độ chính xác đơn $32\\ \\mathrm{bit}$ ($1$ bit dấu, $8$ bit mũ với độ lệch bias $= 127$, $23$ bit phần định trị), chuỗi bit có dạng hệ thập lục phân `0xC1480000` biểu diễn số thập phân nào?",
+    "options": [
+      { "key": "A", "text": "$-12{,}5$" },
+      { "key": "B", "text": "$-25{,}0$" },
+      { "key": "C", "text": "$+12{,}5$" },
+      { "key": "D", "text": "$-6{,}25$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đổi `0xC1480000` sang nhị phân: `1 10000010 1001000...0`. Bit dấu $S = 1$ (số âm). Phần mũ $E = (10000010)_2 = 130 \\Rightarrow e = 130 - 127 = 3$. Phần định trị ngầm định số $1$ đứng trước: $M = 1{,}1001_2 = 1 + 0{,}5 + 0{,}0625 = 1{,}5625$. Giá trị $= -1{,}5625 \\times 2^3 = -12{,}5$.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm logic Boole $F(A, B, C) = A \\cdot B + \\overline{A} \\cdot C + B \\cdot C$. Biểu thức rút gọn tối thiểu của $F$ là biểu thức nào sau đây?",
+    "options": [
+      { "key": "A", "text": "$A \\cdot B + C$" },
+      { "key": "B", "text": "$B + \\overline{A} \\cdot C$" },
+      { "key": "C", "text": "$A \\cdot B + \\overline{A} \\cdot C$" },
+      { "key": "D", "text": "$A + B \\cdot C$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Theo định lý đồng thuận (Consensus theorem) trong đại số Boole: $XY + \\overline{X}Z + YZ = XY + \\overline{X}Z$. Thật vậy, khi $B=1, C=1$ thì bất kể $A=1$ hay $A=0$, một trong hai số hạng $AB$ hoặc $\\overline{A}C$ đều bằng $1$, nên số hạng $BC$ dư thừa.",
+    "topic": "Biểu diễn thông tin",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một máy chủ có địa chỉ IPv4 là `172.16.45.130` với subnet mask `255.255.255.192`. Địa chỉ mạng (Network Address) và địa chỉ quảng bá (Broadcast Address) của mạng con chứa máy chủ này lần lượt là gì?",
+    "options": [
+      { "key": "A", "text": "`172.16.45.0` và `172.16.45.255`" },
+      { "key": "B", "text": "`172.16.45.128` và `172.16.45.191`" },
+      { "key": "C", "text": "`172.16.45.64` và `172.16.45.127`" },
+      { "key": "D", "text": "`172.16.45.128` và `172.16.45.255`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Octet cuối của subnet mask là $192 = (11000000)_2$, ứng với bước nhảy khối $256 - 192 = 64$. Các mạng con chia theo octet cuối là $0..63$, $64..127$, $128..191$, $192..255$. Số $130$ nằm trong dải $128..191$, nên địa chỉ mạng là `172.16.45.128` và địa chỉ broadcast là `172.16.45.191`.",
+    "topic": "Mạng máy tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một CPU hoạt động ở tần số xung nhịp $2{,}5\\ \\mathrm{GHz}$ thực thi một chương trình gồm $10^9$ lệnh máy. Biết số chu kỳ xung nhịp trung bình trên mỗi lệnh (CPI) của chương trình là $1{,}5$. Thời gian CPU thực thi chương trình này là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}4\\ \\mathrm{giây}$" },
+      { "key": "B", "text": "$1{,}5\\ \\mathrm{giây}$" },
+      { "key": "C", "text": "$0{,}75\\ \\mathrm{giây}$" },
+      { "key": "D", "text": "$0{,}6\\ \\mathrm{giây}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Thời gian thực thi CPU: $T = \\frac{\\text{Số lệnh} \\times \\text{CPI}}{\\text{Tần số xung nhịp}} = \\frac{10^9 \\times 1{,}5}{2{,}5 \\times 10^9} = 0{,}6\\ \\mathrm{giây}$.",
+    "topic": "Kiến trúc máy tính cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong quản lý tài nguyên của hệ điều hành, bốn điều kiện cần thiết (điều kiện Coffman) phải đồng thời tồn tại để xảy ra hiện tượng bế tắc (Deadlock) bao gồm những điều kiện nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Loại trừ tương hỗ (Mutual Exclusion)" },
+      { "key": "B", "text": "Giữ và chờ (Hold and Wait)" },
+      { "key": "C", "text": "Không trưng dụng tài nguyên (No Preemption)" },
+      { "key": "D", "text": "Lập lịch ưu tiên động (Dynamic Priority Scheduling)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Bốn điều kiện Coffman gây deadlock gồm: (1) Loại trừ tương hỗ, (2) Giữ và chờ, (3) Không trưng dụng, và (4) Chờ đợi vòng tròn (Circular Wait). Lập lịch ưu tiên động không phải điều kiện của deadlock.",
+    "topic": "Hệ điều hành",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phép chuyển đổi giữa các hệ đếm nào sau đây cho kết quả CHÍNH XÁC?",
+    "options": [
+      { "key": "A", "text": "$(1011{,}11)_2 = (11{,}75)_{10}$" },
+      { "key": "B", "text": "$(\\mathrm{3A})_{16} = (58)_{10}$" },
+      { "key": "C", "text": "$(75)_8 = (63)_{10}$" },
+      { "key": "D", "text": "$(255)_{10} = (\\mathrm{FF})_{16}$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Kiểm tra: $(1011{,}11)_2 = 8+2+1+2^{-1}+2^{-2} = 11{,}75$ (A đúng); $(\\mathrm{3A})_{16} = 3\\times 16 + 10 = 58$ (B đúng); $(75)_8 = 7\\times 8 + 5 = 61 \\ne 63$ (C sai); $(255)_{10} = 15\\times 16 + 15 = (\\mathrm{FF})_{16}$ (D đúng).",
+    "topic": "Hệ đếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Bộ nhớ đệm (Cache) hoạt động hiệu quả dựa trên nguyên lý cục bộ (Principle of Locality), gồm cục bộ theo thời gian (temporal locality) và cục bộ theo không gian (spatial locality).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Cục bộ thời gian nghĩa là dữ liệu vừa truy cập có xu hướng sớm được truy cập lại; cục bộ không gian nghĩa là các ô nhớ nằm gần địa chỉ vừa truy cập có xu hướng sớm được truy cập tiếp theo. Cache khai thác cả hai nguyên lý này để đạt tỷ lệ trúng (hit rate) cao.",
+    "topic": "Kiến trúc máy tính cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Cho hàm đệ quy sau đây:\n```text\nfunction f(n):\n    if n <= 1:\n        return 1\n    return f(n - 1) + 2 * f(n - 2)\n```\nGiá trị trả về của lời gọi `f(5)` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 21,
+    "tolerance": 0,
+    "explanation": "Tính lần lượt từ cơ sở: $f(0) = 1$, $f(1) = 1$, $f(2) = 1 + 2(1) = 3$, $f(3) = 3 + 2(1) = 5$, $f(4) = 5 + 2(3) = 11$, và $f(5) = 11 + 2(5) = 21$.",
+    "topic": "Cơ sở lập trình",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

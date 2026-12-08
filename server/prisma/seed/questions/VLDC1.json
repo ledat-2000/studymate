@@ -1,0 +1,814 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một chất điểm chuyển động tròn đều trên đường tròn bán kính $R = 2\\text{ m}$ với tốc độ dài không đổi $v = 4\\text{ m/s}$. Độ lớn gia tốc toàn phần của chất điểm bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trong chuyển động tròn đều, gia tốc tiếp tuyến $a_t = 0$, nên gia tốc toàn phần bằng gia tốc pháp tuyến (hướng tâm): $a = a_n = \\frac{v^2}{R} = \\frac{4^2}{2} = 8\\text{ m/s}^2$.",
+    "topic": "Động học chất điểm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một vật khối lượng $m = 2\\text{ kg}$ đặt trên mặt phẳng ngang có hệ số ma sát trượt $\\mu = 0.2$. Lấy $g = 10\\text{ m/s}^2$. Tác dụng lực kéo nằm ngang $F = 10\\text{ N}$ lên vật, gia tốc của vật bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$4\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$3\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Lực ma sát trượt có độ lớn $F_{ms} = \\mu m g = 0.2 \\cdot 2 \\cdot 10 = 4\\text{ N}$. Theo định luật II Newton: $a = \\frac{F - F_{ms}}{m} = \\frac{10 - 4}{2} = 3\\text{ m/s}^2$.",
+    "topic": "Động lực học chất điểm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Mômen quán tính của một thanh mảnh đồng chất khối lượng $m$, chiều dài $l$ đối với trục quay vuông góc với thanh và đi qua **trung điểm** của thanh bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}ml^2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{12}ml^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}ml^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2}{5}ml^2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tích phân $I = \\int_{-l/2}^{l/2} x^2 \\frac{m}{l}\\,dx = \\frac{1}{12}ml^2$. (Lưu ý $\\frac{1}{3}ml^2$ là mômen quán tính đối với trục đi qua một đầu thanh).",
+    "topic": "Mômen quán tính vật rắn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở nhiệt độ thường, phân tử khí lý tưởng hai nguyên tử (coi như liên kết cứng) có số bậc tự do $i$ bằng bao nhiêu và nội năng của $n$ mol khí đó ở nhiệt độ tuyệt đối $T$ được tính theo công thức nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$i = 3,\\ U = \\frac{3}{2}nRT$"
+      },
+      {
+        "key": "B",
+        "text": "$i = 6,\\ U = 3nRT$"
+      },
+      {
+        "key": "C",
+        "text": "$i = 5,\\ U = \\frac{5}{2}nRT$"
+      },
+      {
+        "key": "D",
+        "text": "$i = 5,\\ U = \\frac{7}{2}nRT$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Phân tử khí hai nguyên tử liên kết cứng có $3$ bậc tự do tịnh tiến và $2$ bậc tự do quay, tổng cộng $i = 5$. Theo định lý phân bố đều năng lượng theo bậc tự do, $U = \\frac{i}{2}nRT = \\frac{5}{2}nRT$.",
+    "topic": "Thuyết động học phân tử",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong quá trình biến đổi **đẳng tích** của một khối khí lý tưởng xác định, phát biểu nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Độ biến thiên nội năng $\\Delta U = 0$ và $Q = A$."
+      },
+      {
+        "key": "B",
+        "text": "Công khí thực hiện $A = 0$ và nhiệt lượng truyền cho khí bằng độ biến thiên nội năng $Q = \\Delta U$."
+      },
+      {
+        "key": "C",
+        "text": "Nhiệt lượng trao đổi $Q = 0$ và $\\Delta U = -A$."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất tỉ lệ nghịch với nhiệt độ tuyệt đối $T$."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vì thể tích không đổi ($dV = 0$) nên công $A = \\int p\\,dV = 0$. Theo nguyên lý I nhiệt động lực học: $Q = \\Delta U + A = \\Delta U$.",
+    "topic": "Nguyên lý I Nhiệt động lực học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong chuyển động cong bất kỳ của một chất điểm, xét véctơ gia tốc tiếp tuyến $\\vec{a}_t$ và véctơ gia tốc pháp tuyến $\\vec{a}_n$. Những phát biểu nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\vec{a}_t$ đặc trưng cho sự biến đổi về độ lớn của véctơ vận tốc."
+      },
+      {
+        "key": "B",
+        "text": "$\\vec{a}_n$ luôn hướng về tâm cong của quỹ đạo và đặc trưng cho sự biến đổi về phương của vận tốc."
+      },
+      {
+        "key": "C",
+        "text": "Trong chuyển động tròn đều, cả $\\vec{a}_t$ và $\\vec{a}_n$ đều bằng $\\vec{0}$."
+      },
+      {
+        "key": "D",
+        "text": "Độ lớn gia tốc toàn phần được tính bởi $a = \\sqrt{a_t^2 + a_n^2}$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Gia tốc toàn phần $\\vec{a} = \\vec{a}_t + \\vec{a}_n$ với $\\vec{a}_t \\perp \\vec{a}_n$, trong đó $a_t = \\frac{dv}{dt}$ đặc trưng cho độ lớn vận tốc và $a_n = \\frac{v^2}{R}$ đặc trưng cho phương vận tốc (A, B, D đúng). Trong chuyển động tròn đều, $a_t = 0$ nhưng $a_n = \\frac{v^2}{R} \\ne 0$ (C sai).",
+    "topic": "Gia tốc tiếp tuyến và pháp tuyến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong một hệ quy chiếu phi quán tính chuyển động tịnh tiến với gia tốc $\\vec{a}_0$ so với hệ quy chiếu quán tính, lực quán tính tác dụng lên chất điểm khối lượng $m$ được xác định bởi $\\vec{F}_{qt} = m\\vec{a}_0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Lực quán tính trong hệ quy chiếu tịnh tiến có gia tốc $\\vec{a}_0$ luôn ngược chiều với $\\vec{a}_0$, tức là $\\vec{F}_{qt} = -m\\vec{a}_0$.",
+    "topic": "Hệ quy chiếu phi quán tính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Một động cơ nhiệt lý tưởng hoạt động theo chu trình Carnot thuận nghịch giữa nguồn nóng có nhiệt độ $T_1 = 500\\text{ K}$ và nguồn lạnh có nhiệt độ $T_2 = 300\\text{ K}$. Tính hiệu suất của động cơ theo đơn vị phần trăm (ví dụ: nhập `25` nếu hiệu suất là $25\\%$).",
+    "options": [],
+    "correctAnswer": 40,
+    "tolerance": 0,
+    "explanation": "Hiệu suất chu trình Carnot là $\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{500} = 0.40 = 40\\%$.",
+    "topic": "Chu trình Carnot",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một chất điểm chuyển động trong mặt phẳng $Oxy$ theo phương trình $\\vec{r}(t) = 3t\\,\\vec{i} + (4t - 5t^2)\\,\\vec{j}$ (đơn vị SI). Tại thời điểm $t = 0.4\\text{ s}$, độ lớn gia tốc tiếp tuyến $a_t$ của chất điểm bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$6\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $\\vec{v}(t) = \\vec{r}'(t) = 3\\,\\vec{i} + (4 - 10t)\\,\\vec{j}$ và $\\vec{a}(t) = -10\\,\\vec{j}$. Tại $t = 0.4\\text{ s}$, $v_y = 4 - 10(0.4) = 0 \\implies \\vec{v} = (3, 0)$ vuông góc với $\\vec{a} = (0, -10)$. Do đó $a_t = \\frac{\\vec{a}\\cdot\\vec{v}}{|\\vec{v}|} = 0\\text{ m/s}^2$ (toàn bộ gia tốc lúc này là gia tốc pháp tuyến $a_n = 10\\text{ m/s}^2$).",
+    "topic": "Động học chuyển động cong",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một viên đạn khối lượng $m = 10\\text{ g}$ bay theo phương ngang với tốc độ $v = 400\\text{ m/s}$ đến cắm vào một bao cát khối lượng $M = 1.99\\text{ kg}$ đang đứng yên treo trên dây dài. Lấy $g = 10\\text{ m/s}^2$. Độ cao cực đại mà bao cát (cùng viên đạn) lên tới sau va chạm là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.1\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.2\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.4\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.8\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Va chạm hoàn toàn mềm bảo toàn động lượng theo phương ngang: $m v = (m + M)V \\implies V = \\frac{0.01 \\cdot 400}{0.01 + 1.99} = 2\\text{ m/s}$. Sau va chạm, bảo toàn cơ năng khi lên cao: $\\frac{1}{2}(m+M)V^2 = (m+M)gh \\implies h = \\frac{V^2}{2g} = \\frac{4}{20} = 0.2\\text{ m}$.",
+    "topic": "Bảo toàn động lượng và va chạm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một đĩa tròn đồng chất khối lượng $M = 2\\text{ kg}$, bán kính $R = 0.2\\text{ m}$ có trục quay cố định vuông góc với mặt đĩa và đi qua một điểm trên **mép đĩa**. Mômen quán tính của đĩa đối với trục quay này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.04\\text{ kg}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$0.08\\text{ kg}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$0.16\\text{ kg}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$0.12\\text{ kg}\\cdot\\text{m}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Áp dụng định lý Huyghens–Steiner (dời trục song song): $I = I_G + Md^2 = \\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2 = 1.5 \\cdot 2 \\cdot (0.2)^2 = 0.12\\text{ kg}\\cdot\\text{m}^2$.",
+    "topic": "Định lý Huyghens-Steiner",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Nén đoạn nhiệt thuận nghịch một khối khí lý tưởng đơn nguyên tử ($\\gamma = \\frac{5}{3}$) từ trạng thái $p_1 = 1\\text{ atm},\\ V_1 = 8\\text{ lít}$ xuống thể tích $V_2 = 1\\text{ lít}$. Áp suất $p_2$ của khối khí sau khi nén bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$32\\text{ atm}$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\text{ atm}$"
+      },
+      {
+        "key": "C",
+        "text": "$8\\text{ atm}$"
+      },
+      {
+        "key": "D",
+        "text": "$64\\text{ atm}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng phương trình Poisson cho quá trình đoạn nhiệt thuận nghịch: $p_1 V_1^\\gamma = p_2 V_2^\\gamma \\implies p_2 = p_1 \\left(\\frac{V_1}{V_2}\\right)^\\gamma = 1 \\cdot 8^{5/3} = (2^3)^{5/3} = 2^5 = 32\\text{ atm}$.",
+    "topic": "Quá trình đoạn nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho $2\\text{ mol}$ khí lý tưởng giãn nở đẳng nhiệt thuận nghịch từ thể tích $V_1$ đến thể tích $V_2 = e\\cdot V_1$ (với $e$ là cơ số logarit tự nhiên). Độ biến thiên entropy $\\Delta S$ của khối khí tính theo hằng số khí lý tưởng $R$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$R$"
+      },
+      {
+        "key": "B",
+        "text": "$2eR$"
+      },
+      {
+        "key": "C",
+        "text": "$2R$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong quá trình đẳng nhiệt thuận nghịch, $\\Delta U = 0$ nên $\\delta Q = p\\,dV = \\frac{nRT}{V}\\,dV$. Suy ra $\\Delta S = \\int_{V_1}^{V_2} \\frac{\\delta Q}{T} = nR\\ln\\frac{V_2}{V_1} = 2R\\ln e = 2R$.",
+    "topic": "Entropy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một vật rắn quay chậm dần đều quanh một trục cố định dưới tác dụng của mômen lực hãm không đổi. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mômen động lượng của vật đối với trục quay giảm tuyến tính theo thời gian."
+      },
+      {
+        "key": "B",
+        "text": "Mọi điểm trên vật rắn (nằm ngoài trục quay) đều có cùng tốc độ góc $\\omega$ và gia tốc góc $\\beta$ tại cùng một thời điểm."
+      },
+      {
+        "key": "C",
+        "text": "Độ lớn gia tốc toàn phần của mọi điểm trên vật rắn đều bằng nhau tại cùng một thời điểm."
+      },
+      {
+        "key": "D",
+        "text": "Công của mômen lực hãm bằng độ biến thiên động năng quay của vật rắn."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Vì $\\frac{dL}{dt} = M = \\text{const} < 0$ nên $L(t)$ giảm tuyến tính theo $t$ (A đúng). Mọi điểm trên vật rắn quay quanh trục cố định có chung $\\omega, \\beta$ (B đúng), nhưng gia tốc dài $a = r\\sqrt{\\beta^2 + \\omega^4}$ tỉ lệ với khoảng cách $r$ tới trục quay nên khác nhau (C sai). Định lý động năng quay đúng cho công của mômen ngoại lực (D đúng).",
+    "topic": "Động lực học vật rắn quay",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong một quá trình đoạn nhiệt thuận nghịch của một hệ nhiệt động, entropy của hệ luôn không đổi ($\\Delta S = 0$).",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Vì quá trình vừa đoạn nhiệt ($\\delta Q = 0$) vừa thuận nghịch nên $\\Delta S = \\int \\frac{\\delta Q_{tn}}{T} = 0$, tức đây là quá trình đẳng entropy.",
+    "topic": "Nguyên lý II và Entropy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Nung nóng đẳng áp $n = 2\\text{ mol}$ khí lý tưởng từ nhiệt độ $300\\text{ K}$ lên $400\\text{ K}$. Lấy $R = 8.31\\text{ J/(mol}\\cdot\\text{K)}$. Tính công mà khối khí thực hiện được trong quá trình này (đơn vị Jun, $\\text{J}$).",
+    "options": [],
+    "correctAnswer": 1662,
+    "tolerance": 0,
+    "explanation": "Công trong quá trình đẳng áp là $A = p\\Delta V = nR\\Delta T = 2 \\cdot 8.31 \\cdot (400 - 300) = 1662\\text{ J}$.",
+    "topic": "Công và nhiệt trong đẳng quá trình",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hình trụ đặc đồng chất khối lượng $m$, bán kính $R$ được thả không vận tốc đầu cho lăn không trượt xuống một mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang. Lấy $g = 10\\text{ m/s}^2$. Gia tốc tịnh tiến của khối tâm hình trụ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{25}{7}\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{5}{2}\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{10}{3}\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Với hình trụ đặc, mômen quán tính quanh trục đối xứng là $I = \\frac{1}{2}mR^2$. Phương trình động lực học kết hợp điều kiện lăn không trượt ($a = \\beta R$) cho $a = \\frac{g\\sin\\alpha}{1 + \\frac{I}{mR^2}} = \\frac{10\\cdot\\sin 30^\\circ}{1 + \\frac{1}{2}} = \\frac{5}{1.5} = \\frac{10}{3}\\text{ m/s}^2$.",
+    "topic": "Chuyển động lăn không trượt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một bàn xoay nằm ngang có mômen quán tính $I_0 = 4\\text{ kg}\\cdot\\text{m}^2$ đang quay tự do không ma sát với tốc độ góc $\\omega_0 = 6\\text{ rad/s}$ quanh trục thẳng đứng. Người ta thả nhẹ thẳng đứng một vật nhỏ lên bàn xoay, làm tổng mômen quán tính của hệ tăng lên thành $I = 6\\text{ kg}\\cdot\\text{m}^2$. Phần cơ năng đã bị hao hụt (chuyển thành nhiệt do ma sát khi vật bám vào bàn) bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$24\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$36\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$48\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tổng mômen ngoại lực đối với trục quay thẳng đứng bằng $0$ nên mômen động lượng bảo toàn: $I_0\\omega_0 = I\\omega \\implies \\omega = \\frac{4 \\cdot 6}{6} = 4\\text{ rad/s}$. Cơ năng hao hụt là $\\Delta W_đ = \\frac{1}{2}I_0\\omega_0^2 - \\frac{1}{2}I\\omega^2 = \\frac{1}{2}(4\\cdot 36 - 6\\cdot 16) = 72 - 48 = 24\\text{ J}$.",
+    "topic": "Bảo toàn mômen động lượng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Hai vật nặng khối lượng $m_1 = 3\\text{ kg}$ và $m_2 = 1\\text{ kg}$ được nối bằng sợi dây nhẹ không dãn vắt qua một ròng rọc là đĩa tròn đồng chất khối lượng $M = 4\\text{ kg}$ có thể quay quanh trục nằm ngang cố định không ma sát (dây không trượt trên ròng rọc). Lấy $g = 10\\text{ m/s}^2$. Gia tốc của hai vật bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$2.5\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{10}{3}\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{2}\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Viết phương trình chuyển động cho $m_1, m_2$ và ròng rọc ($I = \\frac{1}{2}MR^2$): $m_1 g - T_1 = m_1 a$, $T_2 - m_2 g = m_2 a$, và $(T_1 - T_2)R = I\\frac{a}{R} = \\frac{1}{2}M a$. Cộng ba phương trình suy ra $a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\frac{M}{2}} = \\frac{(3 - 1)\\cdot 10}{3 + 1 + 2} = \\frac{20}{6} = \\frac{10}{3}\\text{ m/s}^2$.",
+    "topic": "Hệ vật chuyển động tịnh tiến và quay",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trộn $m = 1\\text{ kg}$ nước ở nhiệt độ $T_1 = 300\\text{ K}$ với $m = 1\\text{ kg}$ nước ở nhiệt độ $T_2 = 400\\text{ K}$ trong bình cách nhiệt (bỏ qua trao đổi nhiệt với bình và môi trường, nhiệt dung riêng của nước $c$ không đổi). Độ biến thiên entropy tổng cộng của toàn hệ khi đạt cân bằng nhiệt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$mc\\ln\\frac{49}{48}$"
+      },
+      {
+        "key": "C",
+        "text": "$mc\\ln\\frac{7}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$2mc\\ln\\frac{350}{300}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nhiệt độ cân bằng của hai khối nước cùng khối lượng là $T_{cb} = \\frac{T_1 + T_2}{2} = 350\\text{ K}$. Độ biến thiên entropy của hệ bằng tổng biến thiên entropy của hai khối: $\\Delta S = mc\\ln\\frac{350}{300} + mc\\ln\\frac{350}{400} = mc\\ln\\frac{350^2}{300\\cdot 400} = mc\\ln\\frac{49}{48} > 0$.",
+    "topic": "Entropy của quá trình bất thuận nghịch",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét một động cơ nhiệt hoạt động tuần hoàn theo chu trình giữa hai nguồn nhiệt $T_1$ (nóng) và $T_2$ (lạnh) với $T_1 > T_2$. Theo nguyên lý II Nhiệt động lực học và định lý Carnot, những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiệu suất của động cơ không thể vượt quá $1 - \\frac{T_2}{T_1}$."
+      },
+      {
+        "key": "B",
+        "text": "Với mọi chu trình khép kín, bất đẳng thức Clausius $\\oint \\frac{\\delta Q}{T} \\le 0$ luôn được thỏa mãn."
+      },
+      {
+        "key": "C",
+        "text": "Nếu chu trình có các quá trình bất thuận nghịch thì hiệu suất vẫn đạt đúng bằng $1 - \\frac{T_2}{T_1}$."
+      },
+      {
+        "key": "D",
+        "text": "Không thể chế tạo một động cơ nhiệt hoạt động tuần hoàn chỉ nhận nhiệt từ một nguồn duy nhất và biến toàn bộ nhiệt lượng đó thành công."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "A và C đối lập nhau: theo định lý Carnot, hiệu suất của động cơ bất thuận nghịch luôn nhỏ hơn hẳn hiệu suất Carnot $1 - \\frac{T_2}{T_1}$ (A đúng, C sai). B đúng (dấu bằng xảy ra cho chu trình thuận nghịch). D đúng theo phát biểu Kelvin–Planck của nguyên lý II.",
+    "topic": "Định lý Carnot và nguyên lý II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một chất điểm chuyển động trong mặt phẳng $Oxy$ dưới tác dụng của lực thế có hàm thế năng $U(x, y) = 2x^2 - 4xy + 5y^2$ (đơn vị SI). Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thành phần lực thế theo phương $Ox$ là $F_x = -4x + 4y$."
+      },
+      {
+        "key": "B",
+        "text": "Công của lực thế khi chất điểm dịch chuyển từ $A(1, 0)$ đến $B(0, 1)$ bằng $-3\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "Gốc tọa độ $O(0, 0)$ là vị trí cân bằng bền của chất điểm."
+      },
+      {
+        "key": "D",
+        "text": "Công của lực thế dọc theo một đường cong kín bất kỳ luôn dương."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Vì $\\vec{F} = -\\nabla U$, nên $F_x = -\\frac{\\partial U}{\\partial x} = -4x + 4y$ (A đúng). Công từ $A$ đến $B$ là $A_{AB} = U(A) - U(B) = 2 - 5 = -3\\text{ J}$ (B đúng). Viết lại $U(x, y) = 2(x - y)^2 + 3y^2 \\ge 0$, đạt cực tiểu chặt bằng $0$ tại $(0, 0)$, nên $O(0, 0)$ là cân bằng bền (C đúng). Công lực thế theo đường kín luôn bằng $0$ (D sai).",
+    "topic": "Trường lực thế và thế năng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Trong một hệ cô lập gồm nhiều vật tương tác, nếu giữa các vật có xuất hiện nội lực ma sát trượt thì tổng động lượng của hệ vẫn được bảo toàn, nhưng tổng cơ năng của hệ không được bảo toàn.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Nội lực ma sát giữa hai vật là cặp lực trực đối theo định luật III Newton nên tổng xung lượng của chúng triệt tiêu ($\\sum \\vec{F}_{nội} = \\vec{0}$), bảo toàn tổng động lượng. Tuy nhiên do hai vật trượt tương đối nên tổng công của cặp lực ma sát nội là âm, làm giảm cơ năng (chuyển thành nội năng).",
+    "topic": "Các định luật bảo toàn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Một thanh mảnh đồng chất chiều dài $L = 1.2\\text{ m}$ có thể quay tự do không ma sát quanh một trục nằm ngang đi qua một đầu thanh. Ban đầu giữ thanh nằm ngang rồi thả nhẹ. Lấy $g = 10\\text{ m/s}^2$. Tính tốc độ góc $\\omega$ của thanh khi nó đi qua vị trí thẳng đứng thấp nhất (đơn vị $\\text{rad/s}$).",
+    "options": [],
+    "correctAnswer": 5,
+    "tolerance": 0,
+    "explanation": "Chọn mốc thế năng tại vị trí thấp nhất của khối tâm (hoặc tính độ hạ khối tâm $\\Delta h = \\frac{L}{2}$). Bảo toàn cơ năng: $Mg\\frac{L}{2} = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}\\left(\\frac{1}{3}ML^2\\right)\\omega^2 \\implies \\omega = \\sqrt{\\frac{3g}{L}} = \\sqrt{\\frac{3\\cdot 10}{1.2}} = \\sqrt{25} = 5\\text{ rad/s}$.",
+    "topic": "Bảo toàn cơ năng vật rắn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một thanh mảnh đồng chất chiều dài $L$, khối lượng $M$ nằm yên trên mặt bàn nằm ngang hoàn toàn nhẵn (không ma sát). Một viên bi nhỏ khối lượng $m = \\frac{M}{3}$ chuyển động với vận tốc $v_0$ theo phương vuông góc với thanh đến va chạm hoàn toàn mềm (dính chặt) vào một đầu của thanh. Ngay sau va chạm, tốc độ góc $\\omega$ của hệ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2 v_0}{3 L}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3 v_0}{4 L}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{12 v_0}{7 L}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{6 v_0}{7 L}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Khối tâm $G$ của hệ sau va chạm cách trung điểm thanh đoạn $d = \\frac{m(L/2)}{M+m} = \\frac{L}{8}$, tức cách đầu va chạm $\\frac{L}{2} - d = \\frac{3L}{8}$. Mômen quán tính của hệ quanh $G$: $I_G = \\frac{1}{12}ML^2 + Md^2 + m\\left(\\frac{3L}{8}\\right)^2 = ML^2\\left(\\frac{1}{12} + \\frac{1}{64} + \\frac{3}{64}\\right) = \\frac{7}{48}ML^2$. Bảo toàn mômen động lượng đối với khối tâm hệ $G$: $m v_0 \\frac{3L}{8} = I_G \\omega \\implies \\frac{M}{3}v_0 \\frac{3L}{8} = \\frac{7}{48}ML^2\\omega \\implies \\omega = \\frac{6 v_0}{7 L}$.",
+    "topic": "Va chạm và bảo toàn mômen động lượng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một mol khí lý tưởng đơn nguyên tử ($C_V = \\frac{3}{2}R$) thực hiện một quá trình đa biến $p V^n = \\text{const}$ với chỉ số đa biến $n = 2$. Nhiệt dung mol $C$ của khối khí trong quá trình này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{5}{2}R$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}R$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac{1}{2}R$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3}{2}R$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nhiệt dung mol của quá trình đa biến chỉ số $n$ được tính bởi $C = C_V + \\frac{R}{1 - n}$. Với khí đơn nguyên tử ($C_V = \\frac{3}{2}R$) và $n = 2$, ta có $C = \\frac{3}{2}R + \\frac{R}{1 - 2} = \\frac{1}{2}R$.",
+    "topic": "Quá trình đa biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một quả cầu đặc đồng chất có bán kính rất nhỏ $r \\ll R$ bắt đầu lăn không trượt từ đỉnh cao nhất của một mặt bán cầu cố định bán kính $R$. Quả cầu bắt đầu rời khỏi mặt bán cầu tại vị trí có bán kính nối từ tâm bán cầu hợp với phương thẳng đứng một góc $\\theta$ thỏa mãn:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\cos\\theta = \\frac{10}{17}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos\\theta = \\frac{2}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\cos\\theta = \\frac{5}{7}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\cos\\theta = \\frac{3}{5}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng bảo toàn cơ năng khi khối tâm hạ thấp độ cao $R(1 - \\cos\\theta)$ (vì $r \\ll R$): $mgR(1 - \\cos\\theta) = \\frac{1}{2}mv^2 + \\frac{1}{2}\\left(\\frac{2}{5}mr^2\\right)\\left(\\frac{v}{r}\\right)^2 = \\frac{7}{10}mv^2 \\implies v^2 = \\frac{10}{7}gR(1 - \\cos\\theta)$. Quả cầu rời mặt khi phản lực $N = 0$, tức là $mg\\cos\\theta = \\frac{mv^2}{R} = \\frac{10}{7}mg(1 - \\cos\\theta) \\implies \\frac{17}{7}\\cos\\theta = \\frac{10}{7} \\implies \\cos\\theta = \\frac{10}{17}$.",
+    "topic": "Chuyển động lăn kết hợp bảo toàn cơ năng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét chu trình Otto lý tưởng (mô hình động cơ đốt trong 4 kỳ gồm $2$ quá trình đoạn nhiệt thuận nghịch và $2$ quá trình đẳng tích) sử dụng khí lý tưởng có hệ số đoạn nhiệt $\\gamma$ và tỉ số nén $\\varepsilon = \\frac{V_{\\max}}{V_{\\min}}$. Hiệu suất nhiệt của chu trình Otto này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\eta = 1 - \\frac{\\gamma}{\\varepsilon}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\eta = 1 - \\frac{1}{\\varepsilon^\\gamma}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\eta = 1 - \\frac{1}{\\varepsilon^{\\gamma - 1}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\eta = 1 - \\varepsilon^{1 - 1/\\gamma}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Khí nhận nhiệt đẳng tích ở thể tích $V_{\\min}$ ($Q_1 = nC_V(T_3 - T_2)$) và nhả nhiệt đẳng tích ở $V_{\\max}$ ($|Q_2| = nC_V(T_4 - T_1)$). Do hai quá trình nối là đoạn nhiệt nên $\\frac{T_1}{T_2} = \\frac{T_4}{T_3} = \\left(\\frac{V_{\\min}}{V_{\\max}}\\right)^{\\gamma - 1} = \\frac{1}{\\varepsilon^{\\gamma - 1}}$. Do đó $\\eta = 1 - \\frac{|Q_2|}{Q_1} = 1 - \\frac{T_4 - T_1}{T_3 - T_2} = 1 - \\frac{1}{\\varepsilon^{\\gamma - 1}}$.",
+    "topic": "Chu trình nhiệt động lực học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét hệ quy chiếu gắn với Trái Đất đang tự quay đều quanh trục với véctơ vận tốc góc $\\vec{\\omega}$ hướng từ Nam lên Bắc. Những khẳng định nào sau đây **đúng** về lực quán tính Coriolis $\\vec{F}_C = -2m(\\vec{\\omega} \\times \\vec{v}')$ và lực quán tính ly tâm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lực Coriolis luôn vuông góc với vận tốc tương đối $\\vec{v}'$ của vật nên không sinh công trong hệ quy chiếu quay."
+      },
+      {
+        "key": "B",
+        "text": "Ở bán cầu Bắc, vật chuyển động nằm ngang theo bất kỳ phương nào đều có xu hướng bị lực Coriolis làm lệch sang bên phải theo hướng nhìn về phía trước."
+      },
+      {
+        "key": "C",
+        "text": "Lực Coriolis khác $\\vec{0}$ ngay cả khi vật đứng yên trong hệ quy chiếu quay ($\\vec{v}' = \\vec{0}$)."
+      },
+      {
+        "key": "D",
+        "text": "Lực quán tính ly tâm $\\vec{F}_{lt} = -m\\vec{\\omega} \\times (\\vec{\\omega} \\times \\vec{r}')$ chỉ phụ thuộc vào vị trí $\\vec{r}'$ mà không phụ thuộc vào vận tốc tương đối $\\vec{v}'$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Vì $\\vec{F}_C = -2m(\\vec{\\omega} \\times \\vec{v}') \\perp \\vec{v}'$, công suất $\\vec{F}_C \\cdot \\vec{v}' = 0$ (A đúng). Tại bán cầu Bắc, thành phần $\\vec{\\omega}$ thẳng đứng hướng lên nên $-2m(\\vec{\\omega}_{\\perp} \\times \\vec{v}')$ luôn hướng sang phải theo chiều chuyển động nằm ngang (B đúng). Khi $\\vec{v}' = \\vec{0}$ thì $\\vec{F}_C = \\vec{0}$ (C sai). Lực ly tâm chỉ phụ thuộc bán kính quay từ trục nên đúng với D.",
+    "topic": "Hệ quy chiếu quay và lực Coriolis",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Theo định lý Koenig, động năng của một vật rắn bất kỳ chuyển động song phẳng tại mỗi thời điểm luôn bằng tổng động năng tịnh tiến của khối tâm và động năng quay của vật quanh trục đi qua khối tâm: $W_đ = \\frac{1}{2}M v_G^2 + \\frac{1}{2}I_G\\omega^2$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Đây là biểu thức chính xác của định lý Koenig cho động năng của vật rắn chuyển động song phẳng.",
+    "topic": "Động năng vật rắn (Định lý Koenig)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Khi cho hai vật có nhiệt độ khác nhau tiếp xúc nhiệt trong một hệ cô lập, quá trình truyền nhiệt tự phát diễn ra là bất thuận nghịch nên độ biến thiên entropy tổng cộng của toàn hệ thỏa mãn $\\Delta S < 0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Theo nguyên lý tăng entropy, trong một hệ cô lập mọi quá trình tự phát bất thuận nghịch luôn diễn biến theo chiều làm tăng entropy của hệ, tức là $\\Delta S > 0$.",
+    "topic": "Nguyên lý tăng Entropy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Một ống hình trụ rỗng thành mỏng khối lượng $M = 2\\text{ kg}$ (có mômen quán tính đối với trục là $I = MR^2$) đang lăn không trượt trên mặt phẳng ngang với tốc độ khối tâm $v = 3\\text{ m/s}$ thì gặp một mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ và tiếp tục lăn không trượt lên dốc. Bỏ qua ma sát lăn, lấy $g = 10\\text{ m/s}^2$. Tính quãng đường cực đại $s$ (theo mét) mà ống trụ đi được dọc theo mặt phẳng nghiêng trước khi dừng lại.",
+    "options": [],
+    "correctAnswer": 1.8,
+    "tolerance": 0.01,
+    "explanation": "Động năng ban đầu của ống trụ là $W_đ = \\frac{1}{2}Mv^2 + \\frac{1}{2}(MR^2)\\left(\\frac{v}{R}\\right)^2 = Mv^2$. Khi lên đến độ cao cực đại $h = s\\sin 30^\\circ = \\frac{s}{2}$, bảo toàn cơ năng cho $Mg\\frac{s}{2} = Mv^2 \\implies s = \\frac{2v^2}{g} = \\frac{2\\cdot 9}{10} = 1.8\\text{ m}$.",
+    "topic": "Chuyển động lăn không trượt và bảo toàn cơ năng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

@@ -1,0 +1,814 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong chân không, ở khoảng cách $r$ tính từ một điện tích điểm $q$, độ lớn cường độ điện trường $E$ do điện tích điểm đó gây ra tỉ lệ với đại lượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{|q|}{r}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{q^2}{r^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{|q|}{r^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$|q|\\cdot r^2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Theo định luật Coulomb, cường độ điện trường của điện tích điểm $q$ trong chân không là $E = \\frac{|q|}{4\\pi\\varepsilon_0 r^2}$, tức là tỉ lệ thuận với $|q|$ và tỉ lệ nghịch với $r^2$.",
+    "topic": "Điện trường tĩnh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một mặt kín $S$ đặt trong chân không bao bọc ba điện tích điểm $q_1 = +4\\,\\mu\\text{C}$, $q_2 = -2\\,\\mu\\text{C}$ và $q_3 = +1\\,\\mu\\text{C}$. Thông lượng điện trường $\\Phi_E$ gửi qua mặt kín $S$ hướng ra ngoài bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7 \\times 10^{-6}}{\\varepsilon_0}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3 \\times 10^{-6}}{\\varepsilon_0}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1 \\times 10^{-6}}{\\varepsilon_0}$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo định lý Ostrogradsky–Gauss cho điện trường trong chân không: $\\Phi_E = \\oint_S \\vec{E}\\cdot d\\vec{S} = \\frac{\\sum q_{trong}}{\\varepsilon_0} = \\frac{(4 - 2 + 1)\\times 10^{-6}}{\\varepsilon_0} = \\frac{3\\times 10^{-6}}{\\varepsilon_0}$.",
+    "topic": "Định lý Ostrogradsky-Gauss",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một tụ điện phẳng có diện tích mỗi bản là $S$, khoảng cách giữa hai bản là $d$, khoảng không gian giữa hai bản được lấp đầy bởi chất điện môi đồng chất có hằng số điện môi $\\varepsilon$. Công thức tính điện dung $C$ của tụ điện là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$C = \\frac{\\varepsilon\\varepsilon_0 S}{d}$"
+      },
+      {
+        "key": "B",
+        "text": "$C = \\frac{\\varepsilon_0 S}{\\varepsilon d}$"
+      },
+      {
+        "key": "C",
+        "text": "$C = \\frac{\\varepsilon\\varepsilon_0 d}{S}$"
+      },
+      {
+        "key": "D",
+        "text": "$C = \\frac{\\varepsilon\\varepsilon_0 S}{2d}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Điện dung của tụ điện phẳng tỉ lệ thuận với diện tích đối diện $S$, hằng số điện môi $\\varepsilon$ và tỉ lệ nghịch với khoảng cách $d$ giữa hai bản: $C = \\frac{\\varepsilon\\varepsilon_0 S}{d}$.",
+    "topic": "Tụ điện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hạt mang điện tích $q > 0$, khối lượng $m$ chuyển động với vận tốc $\\vec{v}$ có phương vuông góc với đường sức của một từ trường đều $\\vec{B}$. Quỹ đạo chuyển động của hạt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đường thẳng biến đổi đều."
+      },
+      {
+        "key": "B",
+        "text": "Đường tròn nằm trong mặt phẳng vuông góc với $\\vec{B}$ có bán kính $R = \\frac{mv}{qB}$."
+      },
+      {
+        "key": "C",
+        "text": "Đường parabol."
+      },
+      {
+        "key": "D",
+        "text": "Đường tròn có bán kính $R = \\frac{qB}{mv}$."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lực Lorentz $F_L = qvB$ đóng vai trò lực hướng tâm: $qvB = \\frac{mv^2}{R} \\implies R = \\frac{mv}{qB}$, và hạt chuyển động tròn đều trong mặt phẳng vuông góc với $\\vec{B}$.",
+    "topic": "Lực Lorentz",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo định luật cảm ứng điện từ Faraday–Lenz, suất điện động cảm ứng $e_c$ xuất hiện trong một mạch kín có từ thông $\\Phi_m$ gửi qua được xác định bởi công thức:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$e_c = \\frac{d\\Phi_m}{dt}$"
+      },
+      {
+        "key": "B",
+        "text": "$e_c = -\\int \\Phi_m\\,dt$"
+      },
+      {
+        "key": "C",
+        "text": "$e_c = -\\Phi_m \\frac{dt}{d\\Phi_m}$"
+      },
+      {
+        "key": "D",
+        "text": "$e_c = -\\frac{d\\Phi_m}{dt}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Định luật Faraday cho độ lớn tỉ lệ với tốc độ biến thiên từ thông, kết hợp quy tắc dấu Lenz biểu thị dòng cảm ứng chống lại nguyên nhân sinh ra nó: $e_c = -\\frac{d\\Phi_m}{dt}$.",
+    "topic": "Cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét một vật dẫn kim loại cô lập đang ở trạng thái cân bằng tĩnh điện. Những phát biểu nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cường độ điện trường tại mọi điểm bên trong vật dẫn đều bằng $\\vec{0}$."
+      },
+      {
+        "key": "B",
+        "text": "Điện tích tự do dư chỉ phân bố trên bề mặt ngoài của vật dẫn."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ vật dẫn là một khối đẳng thế."
+      },
+      {
+        "key": "D",
+        "text": "Véctơ cường độ điện trường ngay sát mặt ngoài vật dẫn có phương tiếp tuyến với bề mặt."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Khi cân bằng tĩnh điện, các hạt tải điện không dịch chuyển nên $\\vec{E}_{trong} = \\vec{0}$ (A đúng), điện thế bằng nhau tại mọi điểm trong và trên mặt vật dẫn (C đúng), không có điện tích khối dư bên trong nên điện tích chỉ nằm ở mặt ngoài (B đúng). Ngay sát mặt ngoài, $\\vec{E}$ luôn vuông góc với bề mặt vật dẫn (D sai).",
+    "topic": "Vật dẫn cân bằng tĩnh điện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Các đường sức của từ trường tĩnh (do dòng điện không đổi gây ra) luôn là những đường cong kín hoặc đi ra vô cùng, không có điểm bắt đầu hay điểm kết thúc.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Từ trường là trường xoáy ($\\operatorname{div}\\vec{B} = 0$, không tồn tại từ tích đơn cực) nên đường sức từ luôn khép kín hoặc đi từ vô cùng đến vô cùng.",
+    "topic": "Từ trường tĩnh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Một tụ điện có điện dung $C = 20\\,\\mu\\text{F}$ được tích điện đến hiệu điện thế $U = 100\\text{ V}$. Tính năng lượng điện trường dự trữ trong tụ điện (đơn vị milijun, $\\text{mJ}$).",
+    "options": [],
+    "correctAnswer": 100,
+    "tolerance": 0,
+    "explanation": "Năng lượng tụ điện là $W = \\frac{1}{2}CU^2 = \\frac{1}{2} \\cdot (20\\times 10^{-6}) \\cdot 100^2 = 0.1\\text{ J} = 100\\text{ mJ}$.",
+    "topic": "Năng lượng điện trường",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một sợi dây thẳng dài vô hạn đặt trong chân không được tích điện đều với mật độ điện dài $\\lambda$. Độ lớn cường độ điện trường tại điểm cách dây một khoảng $r$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{|\\lambda|}{2\\pi\\varepsilon_0 r}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{|\\lambda|}{4\\pi\\varepsilon_0 r}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{|\\lambda|}{2\\varepsilon_0 r}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{|\\lambda|}{2\\pi\\varepsilon_0 r^2}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng định lý Gauss cho mặt trụ đồng trục bán kính $r$, chiều cao $h$: $E\\cdot (2\\pi r h) = \\frac{|\\lambda| h}{\\varepsilon_0} \\implies E = \\frac{|\\lambda|}{2\\pi\\varepsilon_0 r}$.",
+    "topic": "Định lý Gauss và điện trường đối xứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một quả cầu kim loại bán kính $R$ mang điện tích $Q$ đặt cô lập trong chân không (chọn gốc điện thế ở vô cực). Điện thế tại tâm quả cầu và tại điểm cách tâm một khoảng $2R$ lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$ và $\\frac{Q}{8\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{Q}{4\\pi\\varepsilon_0 R}$ và $\\frac{Q}{16\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{Q}{4\\pi\\varepsilon_0 R}$ và $\\frac{Q}{8\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{Q}{2\\pi\\varepsilon_0 R}$ và $\\frac{Q}{4\\pi\\varepsilon_0 R}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Vì toàn bộ quả cầu kim loại là một khối đẳng thế nên điện thế tại tâm bằng điện thế trên mặt cầu: $V(0) = V(R) = \\frac{Q}{4\\pi\\varepsilon_0 R}$. Bên ngoài quả cầu ($r > R$), điện thế giống như điện tích điểm đặt tại tâm: $V(2R) = \\frac{Q}{4\\pi\\varepsilon_0(2R)} = \\frac{Q}{8\\pi\\varepsilon_0 R}$.",
+    "topic": "Điện thế của vật dẫn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Hai dây dẫn thẳng dài vô hạn đặt song song cách nhau $d = 20\\text{ cm}$ trong không khí, mang hai dòng điện cùng chiều có cường độ $I_1 = 3\\text{ A}$ và $I_2 = 5\\text{ A}$. Độ lớn cảm ứng từ tổng hợp tại trung điểm đoạn nối vuông góc hai dây bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{5\\mu_0}{\\pi}\\text{ T}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{40\\mu_0}{\\pi}\\text{ T}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{20\\mu_0}{\\pi}\\text{ T}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{10\\mu_0}{\\pi}\\text{ T}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo quy tắc nắm tay phải, tại trung điểm ($r = d/2 = 0.1\\text{ m}$), hai dòng điện cùng chiều gây ra hai véctơ cảm ứng từ ngược chiều nhau. Do đó $B = |B_2 - B_1| = \\frac{\\mu_0 (I_2 - I_1)}{2\\pi r} = \\frac{\\mu_0 (5 - 3)}{2\\pi \\cdot 0.1} = \\frac{10\\mu_0}{\\pi}\\text{ T}$.",
+    "topic": "Từ trường dòng điện (Biot-Savart-Laplace)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một ống dây hình trụ (solenoid) thẳng rất dài có mật độ vòng dây $n = 1000\\text{ vòng/m}$, mang dòng điện không đổi $I = 2\\text{ A}$ trong không khí. Lấy $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$. Cảm ứng từ trong lòng ống dây có độ lớn bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\pi \\times 10^{-4}\\text{ T}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\pi \\times 10^{-4}\\text{ T}$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\pi \\times 10^{-3}\\text{ T}$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\pi \\times 10^{-5}\\text{ T}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Áp dụng định lý Ampere cho vòng kín chữ nhật cắt qua ống dây dài: $B = \\mu_0 n I = 4\\pi\\times 10^{-7} \\cdot 1000 \\cdot 2 = 8\\pi \\times 10^{-4}\\text{ T}$.",
+    "topic": "Định lý Ampere về lưu số từ trường",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Mật độ năng lượng từ trường $w_m$ tại một điểm trong chân không có cảm ứng từ độ lớn $B$ được xác định bởi công thức:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$w_m = \\frac{1}{2}\\mu_0 B^2$"
+      },
+      {
+        "key": "B",
+        "text": "$w_m = \\frac{B}{2\\mu_0}$"
+      },
+      {
+        "key": "C",
+        "text": "$w_m = \\frac{B^2}{2\\mu_0}$"
+      },
+      {
+        "key": "D",
+        "text": "$w_m = \\frac{B^2}{\\mu_0}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Mật độ năng lượng từ trường là $w_m = \\frac{1}{2}\\vec{B}\\cdot\\vec{H}$. Trong chân không, $\\vec{B} = \\mu_0\\vec{H}$ nên $w_m = \\frac{B^2}{2\\mu_0}$.",
+    "topic": "Năng lượng từ trường",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một tụ điện phẳng không khí được tích điện đến hiệu điện thế $U_0$ rồi **ngắt khỏi nguồn điện**. Sau đó người ta nhúng toàn bộ tụ vào một chất điện môi lỏng có hằng số điện môi $\\varepsilon = 2$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điện tích $Q$ trên hai bản tụ không đổi."
+      },
+      {
+        "key": "B",
+        "text": "Điện dung $C$ của tụ tăng gấp $2$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Hiệu điện thế $U$ giữa hai bản tụ tăng gấp $2$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Năng lượng điện trường dự trữ trong tụ giảm đi một nửa."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Vì tụ đã ngắt khỏi nguồn nên điện tích $Q$ cô lập không đổi (A đúng). Khi nhúng vào điện môi $\\varepsilon = 2$, điện dung $C = \\varepsilon C_0 = 2C_0$ tăng gấp $2$ lần (B đúng). Do đó $U = \\frac{Q}{C} = \\frac{U_0}{2}$ giảm $2$ lần (C sai), và năng lượng $W = \\frac{Q^2}{2C} = \\frac{W_0}{2}$ giảm đi một nửa (D đúng).",
+    "topic": "Tụ điện và điện môi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Công của lực từ Lorentz tác dụng lên một hạt mang điện chuyển động trong một từ trường tĩnh bất kỳ luôn bằng $0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Lực từ Lorentz $\\vec{F}_L = q(\\vec{v} \\times \\vec{B})$ luôn vuông góc với véctơ vận tốc $\\vec{v}$, nên công suất tức thời $P = \\vec{F}_L \\cdot \\vec{v} = 0$, kéo theo công sinh ra trên mọi đoạn dịch chuyển đều bằng $0$.",
+    "topic": "Công của lực từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Một khung dây phẳng gồm $N = 50$ vòng dây, diện tích mỗi vòng $S = 200\\text{ cm}^2$, đặt trong từ trường đều có véctơ cảm ứng từ vuông góc với mặt phẳng khung. Cho cảm ứng từ giảm đều từ $0.6\\text{ T}$ về $0.1\\text{ T}$ trong khoảng thời gian $\\Delta t = 0.2\\text{ s}$. Tính độ lớn suất điện động cảm ứng xuất hiện trong khung (đơn vị Vôn, $\\text{V}$).",
+    "options": [],
+    "correctAnswer": 2.5,
+    "tolerance": 0.01,
+    "explanation": "Đổi $S = 200\\text{ cm}^2 = 0.02\\text{ m}^2$. Độ lớn suất điện động cảm ứng là $|e_c| = N\\frac{|\\Delta \\Phi_m|}{\\Delta t} = N\\frac{|\\Delta B| \\cdot S}{\\Delta t} = 50 \\cdot \\frac{(0.6 - 0.1) \\cdot 0.02}{0.2} = 2.5\\text{ V}$.",
+    "topic": "Định luật cảm ứng điện từ Faraday",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một quả cầu điện môi đặc bán kính $R$, hằng số điện môi $\\varepsilon$, được tích điện đều theo thể tích với mật độ điện khối $\\rho > 0$. Độ lớn cường độ điện trường tại một điểm bên trong quả cầu cách tâm khoảng $r < R$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\rho R^3}{3\\varepsilon\\varepsilon_0 r^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\rho r}{3\\varepsilon\\varepsilon_0}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\rho r}{\\varepsilon\\varepsilon_0}$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Áp dụng định lý Gauss cho mặt cầu đồng tâm bán kính $r < R$: $\\oint_S \\vec{D}\\cdot d\\vec{S} = q_{trong} \\implies (\\varepsilon\\varepsilon_0 E)\\cdot 4\\pi r^2 = \\rho \\cdot \\frac{4}{3}\\pi r^3 \\implies E = \\frac{\\rho r}{3\\varepsilon\\varepsilon_0}$.",
+    "topic": "Định lý Gauss trong điện môi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đặt một tấm điện môi đồng chất có hằng số điện môi $\\varepsilon = 4$ vuông góc với đường sức của một điện trường ngoài đều có cường độ $E_0 = 2000\\text{ V/m}$. Độ lớn cường độ điện trường tổng hợp $E$ bên trong tấm điện môi và độ lớn điện trường phân cực $E'$ do các điện tích liên kết gây ra lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$E = 500\\text{ V/m},\\ E' = 2000\\text{ V/m}$"
+      },
+      {
+        "key": "B",
+        "text": "$E = 1500\\text{ V/m},\\ E' = 500\\text{ V/m}$"
+      },
+      {
+        "key": "C",
+        "text": "$E = 8000\\text{ V/m},\\ E' = 6000\\text{ V/m}$"
+      },
+      {
+        "key": "D",
+        "text": "$E = 500\\text{ V/m},\\ E' = 1500\\text{ V/m}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Do tính đối xứng phẳng vuông góc với $\\vec{E}_0$, bên trong điện môi ta có $\\vec{E} = \\frac{\\vec{E}_0}{\\varepsilon} \\implies E = \\frac{2000}{4} = 500\\text{ V/m}$. Điện trường phân cực $\\vec{E}'$ ngược chiều với $\\vec{E}_0$ và thỏa mãn $E = E_0 - E' \\implies E' = E_0 - E = 2000 - 500 = 1500\\text{ V/m}$.",
+    "topic": "Phân cực điện môi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một dây dẫn hình trụ thẳng rất dài bán kính $R$ mang dòng điện không đổi $I$ phân bố đều trên toàn bộ tiết diện ngang của dây. Độ lớn cảm ứng từ tại điểm bên trong dây dẫn cách trục dây khoảng $r < R$ (lấy $\\mu = 1$) bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\mu_0 I}{2\\pi r}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\mu_0 I r}{2\\pi R^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\mu_0 I r^2}{2\\pi R^3}$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Áp dụng định lý Ampere cho đường tròn đồng tâm bán kính $r < R$ vuông góc với trục dây: $B\\cdot 2\\pi r = \\mu_0 I_{qua} = \\mu_0 I \\frac{\\pi r^2}{\\pi R^2} \\implies B = \\frac{\\mu_0 I r}{2\\pi R^2}$.",
+    "topic": "Định lý Ampere cho dòng điện khối",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Hai thanh ray dẫn điện song song nằm ngang cách nhau $l = 0.5\\text{ m}$ được nối một đầu qua điện trở $R = 2\\,\\Omega$. Một thanh kim loại $MN$ trượt đều trên hai ray với vận tốc $v = 4\\text{ m/s}$ theo phương vuông góc với thanh. Toàn bộ hệ đặt trong từ trường đều thẳng đứng có $B = 0.5\\text{ T}$. Bỏ qua điện trở của thanh và ray. Công suất tỏa nhiệt trên điện trở $R$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.5\\text{ W}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.25\\text{ W}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.0\\text{ W}$"
+      },
+      {
+        "key": "D",
+        "text": "$2.0\\text{ W}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Suất điện động cảm ứng xuất hiện trên thanh chuyển động là $|e_c| = B l v = 0.5 \\cdot 0.5 \\cdot 4 = 1\\text{ V}$. Công suất tỏa nhiệt trên $R$ bằng $P = \\frac{e_c^2}{R} = \\frac{1^2}{2} = 0.5\\text{ W}$.",
+    "topic": "Suất điện động cảm ứng trong thanh chuyển động",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét hệ $4$ phương trình Maxwell tổng quát dưới dạng tích phân cho trường điện từ trong môi trường tuyến tính đẳng hướng. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\oint_S \\vec{D}\\cdot d\\vec{S} = \\int_V \\rho_{tự\\,do}\\,dV$."
+      },
+      {
+        "key": "B",
+        "text": "$\\oint_S \\vec{B}\\cdot d\\vec{S} = 0$ phản ánh không tồn tại từ tích đơn cực đứng yên hoặc chuyển động."
+      },
+      {
+        "key": "C",
+        "text": "$\\oint_C \\vec{E}\\cdot d\\vec{l} = -\\frac{d}{dt}\\int_S \\vec{B}\\cdot d\\vec{S}$ biểu thị từ trường biến thiên theo thời gian sinh ra điện trường xoáy."
+      },
+      {
+        "key": "D",
+        "text": "Dòng điện dịch của Maxwell chỉ tồn tại trong kim loại dẫn điện khi có các electron tự do chuyển động."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A là phương trình Maxwell–Gauss cho điện trường, B là định lý Gauss cho từ trường, C là phương trình Maxwell–Faraday (đều đúng). D sai vì dòng điện dịch $I_d = \\int_S \\frac{\\partial\\vec{D}}{\\partial t}\\cdot d\\vec{S}$ tồn tại bất cứ nơi nào có điện trường biến thiên theo thời gian, kể cả trong điện môi hay chân không.",
+    "topic": "Hệ phương trình Maxwell",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một ống dây có độ tự cảm $L = 0.4\\text{ H}$ và điện trở thuần không đáng kể, đang có dòng điện $I = 5\\text{ A}$ chạy qua. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Từ thông riêng gửi qua ống dây là $\\Phi_m = 2\\text{ Wb}$."
+      },
+      {
+        "key": "B",
+        "text": "Năng lượng từ trường dự trữ trong ống dây là $W_m = 5\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "Nếu dòng điện giảm đều từ $5\\text{ A}$ về $0$ trong thời gian $0.1\\text{ s}$ thì độ lớn suất điện động tự cảm bằng $20\\text{ V}$."
+      },
+      {
+        "key": "D",
+        "text": "Suất điện động tự cảm $e_{tc}$ luôn cùng dấu với $\\frac{dI}{dt}$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Ta có $\\Phi_m = L I = 0.4 \\cdot 5 = 2\\text{ Wb}$ (A đúng); $W_m = \\frac{1}{2}L I^2 = \\frac{1}{2} \\cdot 0.4 \\cdot 25 = 5\\text{ J}$ (B đúng); $|e_{tc}| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right| = 0.4\\cdot\\frac{5}{0.1} = 20\\text{ V}$ (C đúng). D sai vì theo định luật Lenz, $e_{tc} = -L\\frac{dI}{dt}$ ngược dấu với $\\frac{dI}{dt}$.",
+    "topic": "Hiện tượng tự cảm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Véctơ mật độ dòng điện dịch được định nghĩa bởi $\\vec{j}_d = \\frac{\\partial\\vec{D}}{\\partial t}$ và có tác dụng sinh ra từ trường xoáy tương tự như dòng điện dẫn.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Đây là luận điểm cốt lõi trong phương trình Maxwell–Ampere $\\operatorname{rot}\\vec{H} = \\vec{j} + \\frac{\\partial\\vec{D}}{\\partial t}$, bảo đảm tính liên tục của dòng điện toàn phần và là cơ sở cho sự lan truyền sóng điện từ.",
+    "topic": "Dòng điện dịch",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Một cuộn dây phẳng gồm $N = 100$ vòng dây, diện tích mỗi vòng $S = 10\\text{ cm}^2$, quay đều quanh một trục nằm trong mặt phẳng cuộn dây với tốc độ góc $\\omega = 50\\text{ rad/s}$ trong từ trường đều có cảm ứng từ $B = 0.4\\text{ T}$ vuông góc với trục quay. Tính giá trị cực đại của suất điện động cảm ứng xuất hiện trong cuộn dây (đơn vị Vôn, $\\text{V}$).",
+    "options": [],
+    "correctAnswer": 2,
+    "tolerance": 0,
+    "explanation": "Từ thông qua cuộn dây là $\\Phi_m(t) = N B S\\cos(\\omega t)$, nên suất điện động cảm ứng có giá trị cực đại là $E_0 = N B S \\omega = 100 \\cdot 0.4 \\cdot (10\\times 10^{-4}) \\cdot 50 = 2\\text{ V}$.",
+    "topic": "Máy phát điện xoay chiều và cảm ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một tụ điện phẳng gồm hai bản tròn bán kính $R$ đặt trong chân không đang được nạp điện bởi dòng điện dẫn không đổi $I$ (bỏ qua hiệu ứng rìa). Tại điểm nằm bên trong khoảng không gian giữa hai bản tụ và cách trục đối xứng một khoảng $r < R$, độ lớn cảm ứng từ $B$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\mu_0 I}{2\\pi r}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\mu_0 I r}{2\\pi R^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\mu_0 I r^2}{2\\pi R^3}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Giữa hai bản tụ không có dòng điện dẫn ($I_{dẫn} = 0$), nhưng có dòng điện dịch phân bố đều trên tiết diện $\\pi R^2$ với tổng cường độ $I_d = I$. Áp dụng phương trình Maxwell–Ampere cho đường tròn bán kính $r < R$ đồng trục: $B\\cdot 2\\pi r = \\mu_0 I_d \\frac{\\pi r^2}{\\pi R^2} \\implies B = \\frac{\\mu_0 I r}{2\\pi R^2}$.",
+    "topic": "Từ trường của dòng điện dịch",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một tụ điện trụ đồng trục đặt trong chân không gồm hai vỏ trụ kim loại đồng trục có bán kính lần lượt là $R_1 < R_2$ và chiều dài $l \\gg R_2$ (bỏ qua hiệu ứng rìa). Điện dung $C$ của tụ điện trụ này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2\\pi\\varepsilon_0 l}{\\ln(R_2 / R_1)}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{4\\pi\\varepsilon_0 R_1 R_2}{R_2 - R_1}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2\\pi\\varepsilon_0 l}{R_2 - R_1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi\\varepsilon_0 l}{\\ln(R_2 / R_1)}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Giả sử trụ trong tích điện $+q$, trụ ngoài $-q$. Theo Gauss, giữa hai trụ ($R_1 < r < R_2$) có $E(r) = \\frac{q}{2\\pi\\varepsilon_0 l r}$. Hiệu điện thế giữa hai bản là $U = \\int_{R_1}^{R_2} E(r)\\,dr = \\frac{q}{2\\pi\\varepsilon_0 l}\\ln\\frac{R_2}{R_1}$. Suy ra $C = \\frac{q}{U} = \\frac{2\\pi\\varepsilon_0 l}{\\ln(R_2/R_1)}$.",
+    "topic": "Điện dung tụ trụ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một dây dẫn thẳng dài vô hạn đặt đồng phẳng với một khung dây hình chữ nhật có hai cạnh dài $a$ song song với dây thẳng, hai cạnh còn lại dài $b$ vuông góc với dây thẳng; cạnh gần nhất của khung cách dây thẳng một khoảng $d$. Độ tự cảm hỗ cảm $M$ giữa dây thẳng và khung chữ nhật (trong không khí) bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\mu_0 a}{2\\pi}\\ln\\frac{b}{d}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\mu_0 a b}{2\\pi d}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\mu_0 b}{2\\pi}\\ln\\left(1 + \\frac{a}{d}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{b}{d}\\right)$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Cho dòng điện $I$ chạy qua dây thẳng, cảm ứng từ tại khoảng cách $r$ là $B(r) = \\frac{\\mu_0 I}{2\\pi r}$. Từ thông gửi qua khung chữ nhật là $\\Phi_{12} = \\int_d^{d+b} B(r)\\,a\\,dr = \\frac{\\mu_0 a I}{2\\pi}\\ln\\frac{d+b}{d} = \\frac{\\mu_0 a I}{2\\pi}\\ln\\left(1 + \\frac{b}{d}\\right)$. Do đó hệ số hỗ cảm $M = \\frac{\\Phi_{12}}{I} = \\frac{\\mu_0 a}{2\\pi}\\ln\\left(1 + \\frac{b}{d}\\right)$.",
+    "topic": "Hiện tượng hỗ cảm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Từ hệ phương trình Maxwell dạng vi phân trong chân không không có điện tích tự do ($\\rho = 0$) và dòng điện dẫn ($\\vec{j} = \\vec{0}$), phương trình sóng cho véctơ cường độ điện trường $\\vec{E}$ và tốc độ truyền sóng điện từ $c$ thu được là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\nabla^2\\vec{E} + \\varepsilon_0\\mu_0\\frac{\\partial^2\\vec{E}}{\\partial t^2} = \\vec{0}$ với $c = \\sqrt{\\varepsilon_0\\mu_0}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\nabla^2\\vec{E} - \\varepsilon_0\\mu_0\\frac{\\partial^2\\vec{E}}{\\partial t^2} = \\vec{0}$ với $c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\nabla^2\\vec{E} - \\frac{1}{\\varepsilon_0\\mu_0}\\frac{\\partial^2\\vec{E}}{\\partial t^2} = \\vec{0}$ với $c = \\sqrt{\\varepsilon_0\\mu_0}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\nabla^2\\vec{E} - \\varepsilon_0\\mu_0\\frac{\\partial\\vec{E}}{\\partial t} = \\vec{0}$ với $c = \\frac{1}{\\varepsilon_0\\mu_0}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lấy $\\operatorname{rot}$ hai vế của $\\operatorname{rot}\\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}$ và dùng đồng nhất thức $\\operatorname{rot}(\\operatorname{rot}\\vec{E}) = \\nabla(\\operatorname{div}\\vec{E}) - \\nabla^2\\vec{E}$ cùng $\\operatorname{div}\\vec{E} = 0$ và $\\operatorname{rot}\\vec{B} = \\varepsilon_0\\mu_0\\frac{\\partial\\vec{E}}{\\partial t}$, ta thu được phương trình sóng $\\nabla^2\\vec{E} - \\varepsilon_0\\mu_0\\frac{\\partial^2\\vec{E}}{\\partial t^2} = \\vec{0}$ ứng với vận tốc pha $c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}}$.",
+    "topic": "Phương trình Maxwell dạng vi phân và sóng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một tụ điện phẳng diện tích mỗi bản là $S$, khoảng không gian giữa hai bản chứa hai lớp điện môi đồng chất đặt song song với hai bản tụ: lớp $1$ dày $d_1$ có hằng số điện môi $\\varepsilon_1$, lớp $2$ dày $d_2$ có hằng số điện môi $\\varepsilon_2$. Đặt hiệu điện thế không đổi $U$ lên hai bản tụ. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điện dung tương đương của tụ điện là $C = \\frac{\\varepsilon_0 S}{\\frac{d_1}{\\varepsilon_1} + \\frac{d_2}{\\varepsilon_2}}$."
+      },
+      {
+        "key": "B",
+        "text": "Độ lớn véctơ cảm ứng điện $\\vec{D}$ trong hai lớp điện môi bằng nhau ($D_1 = D_2$)."
+      },
+      {
+        "key": "C",
+        "text": "Độ lớn cường độ điện trường $\\vec{E}$ trong hai lớp điện môi bằng nhau ($E_1 = E_2$)."
+      },
+      {
+        "key": "D",
+        "text": "Tỉ số hiệu điện thế trên hai lớp điện môi thỏa mãn $\\frac{U_1}{U_2} = \\frac{d_1\\varepsilon_2}{d_2\\varepsilon_1}$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Hai lớp điện môi xếp nối tiếp nhau dọc đường sức. Vì không có điện tích tự do tại mặt phân cách giữa hai điện môi nên thành phần pháp tuyến của $\\vec{D}$ liên tục: $D_1 = D_2 = \\sigma$ (B đúng). Do đó $E_1 = \\frac{D}{\\varepsilon_0\\varepsilon_1} \\ne E_2 = \\frac{D}{\\varepsilon_0\\varepsilon_2}$ (C sai). Từ $U = E_1 d_1 + E_2 d_2 = \\frac{Q}{\\varepsilon_0 S}\\left(\\frac{d_1}{\\varepsilon_1} + \\frac{d_2}{\\varepsilon_2}\\right)$ suy ra A đúng và $\\frac{U_1}{U_2} = \\frac{E_1 d_1}{E_2 d_2} = \\frac{d_1\\varepsilon_2}{d_2\\varepsilon_1}$ (D đúng).",
+    "topic": "Tụ điện nhiều lớp điện môi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Điện trường xoáy $\\vec{E}_x$ sinh ra bởi từ trường biến thiên theo thời gian vẫn có lưu số dọc theo một đường cong kín bất kỳ bằng $0$ giống như trường tĩnh điện.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Theo phương trình Maxwell–Faraday, lưu số của điện trường xoáy dọc theo đường cong kín $C$ bằng $\\oint_C \\vec{E}_x\\cdot d\\vec{l} = -\\frac{d\\Phi_m}{dt}$, nói chung khác $0$. Điện trường xoáy không phải là trường thế.",
+    "topic": "Điện trường xoáy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Mật độ thông lượng năng lượng điện từ (năng lượng truyền qua một đơn vị diện tích vuông góc trong một đơn vị thời gian) của sóng điện từ được cho bởi véctơ Poynting $\\vec{S} = \\vec{E} \\times \\vec{H}$, hướng theo phương truyền sóng.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Định lý Poynting khẳng định véctơ $\\vec{S} = \\vec{E} \\times \\vec{H}$ (đơn vị $\\text{W/m}^2$) biểu diễn mật độ thông lượng năng lượng điện từ và luôn hợp với $\\vec{E}, \\vec{H}$ thành tam diện thuận dọc theo chiều truyền sóng.",
+    "topic": "Năng lượng sóng điện từ (Véctơ Poynting)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Một khung dây dẫn hình vuông cạnh $a = 20\\text{ cm}$ có điện trở toàn phần $R = 0.2\\,\\Omega$, đặt cố định trong một từ trường đều $\\vec{B}$ có đường sức vuông góc với mặt phẳng khung. Cho cảm ứng từ tăng đều theo thời gian với tốc độ $\\frac{dB}{dt} = 2\\text{ T/s}$. Tính tổng điện lượng $q$ (đơn vị Culông, $\\text{C}$) chạy qua một tiết diện thẳng của dây khung trong khoảng thời gian $\\Delta t = 4\\text{ s}$.",
+    "options": [],
+    "correctAnswer": 1.6,
+    "tolerance": 0.01,
+    "explanation": "Diện tích khung dây là $S = a^2 = (0.2)^2 = 0.04\\text{ m}^2$. Suất điện động cảm ứng có độ lớn $|e_c| = S\\frac{dB}{dt} = 0.04 \\cdot 2 = 0.08\\text{ V}$, cường độ dòng cảm ứng $I = \\frac{|e_c|}{R} = \\frac{0.08}{0.2} = 0.4\\text{ A}$. Điện lượng dịch chuyển trong $\\Delta t = 4\\text{ s}$ là $q = I\\Delta t = 0.4 \\cdot 4 = 1.6\\text{ C}$ (hoặc dùng trực tiếp $q = \\frac{|\\Delta\\Phi_m|}{R}$).",
+    "topic": "Điện lượng cảm ứng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

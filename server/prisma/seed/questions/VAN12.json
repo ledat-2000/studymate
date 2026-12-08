@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Bản \"Tuyên ngôn Độc lập\" (1945) của Chủ tịch Hồ Chí Minh thuộc phong cách ngôn ngữ nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Phong cách ngôn ngữ sinh hoạt" },
+      { "key": "B", "text": "Phong cách ngôn ngữ chính luận" },
+      { "key": "C", "text": "Phong cách ngôn ngữ khoa học" },
+      { "key": "D", "text": "Phong cách ngôn ngữ báo chí" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Tuyên ngôn Độc lập\" là văn kiện lịch sử - chính trị trọng đại, trình bày lập trường, lý lẽ đanh thép nhằm tuyên bố quyền độc lập, tự do của dân tộc Việt Nam trước toàn thể quốc dân và thế giới, nên tiêu biểu cho phong cách ngôn ngữ chính luận.",
+    "topic": "Phong cách ngôn ngữ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn trích sau và xác định phương thức biểu đạt chính:\n\"Kiên trì không đồng nghĩa với việc lặp đi lặp lại một sai lầm một cách mù quáng. Kiên trì đích thực là giữ vững mục tiêu, nhưng luôn tỉnh táo điều chỉnh phương pháp sau mỗi lần vấp ngã. Chỉ khi biết rút ra bài học từ thất bại, nỗ lực của chúng ta mới thực sự tạo nên bước ngoặt.\"",
+    "options": [
+      { "key": "A", "text": "Tự sự" },
+      { "key": "B", "text": "Biểu cảm" },
+      { "key": "C", "text": "Nghị luận" },
+      { "key": "D", "text": "Thuyết minh" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đoạn trích nêu quan điểm, bàn luận và phân tích bản chất đúng đắn của sự kiên trì bằng lý lẽ rõ ràng, nhằm thuyết phục người đọc. Đây là đặc trưng của phương thức biểu đạt nghị luận.",
+    "topic": "Đọc hiểu văn bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Bài thơ \"Tây Tiến\" của nhà thơ Quang Dũng được sáng tác vào năm nào và trong hoàn cảnh nào?",
+    "options": [
+      { "key": "A", "text": "Năm 1948 tại Phù Lưu Chanh, sau khi tác giả rời đơn vị Tây Tiến chuyển sang đơn vị khác" },
+      { "key": "B", "text": "Năm 1954 tại chiến khu Việt Bắc, nhân dịp tiễn các cán bộ kháng chiến về thủ đô Hà Nội" },
+      { "key": "C", "text": "Năm 1967 tại vùng tuyến lửa Trường Sơn, khi tác giả đang tham gia chiến dịch mùa khô" },
+      { "key": "D", "text": "Năm 1945 tại Hà Nội, ngay sau ngày Cách mạng tháng Tám giành thắng lợi" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cuối năm 1948, sau khi chuyển sang đơn vị khác, tại làng Phù Lưu Chanh (Hà Đông cũ), nỗi nhớ da diết về đồng đội và núi rừng miền Tây đã thôi thúc Quang Dũng viết bài thơ \"Tây Tiến\" (ban đầu có tên là \"Nhớ Tây Tiến\").",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Hai dòng thơ mở đầu bài \"Sóng\" của Xuân Quỳnh:\n\"Dữ dội và dịu êm\nỒn ào và lặng lẽ\"\nsử dụng nổi bật biện pháp tu từ nào?",
+    "options": [
+      { "key": "A", "text": "Nói giảm, nói tránh" },
+      { "key": "B", "text": "Tương phản (đối lập)" },
+      { "key": "C", "text": "Hoán dụ" },
+      { "key": "D", "text": "Chơi chữ" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Các cặp tính từ trái ngược nhau (\"dữ dội\" - \"dịu êm\", \"ồn ào\" - \"lặng lẽ\") được đặt sóng đôi tạo thành phép tương phản (đối lập), gợi tả những trạng thái thất thường, phức tạp của con sóng biển và cũng là những cung bậc phong phú trong tâm hồn người phụ nữ khi yêu.",
+    "topic": "Biện pháp tu từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Truyện ngắn \"Vợ nhặt\" của nhà văn Kim Lân lấy bối cảnh xã hội Việt Nam vào thời điểm nào?",
+    "options": [
+      { "key": "A", "text": "Chiến tranh phá hoại miền Bắc năm 1965" },
+      { "key": "B", "text": "Nạn đói khủng khiếp năm Ất Dậu 1945" },
+      { "key": "C", "text": "Thời kỳ bao cấp sau năm 1975" },
+      { "key": "D", "text": "Phong trào Cần Vương cuối thế kỷ XIX" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Vợ nhặt\" tái hiện chân thực thảm cảnh nạn đói khủng khiếp năm Ất Dậu 1945 ở vùng nông thôn miền Bắc (xóm ngụ cư), từ đó làm nổi bật khát vọng sống, tình người và niềm tin vào tương lai của những người lao động nghèo khổ.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những nhận định nào sau đây ĐÚNG về bài thơ \"Việt Bắc\" của Tố Hữu?",
+    "options": [
+      { "key": "A", "text": "Được sáng tác theo thể thơ lục bát truyền thống đậm đà tính dân tộc" },
+      { "key": "B", "text": "Sử dụng kết cấu đối đáp giữa hai nhân vật trữ tình \"mình\" và \"ta\"" },
+      { "key": "C", "text": "Ca ngợi tình cảm gắn bó thủy chung giữa người cán bộ kháng chiến và nhân dân Việt Bắc" },
+      { "key": "D", "text": "Viết theo thể thơ tự do không vần, mang phong cách siêu thực phương Tây" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Bài thơ \"Việt Bắc\" (10/1954) viết bằng thể lục bát truyền thống, mượn lối đối đáp \"mình – ta\" quen thuộc trong ca dao để diễn tả sâu sắc ân tình cách mạng giữa người đi và người ở lại. Phương án D sai vì thể thơ tự do siêu thực là đặc trưng của \"Đàn ghi ta của Lor-ca\" (Thanh Thảo).",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Trong văn nghị luận, những thao tác nào sau đây được xếp vào nhóm các thao tác lập luận cơ bản?",
+    "options": [
+      { "key": "A", "text": "Giải thích và phân tích" },
+      { "key": "B", "text": "Chứng minh và so sánh" },
+      { "key": "C", "text": "Bác bỏ và bình luận" },
+      { "key": "D", "text": "Tự sự và miêu tả cảnh vật" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Sáu thao tác lập luận cơ bản trong chương trình Ngữ văn THPT gồm: giải thích, phân tích, chứng minh, so sánh, bác bỏ và bình luận. Tự sự và miêu tả thuộc nhóm phương thức biểu đạt, không phải thao tác lập luận.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Bài thơ \"Đàn ghi ta của Lor-ca\" của nhà thơ Thanh Thảo được viết theo thể thơ thất ngôn bát cú Đường luật.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. \"Đàn ghi ta của Lor-ca\" được Thanh Thảo sáng tác theo thể thơ tự do, không tuân theo niêm luật Đường luật, không viết hoa đầu dòng và kết hợp nhạc điệu mô phỏng tiếng đàn ghi ta.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong phần mở đầu \"Tuyên ngôn Độc lập\", Hồ Chí Minh trích dẫn Tuyên ngôn Độc lập của nước Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Cách mạng Pháp (1791) nhằm mục đích nghệ thuật lập luận gì?",
+    "options": [
+      { "key": "A", "text": "So sánh trình độ phát triển kinh tế giữa Việt Nam với Mỹ và Pháp" },
+      { "key": "B", "text": "Dùng chính chân lý phổ quát được các cường quốc phương Tây thừa nhận làm cơ sở pháp lý khẳng định quyền tự do của Việt Nam" },
+      { "key": "C", "text": "Thể hiện sự ngưỡng mộ tuyệt đối đối với chế độ chính trị của thực dân Pháp" },
+      { "key": "D", "text": "Kể lại diễn biến lịch sử các cuộc cách mạng tư sản trên thế giới" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đây là cách lập luận sắc bén theo lối \"gậy ông đập lưng ông\": đặt chân lý về quyền bình đẳng, tự do do chính Mỹ và Pháp tuyên bố làm tiền đề không thể chối cãi, từ đó suy rộng ra quyền độc lập chính đáng của dân tộc Việt Nam.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Câu thơ \"Heo hút cồn mây súng ngửi trời\" trong bài \"Tây Tiến\" (Quang Dũng) sử dụng biện pháp tu từ nào là chủ yếu qua cụm từ \"súng ngửi trời\"?",
+    "options": [
+      { "key": "A", "text": "Nhân hóa kết hợp phóng đại, vừa diễn tả độ cao ngất của núi rừng, vừa bộc lộ nét tinh nghịch, lạc quan của người lính" },
+      { "key": "B", "text": "Nói giảm nói tránh nhằm che giấu nỗi vất vả gian khổ trên đường hành quân" },
+      { "key": "C", "text": "Điệp ngữ vòng tròn nhằm nhấn mạnh sự lặp lại đơn điệu của cuộc hành quân" },
+      { "key": "D", "text": "So sánh ngang bằng giữa vũ khí hiện đại và bầu trời miền Tây" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Động từ \"ngửi\" gán cho vật vô tri (\"súng\") tạo nên phép nhân hóa đầy hóm hỉnh, kết hợp nói quá để khắc họa những đỉnh dốc cao chót vót chạm mây, đồng thời tôn lên tâm hồn trẻ trung, ngang tàng của chiến sĩ Tây Tiến.",
+    "topic": "Biện pháp tu từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tư tưởng cốt lõi xuyên suốt đoạn trích \"Đất Nước\" (trích trường ca \"Mặt đường khát vọng\" của Nguyễn Khoa Điềm) là gì?",
+    "options": [
+      { "key": "A", "text": "Đất Nước là sản phẩm riêng của các triều đại phong kiến" },
+      { "key": "B", "text": "Đất Nước của Nhân dân, do vô vàn thế hệ người dân bình dị gìn giữ và tạo dựng" },
+      { "key": "C", "text": "Đất Nước chỉ tồn tại trong những truyền thuyết thần kỳ xa xưa" },
+      { "key": "D", "text": "Đất Nước được định nghĩa thuần túy qua ranh giới địa lý tự nhiên" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nguyễn Khoa Điềm nhìn nhận Đất Nước từ phương diện lịch sử, địa lý, văn hóa và kết tinh ở chân lý sâu sắc: \"Đất Nước này là Đất Nước Nhân dân\", được làm nên bởi máu xương, mồ hôi và tâm hồn của hàng triệu con người vô danh.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Đoạn văn sau thuộc phong cách ngôn ngữ nào?\n\"Sáng 15/10, Bộ Giáo dục và Đào tạo đã công bố dự thảo phương án thi tốt nghiệp THPT từ năm 2025 với 2 môn bắt buộc và 2 môn tự chọn. Theo ghi nhận, nhiều trường phổ thông đã chủ động điều chỉnh kế hoạch ôn tập để học sinh thích ứng sớm.\"",
+    "options": [
+      { "key": "A", "text": "Phong cách ngôn ngữ nghệ thuật" },
+      { "key": "B", "text": "Phong cách ngôn ngữ báo chí" },
+      { "key": "C", "text": "Phong cách ngôn ngữ hành chính" },
+      { "key": "D", "text": "Phong cách ngôn ngữ khoa học" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn văn cung cấp thông tin thời sự có mốc thời gian cụ thể (\"Sáng 15/10\"), sự kiện xác thực, ngắn gọn, khách quan và mang tính phổ cập rộng rãi – đặc trưng của bản tin thuộc phong cách ngôn ngữ báo chí.",
+    "topic": "Phong cách ngôn ngữ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong truyện ngắn \"Vợ nhặt\" (Kim Lân), chi tiết bà cụ Tứ dọn \"nồi chè khoán\" (nồi cháo cám đắng chát) vào bữa cơm đón nàng dâu mới mang ý nghĩa sâu sắc nhất là gì?",
+    "options": [
+      { "key": "A", "text": "Thể hiện sự hà tiện, tính toán chi li của bà cụ Tứ với người con dâu mới" },
+      { "key": "B", "text": "Phơi bày thực trạng đói nghèo cùng cực nhưng vẫn ánh lên tình mẫu tử ấm áp, sự lạc quan và nỗ lực vun vén cho hạnh phúc gia đình" },
+      { "key": "C", "text": "Chứng tỏ gia đình anh Tràng hoàn toàn cam chịu cái chết, không còn hy vọng đổi đời" },
+      { "key": "D", "text": "Giới thiệu một món ăn đặc sản truyền thống của vùng đồng bằng Bắc Bộ" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bà cụ Tứ gọi cháo cám là \"chè khoán\" với nụ cười hiền hậu để giảm bớt tủi hổ trong ngày vui của đôi vợ chồng trẻ. Chi tiết vừa tố cáo hiện thực nạn đói khốc liệt, vừa ngợi ca tình người và niềm tin vào sự sống.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những nhận định nào sau đây ĐÚNG về bút ký \"Ai đã đặt tên cho dòng sông?\" của Hoàng Phủ Ngọc Tường?",
+    "options": [
+      { "key": "A", "text": "Khắc họa sông Hương qua nhiều góc nhìn: địa lý, lịch sử, văn hóa và thi ca" },
+      { "key": "B", "text": "Văn phong giàu chất thơ, tinh tế, kết hợp nhuần nhuyễn giữa tri thức uyên bác và cảm xúc trữ tình" },
+      { "key": "C", "text": "Chỉ miêu tả sông Hương ở đoạn chảy qua kinh thành Huế, bỏ qua phần thượng nguồn" },
+      { "key": "D", "text": "Gắn vẻ đẹp dòng sông với bản sắc văn hóa, âm nhạc và tâm hồn xứ Huế" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Hoàng Phủ Ngọc Tường theo sát thủy trình sông Hương từ thượng nguồn Trường Sơn hùng vĩ đến đồng bằng, kinh thành Huế rồi ra biển, kết hợp vốn hiểu biết sâu rộng về lịch sử – âm nhạc – thi ca Huế cùng ngôn từ tài hoa. Do đó C sai.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong truyện ngắn \"Vợ chồng A Phủ\" của Tô Hoài, sau khi cắt dây trói cứu A Phủ vào đêm mùa đông, Mị đã ở lại nhà thống lí Pá Tra tiếp tục chịu kiếp con dâu gạt nợ.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Nhận ra nếu ở lại mình cũng sẽ chết như A Phủ sắp phải chết, Mị vùng chạy theo A Phủ trốn khỏi Hồng Ngài, đến khu du kích Phiềng Sa và sau này cả hai được giác ngộ cách mạng.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong bài thơ \"Sóng\", Xuân Quỳnh xây dựng cặp hình tượng sóng đôi \"sóng\" và \"em\" – tuy hai mà một – nhằm diễn tả chân thực vẻ đẹp tâm hồn người phụ nữ đang yêu vừa sôi nổi, khát khao vừa thủy chung, sâu sắc.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Trong toàn bài thơ, \"sóng\" là hình tượng ẩn dụ cho tâm trạng của \"em\". Hai hình tượng hòa quyện, khi tách đôi để soi chiếu, khi nhập làm một để bộc bạch nỗi nhớ, niềm trăn trở trước thời gian và khát vọng tình yêu bất diệt.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong hai câu thơ bài \"Việt Bắc\" (Tố Hữu):\n\"Áo chàm đưa buổi phân li\nCầm tay nhau biết nói gì hôm nay...\"\nhình ảnh \"áo chàm\" sử dụng biện pháp tu từ nào và biểu đạt ý nghĩa gì?",
+    "options": [
+      { "key": "A", "text": "Hoán dụ (lấy trang phục để chỉ người mặc) nhằm gợi hình ảnh giản dị, nghĩa tình của đồng bào Việt Bắc" },
+      { "key": "B", "text": "Ẩn dụ chuyển đổi cảm giác từ thị giác sang thính giác" },
+      { "key": "C", "text": "Nói quá nhằm tô đậm số lượng đông đảo của đoàn người tiễn đưa" },
+      { "key": "D", "text": "Điệp cấu trúc ngữ pháp giữa hai vế câu" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"Áo chàm\" là trang phục truyền thống đặc trưng của đồng bào các dân tộc vùng núi Việt Bắc; lấy dấu hiệu trang phục để gọi tên con người là phép hoán dụ, vừa cụ thể hóa hình ảnh người tiễn đưa, vừa thấm đẫm sự mộc mạc, thủy chung.",
+    "topic": "Biện pháp tu từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong truyện ngắn \"Chiếc thuyền ngoài xa\" (Nguyễn Minh Châu), sự đối lập giữa khung cảnh \"cảnh đắt trời cho\" lúc bình minh trên mặt biển với cảnh người chồng vũ phu đánh vợ ngay trên bãi cát thể hiện thông điệp nghệ thuật nào?",
+    "options": [
+      { "key": "A", "text": "Nghệ thuật nhiếp ảnh hoàn toàn vô dụng và không có giá trị phản ánh hiện thực" },
+      { "key": "B", "text": "Đằng sau vẻ đẹp toàn bích nhìn từ khoảng cách xa có thể ẩn chứa những góc khuất, nghịch lý đau lòng của đời sống; người nghệ sĩ không thể nhìn đời giản đơn, phiến diện" },
+      { "key": "C", "text": "Thiên nhiên miền Trung luôn đối lập gay gắt với tính cách hiền hòa của con người" },
+      { "key": "D", "text": "Phê phán nhân vật Phùng vì đã bỏ qua cơ hội chụp bức ảnh đẹp" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nghịch lý giữa hai phát hiện của nghệ sĩ Phùng đặt ra vấn đề cốt lõi về mối quan hệ giữa nghệ thuật và cuộc đời: nghệ thuật chân chính đòi hỏi cái nhìn đa chiều, sâu sắc vào bản chất cuộc sống và số phận con người, thay vì chỉ say mê vẻ đẹp bề ngoài.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét câu văn của Nguyễn Tuân trong \"Người lái đò Sông Đà\": \"Con Sông Đà tuôn dài tuôn dài như một áng tóc trữ tình, đầu tóc chân tóc ẩn hiện trong mây trời Tây Bắc bung nở hoa ban hoa gạo tháng hai và cuồn cuộn mù khói núi Mèo đốt nương xuân.\"\nBiện pháp nghệ thuật nổi bật và hiệu quả thẩm mỹ của câu văn là gì?",
+    "options": [
+      { "key": "A", "text": "Liệt kê các sự kiện lịch sử nhằm chứng minh tầm quan trọng quân sự của dòng sông" },
+      { "key": "B", "text": "Điệp ngữ \"tuôn dài\" kết hợp so sánh \"như một áng tóc trữ tình\" và nhân hóa, làm nổi bật vẻ đẹp mềm mại, duyên dáng, đầy sức sống của Sông Đà nhìn từ trên cao" },
+      { "key": "C", "text": "Phép tương phản gay gắt nhằm miêu tả sự hung bạo của thác đá Sông Đà" },
+      { "key": "D", "text": "Sử dụng ngôn ngữ hành chính khô khan để đo đạc chiều dài dòng chảy" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Điệp ngữ \"tuôn dài tuôn dài\" tạo cảm giác miên man bất tận; phép so sánh ví dòng sông với \"áng tóc trữ tình\" điểm xuyết hoa ban, hoa gạo đã chuyển hóa nét tính cách Sông Đà từ hung bạo sang thơ mộng, quyến rũ.",
+    "topic": "Biện pháp tu từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn nghị luận sau và cho biết thao tác lập luận chủ yếu được sử dụng là gì:\n\"Có ý kiến cho rằng mạng xã hội chỉ mang lại tác hại vì khiến giới trẻ xao nhãng học tập. Thực chất, quan điểm này quá phiến diện: không ít học sinh đã tận dụng các diễn đàn trực tuyến để tìm tài liệu học thuật, tham gia cộng đồng luyện ngoại ngữ và kết nối chuyên gia. Vấn đề không nằm ở công cụ mà nằm ở năng lực tự quản lý thời gian của người dùng.\"",
+    "options": [
+      { "key": "A", "text": "Thao tác bác bỏ" },
+      { "key": "B", "text": "Thao tác giải thích khái niệm" },
+      { "key": "C", "text": "Thao tác miêu tả chi tiết" },
+      { "key": "D", "text": "Thao tác tự sự hồi tưởng" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Người viết dẫn ra một quan điểm sai lệch/phiến diện (\"mạng xã hội chỉ mang lại tác hại\"), sau đó dùng dẫn chứng thực tế và lý lẽ phản biện trực diện để phủ nhận tính tuyệt đối của ý kiến ấy rồi xác lập quan điểm đúng. Đó chính là thao tác bác bỏ.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong vở kịch \"Hồn Trương Ba, da hàng thịt\" của Lưu Quang Vũ, bi kịch sâu sắc nhất của nhân vật Hồn Trương Ba trong màn đối thoại với Xác hàng thịt là gì?",
+    "options": [
+      { "key": "A", "text": "Trương Ba không còn nhớ kỹ năng đánh cờ với Đế Thích như trước đây" },
+      { "key": "B", "text": "Hồn thanh cao nhưng phải trú ngụ trong xác thô phàm nên dần bị bản năng vật chất chi phối, tha hóa và đánh mất chính mình" },
+      { "key": "C", "text": "Gia đình anh hàng thịt đòi lại thân xác để tiếp tục nghề mổ lợn" },
+      { "key": "D", "text": "Trương Ba lo sợ bị dân làng phát hiện sự thật về phép thuật của Đế Thích" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trương Ba từng tự hào mình sống thanh khiết, nhưng khi trú trong xác hàng thịt, ông không thể tách rời tác động của thân xác (thèm ăn tiết canh, bực tức thô bạo, làm tổn thương vợ con). Bi kịch là sự tha hóa khi phải \"sống nhờ, sống gửi\" trong vỏ bọc không phải của mình.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những yếu tố nào sau đây góp phần tạo nên khuynh hướng sử thi và cảm hứng lãng mạn trong bài thơ \"Tây Tiến\" (Quang Dũng)?",
+    "options": [
+      { "key": "A", "text": "Khắc họa hình tượng người lính mang vẻ đẹp bi tráng, sẵn sàng hiến dâng tuổi xuân cho lý tưởng chung của dân tộc" },
+      { "key": "B", "text": "Sử dụng bút pháp tương phản, phóng đại và ngôn từ giàu chất nhạc, chất họa để nâng tầm hiện thực gian khổ thành vẻ đẹp hào hùng" },
+      { "key": "C", "text": "Miêu tả thiên nhiên miền Tây vừa hùng vĩ, hiểm trở vừa thơ mộng, huyền ảo" },
+      { "key": "D", "text": "Chú trọng khai thác các mâu thuẫn vụn vặt đời thường và tâm lý bi quan bế tắc" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "\"Tây Tiến\" kết hợp nhuần nhuyễn cảm hứng lãng mạn (vẻ đẹp thiên nhiên huyền ảo, tâm hồn mộng mơ của người lính Hà thành) và khuynh hướng sử thi (tầm vóc lớn lao, sự hy sinh \"Chẳng tiếc đời xanh\", \"Áo bào thay chiếu\"). Phương án D trái ngược hoàn toàn với tinh thần tác phẩm.",
+    "topic": "Văn học Việt Nam hiện đại (1945–1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khi viết bài nghị luận văn học phân tích một đoạn thơ hiện đại, những yêu cầu nào sau đây giúp bài viết đạt chất lượng cao và tránh sa vào diễn xuôi?",
+    "options": [
+      { "key": "A", "text": "Khai thác các tín hiệu nghệ thuật đặc sắc (từ ngữ đắt giá, hình ảnh, nhịp điệu, biện pháp tu từ) gắn với nội dung cảm xúc" },
+      { "key": "B", "text": "Đặt đoạn thơ trong mạch cảm xúc chung của toàn bài và hoàn cảnh sáng tác" },
+      { "key": "C", "text": "Đánh giá khái quát đóng góp về phong cách nghệ thuật của tác giả và giá trị tư tưởng nhân văn" },
+      { "key": "D", "text": "Chỉ kể lại nội dung từng câu thơ bằng văn xuôi mà không cần trích dẫn câu thơ gốc" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Phân tích thơ đòi hỏi phải bám sát ngôn từ nghệ thuật (hình ảnh, âm điệu, tu từ), liên kết với bối cảnh sáng tác và đánh giá phong cách tác giả. Việc chỉ kể lại ý thơ mà bỏ qua trích dẫn và phân tích nghệ thuật là lỗi diễn xuôi phổ biến cần tránh.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khi làm câu viết đoạn văn nghị luận xã hội (khoảng 200 chữ) trong đề thi THPT, thí sinh nên dành khoảng 2/3 dung lượng đoạn văn để tóm tắt lại toàn bộ văn bản ở phần Đọc hiểu trước khi đưa ra quan điểm của bản thân.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Đoạn văn nghị luận xã hội 200 chữ cần đi thẳng vào vấn đề cần bàn luận (giải thích ngắn gọn nếu cần, phân tích – chứng minh bằng lý lẽ và dẫn chứng thực tế sắc gọn, phản đề/bài học nhận thức), không lặp lại hay tóm tắt dài dòng ngữ liệu Đọc hiểu.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn trích sau:\n\"Trong kỷ nguyên thuật toán, thông tin đến với con người nhanh hơn bao giờ hết, nhưng sự thấu hiểu lại có nguy cơ trở nên nông cạn hơn. Khi mọi luồng tin đều được cá nhân hóa theo sở thích sẵn có, chúng ta dễ dàng sống trong 'chiếc kén đồng vọng', chỉ nghe những điều mình muốn nghe. Bởi vậy, năng lực tự phản tư và lắng nghe tiếng nói khác biệt chính là 'bộ lọc' giúp con người giữ được tư duy độc lập.\"\nPhép liên kết hình thức chủ yếu nối câu (2) với câu (3) và luận điểm bao trùm của đoạn là gì?",
+    "options": [
+      { "key": "A", "text": "Phép nối (\"Bởi vậy\"); luận điểm nhấn mạnh vai trò của tư duy phản biện và lắng nghe đa chiều để giữ sự độc lập trong thời đại thuật toán" },
+      { "key": "B", "text": "Phép đối lập; luận điểm khuyên người trẻ từ bỏ hoàn toàn việc sử dụng mạng Internet" },
+      { "key": "C", "text": "Phép thế (\"họ\"); luận điểm ca ngợi khả năng cá nhân hóa tuyệt vời của các nền tảng số" },
+      { "key": "D", "text": "Phép liên tưởng; luận điểm mô tả cấu trúc lập trình của các hệ thống tìm kiếm" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Quan hệ từ \"Bởi vậy\" ở đầu câu (3) thực hiện phép nối nhân – quả với câu (2), rút ra giải pháp cốt lõi: cần tự phản tư và lắng nghe ý kiến khác biệt để tránh rơi vào \"chiếc kén đồng vọng\" và bảo vệ tư duy độc lập.",
+    "topic": "Đọc hiểu văn bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "So sánh cảm hứng nghệ thuật về con người lao động giữa \"Người lái đò Sông Đà\" (Nguyễn Tuân, 1960) và \"Chiếc thuyền ngoài xa\" (Nguyễn Minh Châu, 1983), điểm khác biệt nổi bật nhất là gì?",
+    "options": [
+      { "key": "A", "text": "Nguyễn Tuân khai thác vẻ đẹp phi thường, tài hoa nghệ sĩ trong không khí lãng mạn – sử thi; còn Nguyễn Minh Châu nhìn thẳng vào thân phận nhọc nhằn, đa diện và những nghịch lý đời thường thời hậu chiến" },
+      { "key": "B", "text": "Nguyễn Tuân viết về người lao động bằng giọng điệu châm biếm, còn Nguyễn Minh Châu sử dụng hoàn toàn bút pháp thần thoại" },
+      { "key": "C", "text": "Nguyễn Tuân chỉ chú ý đến nhân vật phụ nữ, còn Nguyễn Minh Châu chỉ viết về giới trí thức thành thị" },
+      { "key": "D", "text": "Cả hai tác phẩm đều hoàn toàn giống nhau về cảm hứng ngợi ca lý tưởng cách mạng và né tránh nỗi đau cá nhân" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Là hai cột mốc của văn xuôi Việt Nam trước và sau 1975: Nguyễn Tuân tìm \"chất vàng mười\" trong nét tài hoa, trí dũng phi thường của ông lái đò; trong khi Nguyễn Minh Châu – \"người mở đường tinh anh\" – đào sâu vào bi kịch đời thường và cái nhìn nhân bản đa chiều trước số phận con người.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Ở phần kết truyện \"Chiếc thuyền ngoài xa\" (Nguyễn Minh Châu), mỗi lần nhìn kỹ vào bức ảnh nghệ thuật trắng đen treo trên tường nhiều gia đình, nghệ sĩ Phùng lại thấy hiện lên \"người đàn bà ấy đang bước ra khỏi tấm ảnh\". Chi tiết này gửi gắm suy tư triết lý gì?",
+    "options": [
+      { "key": "A", "text": "Kỹ thuật in ảnh đen trắng lúc bấy giờ có độ phân giải thấp khiến hình ảnh bị nhòe" },
+      { "key": "B", "text": "Ám ảnh về sự thật đời sống và nỗi đau của con người luôn hiện hữu phía sau vẻ đẹp nghệ thuật thuần túy, nhắc nhở nghệ sĩ không được quên trách nhiệm với cuộc đời" },
+      { "key": "C", "text": "Phùng hối tiếc vì đã không nộp tấm ảnh cho tòa án làm chứng cứ xét xử" },
+      { "key": "D", "text": "Tác phẩm muốn khẳng định nghệ thuật nhiếp ảnh có phép màu làm người trong ảnh sống dậy" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hình ảnh người đàn bà lam lũ \"bước ra khỏi tấm ảnh\" mang tính biểu tượng cao: giữa khung cảnh nghệ thuật \"tuyệt đẹp\", vết thương của hiện thực đời sống vẫn bước ra chất vấn lương tri người nghệ sĩ, khẳng định nghệ thuật không thể tách rời nhân sinh.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Việc nhà thơ Nguyễn Khoa Điềm sử dụng dày đặc chất liệu văn hóa dân gian (trầu cau, cổ tích \"ngày xửa ngày xưa\", truyền thuyết Lạc Long Quân – Âu Cơ, ca dao...) và viết hoa hai chữ \"Đất Nước\" trong đoạn trích \"Đất Nước\" mang lại hiệu quả nghệ thuật sâu sắc nào?",
+    "options": [
+      { "key": "A", "text": "Biến khái niệm chính trị – địa lý trừu tượng thành thực thể vừa thiêng liêng, trang trọng, vừa gần gũi, thấm đẫm hồn cốt văn hóa dân tộc" },
+      { "key": "B", "text": "Thay thế hoàn toàn ngôn ngữ thơ hiện đại bằng cách chép lại nguyên văn các truyện cổ tích" },
+      { "key": "C", "text": "Tạo không khí huyền bí, tách rời cuộc kháng chiến chống Mỹ khỏi đời sống sinh hoạt thường ngày" },
+      { "key": "D", "text": "Nhằm chứng minh văn học dân gian chỉ tồn tại ở vùng đồng bằng Bắc Bộ" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Viết hoa \"Đất Nước\" biểu thị lòng thành kính, thiêng liêng; đồng thời việc sáng tạo trên nền chất liệu dân gian khiến Đất Nước hiện lên máu thịt, gắn với phong tục tập quán và tâm thức bao đời của nhân dân Việt Nam.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong \"Ai đã đặt tên cho dòng sông?\", khi miêu tả sông Hương từ đoạn ở thượng nguồn Trường Sơn (\"rầm rộ giữa bóng cây đại ngàn, mãnh liệt qua những ghềnh thác...\") sang đoạn ra khỏi vùng núi (\"chuyển dòng một cách liên tục... trở nên dịu dàng và trí tuệ\"), Hoàng Phủ Ngọc Tường đã thể hiện nét đặc sắc nào trong cấu trúc hình tượng?",
+    "options": [
+      { "key": "A", "text": "Sự đối lập ngẫu nhiên nhằm chê trách địa hình hiểm trở của dãy Trường Sơn" },
+      { "key": "B", "text": "Quy luật vận động biện chứng của một sinh thể có linh hồn: vừa mang sức sống hoang dại, cá tính mạnh mẽ, vừa biết tiết chế để hóa thân vào vẻ đẹp trầm mặc, minh triết của kinh thành văn hiến" },
+      { "key": "C", "text": "Minh họa thuần túy cho sự thay đổi lưu lượng nước theo mùa mưa và mùa khô" },
+      { "key": "D", "text": "Khẳng định sông Hương hoàn toàn đánh mất bản sắc khi chảy vào vùng đồng bằng" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tác giả nhân hóa sông Hương như \"cô gái Di-gan phóng khoáng và man dại\" ở thượng nguồn và \"người mẹ phù sa của một vùng văn hóa xứ sở\" khi về đồng bằng. Sự chuyển biến này tạo chiều sâu thẩm mỹ: nét dịu dàng của Huế có cội nguồn từ nội lực mạnh mẽ chứ không hề yếu ớt.",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những điểm đổi mới mang tính bước ngoặt nào xuất hiện rõ nét trong văn học Việt Nam giai đoạn sau năm 1975 (tiêu biểu qua \"Chiếc thuyền ngoài xa\" và \"Hồn Trương Ba, da hàng thịt\")?",
+    "options": [
+      { "key": "A", "text": "Chuyển trọng tâm từ cảm hứng sử thi – cộng đồng sang cảm hứng thế sự – đời tư và số phận từng cá nhân" },
+      { "key": "B", "text": "Khám phá con người trong tính đa diện, phức tạp với những giằng xé nội tâm thay vì mô hình nhân vật lý tưởng hóa một chiều" },
+      { "key": "C", "text": "Đặt ra nhiều vấn đề triết lý nhân sinh sâu sắc về nghệ thuật, nhân cách và quyền được sống là chính mình" },
+      { "key": "D", "text": "Loại bỏ hoàn toàn giá trị nhân đạo để chỉ tập trung mô tả hiện thực một cách lạnh lùng, vô cảm" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Văn học sau 1975 (đặc biệt thời kỳ tiền Đổi mới và Đổi mới) mở rộng chiều sâu thế sự và triết học nhân sinh, nhìn con người đa chiều với tất cả nỗi đau và khát vọng sống đúng bản thể. Tuy nhiên, tinh thần nhân đạo vẫn là mạch ngầm cốt lõi (nên D sai).",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong bài thơ \"Đàn ghi ta của Lor-ca\" (Thanh Thảo), hành động \"ném lá bùa cô gái Di-gan vào xoáy nước\" và \"ném trái tim mình vào lặng yên bất chợt\" ở cuối bài thể hiện sự đầu hàng tuyệt vọng và phủ nhận hoàn toàn sức sống của nghệ thuật.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Những hành động siêu thực cuối bài tượng trưng cho sự thanh thản dấn thân, từ bỏ hào quang cũ để giải phóng cái đẹp, hòa nhập vào vĩnh cửu và mở đường cho những cách tân nghệ thuật tiếp nối (\"li-la li-la li-la...\").",
+    "topic": "Văn học Việt Nam hiện đại (sau 1975)",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong một bài nghị luận xã hội có chiều sâu, việc đặt ra luận điểm phản đề (xem xét góc nhìn trái chiều hoặc giới hạn của vấn đề) giúp lập luận tránh cực đoan, tăng tính khách quan và sức thuyết phục.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Bàn luận mở rộng và phản đề (lật lại vấn đề, phê phán biểu hiện lệch lạc hoặc giới hạn ngoại lệ) chứng tỏ tư duy đa chiều, sắc sảo của người viết, giúp bài nghị luận tránh phiến diện và nâng cao tính thuyết phục.",
+    "topic": "Nghị luận xã hội & Nghị luận văn học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

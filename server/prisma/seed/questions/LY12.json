@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo thang nhiệt độ Kelvin (lấy $T(\\mathrm{K}) = t(^\\circ\\mathrm{C}) + 273$), nhiệt độ $27^\\circ\\mathrm{C}$ tương ứng với giá trị nào sau đây?",
+    "options": [
+      { "key": "A", "text": "$246\\ \\mathrm{K}$" },
+      { "key": "B", "text": "$300\\ \\mathrm{K}$" },
+      { "key": "C", "text": "$273\\ \\mathrm{K}$" },
+      { "key": "D", "text": "$327\\ \\mathrm{K}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Áp dụng công thức chuyển đổi thang nhiệt độ: $T = 27 + 273 = 300\\ \\mathrm{K}$.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Quá trình biến đổi trạng thái của một lượng khí lý tưởng xác định khi giữ nhiệt độ không đổi (đẳng nhiệt) tuân theo định luật nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Định luật Boyle ($pV = \\text{hằng số}$)" },
+      { "key": "B", "text": "Định luật Charles ($\\frac{V}{T} = \\text{hằng số}$)" },
+      { "key": "C", "text": "Định luật Lenz" },
+      { "key": "D", "text": "Định luật Faraday" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Định luật Boyle phát biểu rằng trong quá trình đẳng nhiệt của một lượng khí nhất định, áp suất tỷ lệ nghịch với thể tích ($pV = \\text{hằng số}$).",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong hệ đơn vị quốc tế SI, đơn vị đo độ lớn cảm ứng từ $B$ là gì?",
+    "options": [
+      { "key": "A", "text": "Weber ($\\mathrm{Wb}$)" },
+      { "key": "B", "text": "Newton ($\\mathrm{N}$)" },
+      { "key": "C", "text": "Tesla ($\\mathrm{T}$)" },
+      { "key": "D", "text": "Henry ($\\mathrm{H}$)" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong hệ SI, cảm ứng từ $B$ đo bằng Tesla ($\\mathrm{T}$), còn Weber ($\\mathrm{Wb}$) là đơn vị của từ thông $\\Phi$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Hạt nhân nguyên tử urani ${}_{92}^{235}\\mathrm{U}$ có cấu tạo gồm bao nhiêu proton và bao nhiêu neutron?",
+    "options": [
+      { "key": "A", "text": "$235$ proton và $92$ neutron" },
+      { "key": "B", "text": "$143$ proton và $92$ neutron" },
+      { "key": "C", "text": "$92$ proton và $235$ neutron" },
+      { "key": "D", "text": "$92$ proton và $143$ neutron" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ký hiệu ${}_{Z}^{A}\\mathrm{X}$ cho biết số proton $Z = 92$ và số khối $A = 235$. Số neutron là $N = A - Z = 235 - 92 = 143$.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Một sóng cơ hình sin lan truyền trong một môi trường với tốc độ $v = 20\\ \\mathrm{m/s}$ và tần số $f = 5\\ \\mathrm{Hz}$. Bước sóng $\\lambda$ của sóng này bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$100\\ \\mathrm{m}$" },
+      { "key": "B", "text": "$4\\ \\mathrm{m}$" },
+      { "key": "C", "text": "$0{,}25\\ \\mathrm{m}$" },
+      { "key": "D", "text": "$15\\ \\mathrm{m}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bước sóng liên hệ với tốc độ truyền sóng và tần số theo công thức $\\lambda = \\frac{v}{f} = \\frac{20}{5} = 4\\ \\mathrm{m}$.",
+    "topic": "Dao động và sóng cơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG về nội năng và các hình thức truyền năng lượng nhiệt?",
+    "options": [
+      { "key": "A", "text": "Có hai cách làm thay đổi nội năng của một vật là thực hiện công và truyền nhiệt" },
+      { "key": "B", "text": "Nội năng của một vật phụ thuộc vào nhiệt độ và thể tích của vật" },
+      { "key": "C", "text": "Trong hệ thức $\\Delta U = A + Q$ của Nguyên lý I nhiệt động lực học, $Q > 0$ có nghĩa là vật truyền nhiệt lượng ra môi trường bên ngoài" },
+      { "key": "D", "text": "Nhiệt dung riêng của một chất có đơn vị SI là $\\mathrm{J/(kg\\cdot K)}$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đều đúng. C sai vì theo quy ước dấu của $\\Delta U = A + Q$, $Q > 0$ khi vật NHẬN nhiệt lượng và $Q < 0$ khi vật TỎA nhiệt lượng.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Ở bên ngoài một nam châm thẳng, các đường sức từ luôn có chiều đi ra từ cực Bắc (N) và đi vào cực Nam (S).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đường sức từ là các đường cong kín: bên ngoài nam châm đi ra từ cực Bắc (N) và đi vào cực Nam (S), còn bên trong nam châm đi từ cực Nam đến cực Bắc.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tính nhiệt lượng cần cung cấp (đơn vị: $\\mathrm{kJ}$) để đun nóng $2\\ \\mathrm{kg}$ nước từ $20^\\circ\\mathrm{C}$ lên $70^\\circ\\mathrm{C}$, biết nhiệt dung riêng của nước là $c = 4200\\ \\mathrm{J/(kg\\cdot K)}$.",
+    "options": [],
+    "correctAnswer": 420,
+    "tolerance": 0,
+    "explanation": "Nhiệt lượng cần thiết là $Q = m c \\Delta t = 2 \\times 4200 \\times (70 - 20) = 420000\\ \\mathrm{J} = 420\\ \\mathrm{kJ}$.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một lượng khí chứa trong xilanh nhận nhiệt lượng $150\\ \\mathrm{J}$ và đồng thời giãn nở thực hiện công đẩy pít-tông với độ lớn công là $60\\ \\mathrm{J}$. Độ biến thiên nội năng $\\Delta U$ của lượng khí bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$210\\ \\mathrm{J}$" },
+      { "key": "B", "text": "$-90\\ \\mathrm{J}$" },
+      { "key": "C", "text": "$90\\ \\mathrm{J}$" },
+      { "key": "D", "text": "$-210\\ \\mathrm{J}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Khí nhận nhiệt nên $Q = +150\\ \\mathrm{J}$; khí thực hiện công lên môi trường ngoài nên $A = -60\\ \\mathrm{J}$. Theo Nguyên lý I nhiệt động lực học: $\\Delta U = A + Q = -60 + 150 = +90\\ \\mathrm{J}$.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một bình kín có thể tích không đổi chứa khí lý tưởng ở áp suất $2\\ \\mathrm{atm}$ và nhiệt độ $27^\\circ\\mathrm{C}$. Khi nung nóng đẳng tích lượng khí này lên đến $177^\\circ\\mathrm{C}$, áp suất khí trong bình lúc này là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$13{,}1\\ \\mathrm{atm}$" },
+      { "key": "B", "text": "$3{,}0\\ \\mathrm{atm}$" },
+      { "key": "C", "text": "$4{,}0\\ \\mathrm{atm}$" },
+      { "key": "D", "text": "$2{,}5\\ \\mathrm{atm}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đổi sang nhiệt độ tuyệt đối: $T_1 = 27 + 273 = 300\\ \\mathrm{K}$, $T_2 = 177 + 273 = 450\\ \\mathrm{K}$. Quá trình đẳng tích cho $\\frac{p_1}{T_1} = \\frac{p_2}{T_2} \\Rightarrow p_2 = 2 \\times \\frac{450}{300} = 3{,}0\\ \\mathrm{atm}$.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một đoạn dây dẫn thẳng dài $l = 0{,}5\\ \\mathrm{m}$ mang dòng điện $I = 4\\ \\mathrm{A}$ đặt trong từ trường đều có cảm ứng từ $B = 0{,}2\\ \\mathrm{T}$, hợp với vectơ cảm ứng từ góc $\\alpha = 30^\\circ$. Độ lớn lực từ tác dụng lên đoạn dây bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}20\\ \\mathrm{N}$" },
+      { "key": "B", "text": "$0{,}40\\ \\mathrm{N}$" },
+      { "key": "C", "text": "$0{,}35\\ \\mathrm{N}$" },
+      { "key": "D", "text": "$0{,}10\\ \\mathrm{N}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Độ lớn lực từ tác dụng lên đoạn dây dẫn mang dòng điện: $F = B I l \\sin\\alpha = 0{,}2 \\times 4 \\times 0{,}5 \\times \\sin 30^\\circ = 0{,}4 \\times 0{,}5 = 0{,}20\\ \\mathrm{N}$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Một mẫu chất phóng xạ ban đầu nguyên chất có chu kỳ bán rã $T = 8\\ \\mathrm{ngày}$. Sau khoảng thời gian $t = 24\\ \\mathrm{ngày}$, tỷ lệ phần trăm số hạt nhân ban đầu còn lại chưa bị phân rã là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$25\\%$" },
+      { "key": "B", "text": "$33{,}3\\%$" },
+      { "key": "C", "text": "$87{,}5\\%$" },
+      { "key": "D", "text": "$12{,}5\\%$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Áp dụng định luật phóng xạ: $\\frac{N}{N_0} = 2^{-t/T} = 2^{-24/8} = 2^{-3} = \\frac{1}{8} = 12{,}5\\%$.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Theo mô hình động học phân tử chất khí lý tưởng, những phát biểu nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Các phân tử khí chuyển động hỗn loạn không ngừng; nhiệt độ càng cao thì chuyển động nhiệt càng nhanh" },
+      { "key": "B", "text": "Động năng tịnh tiến trung bình của phân tử khí lý tưởng tỷ lệ thuận với nhiệt độ tuyệt đối $T$" },
+      { "key": "C", "text": "Lực tương tác giữa các phân tử khí lý tưởng rất mạnh nên nội năng chủ yếu là thế năng tương tác phân tử" },
+      { "key": "D", "text": "Ở cùng nhiệt độ $T$, phân tử khí có khối lượng nhỏ hơn (như $\\mathrm{H_2}$) có tốc độ căn quân phương lớn hơn phân tử khí nặng hơn (như $\\mathrm{O_2}$)" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đúng (vì $\\overline{E_{\\text{đ}}} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$). C sai vì mô hình khí lý tưởng bỏ qua lực tương tác giữa các phân tử trừ khi va chạm, nên nội năng khí lý tưởng đơn nguyên tử chỉ gồm động năng phân tử.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Theo định luật Lenz về chiều dòng điện cảm ứng, dòng điện cảm ứng xuất hiện trong mạch kín luôn có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại sự biến thiên của từ thông ban đầu qua mạch.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đây chính là nội dung định luật Lenz (thể hiện qua dấu trừ trong công thức Faraday $e_c = -\\frac{\\Delta \\Phi}{\\Delta t}$), phù hợp với định luật bảo toàn năng lượng.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Sóng dọc là sóng cơ có các phần tử môi trường dao động theo phương vuông góc với phương truyền sóng và không truyền được trong chất lỏng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Mô tả trong đề bài là của sóng ngang (chỉ truyền được trong chất rắn và trên bề mặt chất lỏng). Sóng dọc có phương dao động trùng với phương truyền sóng và truyền được trong cả chất rắn, chất lỏng và chất khí.",
+    "topic": "Dao động và sóng cơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Một khung dây dẫn phẳng kín có diện tích $S = 200\\ \\mathrm{cm^2}$ gồm $N = 100$ vòng dây đặt trong từ trường đều sao cho mặt phẳng khung dây vuông góc với vectơ cảm ứng từ. Trong thời gian $\\Delta t = 0{,}05\\ \\mathrm{s}$, cảm ứng từ tăng đều từ $0{,}1\\ \\mathrm{T}$ lên $0{,}5\\ \\mathrm{T}$. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây bằng bao nhiêu Volt ($\\mathrm{V}$)?",
+    "options": [],
+    "correctAnswer": 16,
+    "tolerance": 0,
+    "explanation": "Đổi $S = 200\\ \\mathrm{cm^2} = 0{,}02\\ \\mathrm{m^2}$. Do $\\vec{n} \\parallel \\vec{B}$ nên góc $\\alpha = 0^\\circ$ ($\\cos\\alpha = 1$). Độ lớn suất điện động cảm ứng: $|e_c| = N\\frac{|\\Delta \\Phi|}{\\Delta t} = N\\cdot S\\cdot\\frac{\\Delta B}{\\Delta t} = 100 \\times 0{,}02 \\times \\frac{0{,}5 - 0{,}1}{0{,}05} = 2 \\times 8 = 16\\ \\mathrm{V}$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Nhiệt lượng tối thiểu cần cung cấp để làm nóng chảy hoàn toàn $0{,}5\\ \\mathrm{kg}$ nước đá đang ở $-10^\\circ\\mathrm{C}$ thành nước lỏng ở $0^\\circ\\mathrm{C}$ là bao nhiêu? Biết nhiệt dung riêng của nước đá là $c_{\\text{đá}} = 2100\\ \\mathrm{J/(kg\\cdot K)}$ và nhiệt nóng chảy riêng của nước đá là $\\lambda = 3{,}34 \\times 10^5\\ \\mathrm{J/kg}$.",
+    "options": [
+      { "key": "A", "text": "$167{,}0\\ \\mathrm{kJ}$" },
+      { "key": "B", "text": "$177{,}5\\ \\mathrm{kJ}$" },
+      { "key": "C", "text": "$188{,}0\\ \\mathrm{kJ}$" },
+      { "key": "D", "text": "$10{,}5\\ \\mathrm{kJ}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nhiệt lượng gồm $2$ giai đoạn: đun nóng đá từ $-10^\\circ\\mathrm{C}$ lên $0^\\circ\\mathrm{C}$ là $Q_1 = 0{,}5 \\times 2100 \\times 10 = 10500\\ \\mathrm{J}$, và làm nóng chảy ở $0^\\circ\\mathrm{C}$ là $Q_2 = 0{,}5 \\times 334000 = 167000\\ \\mathrm{J}$. Tổng cộng $Q = 177500\\ \\mathrm{J} = 177{,}5\\ \\mathrm{kJ}$.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một bình kín có dung tích $V = 8{,}31\\ \\mathrm{lít}$ chứa $2\\ \\mathrm{mol}$ khí lý tưởng ở nhiệt độ $27^\\circ\\mathrm{C}$ ($300\\ \\mathrm{K}$). Lấy $R = 8{,}31\\ \\mathrm{J/(mol\\cdot K)}$. Áp suất của khối khí trong bình bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$3{,}0 \\times 10^5\\ \\mathrm{Pa}$" },
+      { "key": "B", "text": "$5{,}4 \\times 10^4\\ \\mathrm{Pa}$" },
+      { "key": "C", "text": "$6{,}0 \\times 10^5\\ \\mathrm{Pa}$" },
+      { "key": "D", "text": "$1{,}2 \\times 10^6\\ \\mathrm{Pa}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đổi $V = 8{,}31\\ \\mathrm{L} = 8{,}31 \\times 10^{-3}\\ \\mathrm{m^3}$. Từ phương trình Clapeyron $pV = nRT \\Rightarrow p = \\frac{2 \\times 8{,}31 \\times 300}{8{,}31 \\times 10^{-3}} = 6{,}0 \\times 10^5\\ \\mathrm{Pa}$.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một máy biến áp lý tưởng có cuộn sơ cấp gồm $1000$ vòng dây và cuộn thứ cấp gồm $250$ vòng dây. Khi đặt vào hai đầu cuộn sơ cấp điện áp xoay chiều có giá trị hiệu dụng $U_1 = 220\\ \\mathrm{V}$, điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$55\\ \\mathrm{V}$" },
+      { "key": "B", "text": "$880\\ \\mathrm{V}$" },
+      { "key": "C", "text": "$110\\ \\mathrm{V}$" },
+      { "key": "D", "text": "$440\\ \\mathrm{V}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Với máy biến áp lý tưởng khi thứ cấp để hở: $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} \\Rightarrow U_2 = 220 \\times \\frac{250}{1000} = 55\\ \\mathrm{V}$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Hạt nhân heli ${}_2^4\\mathrm{He}$ có khối lượng $m_{\\mathrm{He}} = 4{,}0015\\ \\mathrm{u}$. Cho biết $m_p = 1{,}0073\\ \\mathrm{u}$, $m_n = 1{,}0087\\ \\mathrm{u}$ và $1\\ \\mathrm{u}c^2 = 931{,}5\\ \\mathrm{MeV}$. Năng lượng liên kết riêng của hạt nhân ${}_2^4\\mathrm{He}$ gần nhất với giá trị nào?",
+    "options": [
+      { "key": "A", "text": "$28{,}41\\ \\mathrm{MeV/nuclon}$" },
+      { "key": "B", "text": "$14{,}20\\ \\mathrm{MeV/nuclon}$" },
+      { "key": "C", "text": "$5{,}68\\ \\mathrm{MeV/nuclon}$" },
+      { "key": "D", "text": "$7{,}10\\ \\mathrm{MeV/nuclon}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Độ hụt khối: $\\Delta m = 2m_p + 2m_n - m_{\\mathrm{He}} = 2(1{,}0073 + 1{,}0087) - 4{,}0015 = 0{,}0305\\ \\mathrm{u}$. Năng lượng liên kết $E_{\\text{lk}} = 0{,}0305 \\times 931{,}5 \\approx 28{,}41\\ \\mathrm{MeV}$. Năng lượng liên kết riêng: $\\varepsilon = \\frac{E_{\\text{lk}}}{4} \\approx 7{,}10\\ \\mathrm{MeV/nuclon}$.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một chất điểm dao động điều hòa với phương trình $x = 6\\cos\\left(4\\pi t - \\frac{\\pi}{3}\\right)\\ (\\mathrm{cm})$ ($t$ tính bằng giây). Tốc độ cực đại của chất điểm bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$12\\pi\\ \\mathrm{cm/s}$" },
+      { "key": "B", "text": "$24\\pi\\ \\mathrm{cm/s}$" },
+      { "key": "C", "text": "$6\\pi\\ \\mathrm{cm/s}$" },
+      { "key": "D", "text": "$96\\pi^2\\ \\mathrm{cm/s}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Từ phương trình dao động, biên độ $A = 6\\ \\mathrm{cm}$ và tần số góc $\\omega = 4\\pi\\ \\mathrm{rad/s}$. Tốc độ cực đại là $v_{\\max} = \\omega A = 4\\pi \\times 6 = 24\\pi\\ \\mathrm{cm/s}$.",
+    "topic": "Dao động và sóng cơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG về các tia phóng xạ và phản ứng hạt nhân?",
+    "options": [
+      { "key": "A", "text": "Tia $\\alpha$ là dòng hạt nhân ${}_2^4\\mathrm{He}$, có khả năng ion hóa không khí mạnh nhưng khả năng đâm xuyên yếu" },
+      { "key": "B", "text": "Tia $\\gamma$ là bức xạ điện từ có bước sóng rất ngắn và không bị lệch khi đi qua điện trường hoặc từ trường" },
+      { "key": "C", "text": "Phản ứng phân hạch là phản ứng tổng hợp hai hạt nhân rất nhẹ thành một hạt nhân nặng hơn" },
+      { "key": "D", "text": "Trong mọi phản ứng hạt nhân, tổng số nucleon ($A$) và điện tích ($Z$) luôn được bảo toàn" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đều chính xác. C sai vì phản ứng tổng hợp hai hạt nhân nhẹ thành hạt nhân nặng hơn là phản ứng nhiệt hạch, còn phân hạch là sự vỡ ra của hạt nhân nặng.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Theo công thức áp suất chất khí $p = \\frac{1}{3}\\mu m \\overline{v^2}$ của thuyết động học phân tử, nếu giữ nguyên mật độ phân tử $\\mu$ và tăng tốc độ căn quân phương $\\sqrt{\\overline{v^2}}$ của các phân tử lên $2$ lần thì áp suất chất khí tăng lên $4$ lần.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Áp suất $p$ tỷ lệ thuận với trung bình bình phương tốc độ $\\overline{v^2}$. Khi $\\sqrt{\\overline{v^2}}$ tăng $2$ lần thì $\\overline{v^2}$ tăng $4$ lần, nên với $\\mu$ và $m$ không đổi thì $p$ tăng $4$ lần.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Trên mặt chất lỏng tại hai điểm $A$ và $B$ cách nhau $20\\ \\mathrm{cm}$ có hai nguồn sóng kết hợp dao động cùng pha với tần số $f = 20\\ \\mathrm{Hz}$. Tốc độ truyền sóng trên mặt chất lỏng là $v = 80\\ \\mathrm{cm/s}$. Trên đoạn thẳng nối hai nguồn $AB$ (không tính hai điểm $A, B$), có tất cả bao nhiêu điểm dao động với biên độ cực đại?",
+    "options": [],
+    "correctAnswer": 9,
+    "tolerance": 0,
+    "explanation": "Bước sóng $\\lambda = \\frac{v}{f} = \\frac{80}{20} = 4\\ \\mathrm{cm}$. Do hai nguồn cùng pha, các cực đại trên khoảng $(A, B)$ thỏa $-AB < k\\lambda < AB \\Leftrightarrow -20 < 4k < 20 \\Leftrightarrow -5 < k < 5$. Vậy $k \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}$, gồm $9$ điểm.",
+    "topic": "Dao động và sóng cơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một khối khí lý tưởng xác định biến đổi từ trạng thái $1$ có $p_1 = 2{,}0 \\times 10^5\\ \\mathrm{Pa}$, $V_1 = 3\\ \\mathrm{L}$, $T_1 = 300\\ \\mathrm{K}$ sang trạng thái $2$ có thể tích $V_2 = 6\\ \\mathrm{L}$ và nhiệt độ $T_2 = 450\\ \\mathrm{K}$. Áp suất $p_2$ của khí ở trạng thái $2$ là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$3{,}0 \\times 10^5\\ \\mathrm{Pa}$" },
+      { "key": "B", "text": "$1{,}0 \\times 10^5\\ \\mathrm{Pa}$" },
+      { "key": "C", "text": "$1{,}5 \\times 10^5\\ \\mathrm{Pa}$" },
+      { "key": "D", "text": "$2{,}0 \\times 10^5\\ \\mathrm{Pa}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Áp dụng phương trình trạng thái khí lý tưởng: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2} \\Rightarrow p_2 = p_1 \\cdot \\frac{V_1}{V_2} \\cdot \\frac{T_2}{T_1} = 2{,}0 \\times 10^5 \\times \\frac{3}{6} \\times \\frac{450}{300} = 1{,}5 \\times 10^5\\ \\mathrm{Pa}$.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Một thanh kim loại thẳng dài $l = 0{,}4\\ \\mathrm{m}$ chuyển động tịnh tiến đều với tốc độ $v = 5\\ \\mathrm{m/s}$ theo phương vuông góc với thanh và vuông góc với các đường sức của một từ trường đều có cảm ứng từ $B = 0{,}6\\ \\mathrm{T}$. Độ lớn suất điện động cảm ứng xuất hiện giữa hai đầu thanh là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$1{,}2\\ \\mathrm{V}$" },
+      { "key": "B", "text": "$0{,}6\\ \\mathrm{V}$" },
+      { "key": "C", "text": "$2{,}4\\ \\mathrm{V}$" },
+      { "key": "D", "text": "$3{,}0\\ \\mathrm{V}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Suất điện động cảm ứng trên thanh dẫn chuyển động cắt đường sức từ: $|e| = B l v \\sin 90^\\circ = 0{,}6 \\times 0{,}4 \\times 5 = 1{,}2\\ \\mathrm{V}$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Hạt nhân ${}_{84}^{210}\\mathrm{Po}$ đứng yên phóng xạ $\\alpha$ tạo thành hạt nhân chì: ${}_{84}^{210}\\mathrm{Po} \\rightarrow {}_2^4\\mathrm{He} + {}_{82}^{206}\\mathrm{Pb}$, tỏa ra tổng năng lượng $\\Delta E = 5{,}40\\ \\mathrm{MeV}$ (bỏ qua bức xạ $\\gamma$). Lấy khối lượng các hạt nhân theo đơn vị $\\mathrm{u}$ xấp xỉ bằng số khối của chúng. Động năng của hạt $\\alpha$ bay ra bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0{,}10\\ \\mathrm{MeV}$" },
+      { "key": "B", "text": "$5{,}30\\ \\mathrm{MeV}$" },
+      { "key": "C", "text": "$2{,}70\\ \\mathrm{MeV}$" },
+      { "key": "D", "text": "$5{,}40\\ \\mathrm{MeV}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Do hạt nhân mẹ đứng yên, bảo toàn động lượng cho $m_{\\alpha} K_{\\alpha} = m_{\\mathrm{Pb}} K_{\\mathrm{Pb}}$, kết hợp $K_{\\alpha} + K_{\\mathrm{Pb}} = \\Delta E$ suy ra $K_{\\alpha} = \\frac{m_{\\mathrm{Pb}}}{m_{\\alpha} + m_{\\mathrm{Pb}}}\\Delta E = \\frac{206}{4 + 206} \\times 5{,}40 \\approx 5{,}30\\ \\mathrm{MeV}$.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Thả $200\\ \\mathrm{g}$ nước đá ở $0^\\circ\\mathrm{C}$ vào một bình cách nhiệt chứa $500\\ \\mathrm{g}$ nước lỏng ở $60^\\circ\\mathrm{C}$. Cho nhiệt dung riêng của nước là $c = 4200\\ \\mathrm{J/(kg\\cdot K)}$ và nhiệt nóng chảy riêng của nước đá là $\\lambda = 3{,}36 \\times 10^5\\ \\mathrm{J/kg}$. Nhiệt độ cân bằng nhiệt trong bình bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$0^\\circ\\mathrm{C}$" },
+      { "key": "B", "text": "$10^\\circ\\mathrm{C}$" },
+      { "key": "C", "text": "$30^\\circ\\mathrm{C}$" },
+      { "key": "D", "text": "$20^\\circ\\mathrm{C}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Nhiệt lượng làm nóng chảy hết $0{,}2\\ \\mathrm{kg}$ đá là $0{,}2 \\times 3{,}36\\times 10^5 = 67200\\ \\mathrm{J}$, nhỏ hơn nhiệt lượng tối đa nước có thể tỏa khi hạ về $0^\\circ\\mathrm{C}$ ($0{,}5 \\times 4200 \\times 60 = 126000\\ \\mathrm{J}$), nên đá tan hết. Phương trình cân bằng nhiệt: $0{,}2\\lambda + 0{,}2 c (t - 0) = 0{,}5 c (60 - t) \\Rightarrow 16 + 0{,}2t = 30 - 0{,}5t \\Rightarrow t = 20^\\circ\\mathrm{C}$.",
+    "topic": "Vật lý nhiệt",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Một khung dây dẫn phẳng gồm $N$ vòng dây có diện tích $S$ quay đều với tốc độ góc $\\omega$ quanh trục đối xứng nằm trong mặt phẳng khung, đặt trong từ trường đều có vectơ cảm ứng từ $\\vec{B}$ vuông góc với trục quay. Những phát biểu nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Suất điện động xuất hiện trong khung là suất điện động xoay chiều biến thiên điều hòa theo thời gian" },
+      { "key": "B", "text": "Từ thông cực đại qua khung là $\\Phi_0 = NBS$, còn suất điện động cực đại là $E_0 = \\omega NBS$" },
+      { "key": "C", "text": "Tại thời điểm từ thông qua khung đạt cực đại thì độ lớn suất điện động cảm ứng cũng đạt cực đại" },
+      { "key": "D", "text": "Giá trị hiệu dụng của suất điện động xoay chiều là $E = \\frac{E_0}{\\sqrt{2}}$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đều đúng theo lý thuyết máy phát điện xoay chiều. C sai vì $e = -\\Phi'(t)$ vuông pha với $\\Phi$, nên khi từ thông đạt cực đại thì $e = 0$.",
+    "topic": "Từ trường và cảm ứng điện từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét một mẫu chất phóng xạ nguyên chất ban đầu chứa $N_0$ hạt nhân, có chu kỳ bán rã $T$. Những nhận định nào sau đây ĐÚNG?",
+    "options": [
+      { "key": "A", "text": "Số hạt nhân đã bị phân rã sau khoảng thời gian $t$ là $\\Delta N = N_0\\left(1 - 2^{-t/T}\\right)$" },
+      { "key": "B", "text": "Hằng số phóng xạ $\\lambda$ liên hệ với chu kỳ bán rã theo công thức $\\lambda = \\frac{\\ln 2}{T}$" },
+      { "key": "C", "text": "Độ phóng xạ $H$ của mẫu tăng dần theo thời gian vì số hạt nhân con tạo thành ngày càng nhiều" },
+      { "key": "D", "text": "Chu kỳ bán rã $T$ thay đổi đáng kể khi ta nung nóng hoặc tăng áp suất tác dụng lên mẫu phóng xạ" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "A và B là các công thức chuẩn xác của định luật phóng xạ. C sai vì độ phóng xạ $H(t) = \\lambda N(t) = H_0 e^{-\\lambda t}$ giảm dần theo quy luật hàm mũ. D sai vì quá trình phóng xạ có tính tự phát thuộc bản chất hạt nhân, không phụ thuộc các tác nhân vật lý/hóa học bên ngoài thông thường.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khi nén đẳng nhiệt một khối khí lý tưởng từ thể tích $V$ xuống thể tích $\\frac{V}{2}$, áp suất của khí tăng gấp đôi là do mật độ phân tử khí tăng gấp đôi trong khi động năng tịnh tiến trung bình của mỗi phân tử không đổi.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Từ hệ thức $p = \\frac{2}{3}\\mu \\overline{E_{\\text{đ}}}$, khi nhiệt độ không đổi thì $\\overline{E_{\\text{đ}}} = \\frac{3}{2}kT$ không đổi; thể tích giảm một nửa làm mật độ phân tử $\\mu = \\frac{N}{V}$ tăng gấp đôi nên áp suất $p$ tăng gấp đôi.",
+    "topic": "Khí lý tưởng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Một mẫu chất phóng xạ ban đầu nguyên chất là ${}_{84}^{210}\\mathrm{Po}$ có chu kỳ bán rã $T = 138\\ \\mathrm{ngày}$. Mỗi hạt nhân $\\mathrm{Po}$ phóng xạ $\\alpha$ biến thành $1$ hạt nhân chì ${}_{82}^{206}\\mathrm{Pb}$ bền. Sau thời gian $t = 276\\ \\mathrm{ngày}$, tỷ số giữa số hạt nhân chì ${}_{82}^{206}\\mathrm{Pb}$ tạo thành và số hạt nhân ${}_{84}^{210}\\mathrm{Po}$ còn lại bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Vì $t = 276 = 2T$, số hạt nhân poloni còn lại là $N_{\\mathrm{Po}} = N_0 \\cdot 2^{-2} = \\frac{1}{4}N_0$. Số hạt nhân chì sinh ra bằng số hạt poloni đã phân rã: $N_{\\mathrm{Pb}} = N_0 - N_{\\mathrm{Po}} = \\frac{3}{4}N_0$. Do đó tỷ số $\\frac{N_{\\mathrm{Pb}}}{N_{\\mathrm{Po}}} = \\frac{3/4}{1/4} = 3$.",
+    "topic": "Vật lý hạt nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

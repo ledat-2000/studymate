@@ -1,0 +1,813 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tập xác định của hàm hai biến $z = \\ln(4 - x^2 - y^2) + \\sqrt{x}$ là tập các điểm $(x, y) \\in \\mathbb{R}^2$ thỏa mãn:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x \\ge 0$ và $x^2 + y^2 \\le 4$"
+      },
+      {
+        "key": "B",
+        "text": "$x > 0$ và $x^2 + y^2 < 4$"
+      },
+      {
+        "key": "C",
+        "text": "$x \\ge 0$ và $x^2 + y^2 < 4$"
+      },
+      {
+        "key": "D",
+        "text": "$x \\ge 0$ và $x^2 + y^2 > 4$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Điều kiện xác định gồm biểu thức trong $\\ln$ phải dương ($4 - x^2 - y^2 > 0 \\iff x^2 + y^2 < 4$) và biểu thức dưới căn bậc hai phải không âm ($x \\ge 0$).",
+    "topic": "Tập xác định hàm nhiều biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho hàm số $f(x, y) = x^3 y + e^{2x - y}$. Giá trị đạo hàm riêng $\\frac{\\partial f}{\\partial x}(1, 2)$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6$"
+      },
+      {
+        "key": "B",
+        "text": "$7$"
+      },
+      {
+        "key": "C",
+        "text": "$5$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Coi $y$ là hằng số và đạo hàm theo $x$: $\\frac{\\partial f}{\\partial x} = 3x^2 y + 2e^{2x - y}$. Tại $(1, 2)$, ta có $\\frac{\\partial f}{\\partial x}(1, 2) = 3\\cdot 1^2\\cdot 2 + 2e^{2 - 2} = 6 + 2 = 8$.",
+    "topic": "Đạo hàm riêng cấp một",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Vi phân toàn phần cấp một $dz(1, 2)$ của hàm số $z = x^2 + 3xy - y^2$ tại điểm $(1, 2)$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\,dx - dy$"
+      },
+      {
+        "key": "B",
+        "text": "$8\\,dx + dy$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\,dx - 4\\,dy$"
+      },
+      {
+        "key": "D",
+        "text": "$6\\,dx - 3\\,dy$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ta có $z'_x = 2x + 3y \\implies z'_x(1, 2) = 8$ và $z'_y = 3x - 2y \\implies z'_y(1, 2) = -1$. Vậy $dz(1, 2) = 8\\,dx - dy$.",
+    "topic": "Vi phân toàn phần",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Đổi thứ tự lấy tích phân của tích phân lặp $I = \\int_0^1 dx \\int_x^1 f(x, y)\\,dy$ (với $f$ liên tục) ta được:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\int_0^1 dy \\int_y^1 f(x, y)\\,dx$"
+      },
+      {
+        "key": "B",
+        "text": "$\\int_0^1 dy \\int_0^1 f(x, y)\\,dx$"
+      },
+      {
+        "key": "C",
+        "text": "$\\int_0^1 dy \\int_0^y f(x, y)\\,dx$"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_0^1 dy \\int_0^{1-y} f(x, y)\\,dx$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Miền lấy tích phân $D$ được mô tả bởi $0 \\le x \\le 1$ và $x \\le y \\le 1$. Biểu diễn lại theo $y$ trước, $x$ sau: $0 \\le y \\le 1$ và $0 \\le x \\le y$. Do đó $I = \\int_0^1 dy \\int_0^y f(x, y)\\,dx$.",
+    "topic": "Đổi thứ tự tích phân kép",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tích phân đường loại 1 $I = \\int_C (x + y)\\,ds$, trong đó $C$ là đoạn thẳng nối gốc tọa độ $O(0, 0)$ với điểm $A(3, 4)$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{35}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$35$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{25}{2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tham số hóa đoạn $OA$: $x = 3t, y = 4t$ với $t \\in [0, 1]$, suy ra $ds = \\sqrt{3^2 + 4^2}\\,dt = 5\\,dt$. Khi đó $I = \\int_0^1 (3t + 4t) \\cdot 5\\,dt = 35\\int_0^1 t\\,dt = \\frac{35}{2}$.",
+    "topic": "Tích phân đường loại 1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm vô hướng $u(x, y, z) = x^2 + 2y^2 + 3z^2$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Véctơ gradient của $u$ tại điểm $(1, 1, 1)$ là $\\nabla u(1, 1, 1) = (2, 4, 6)$."
+      },
+      {
+        "key": "B",
+        "text": "Đạo hàm riêng hỗn hợp $\\frac{\\partial^2 u}{\\partial x \\partial y} = 0$."
+      },
+      {
+        "key": "C",
+        "text": "Mặt mức $u(x, y, z) = 6$ là một mặt cầu tâm $O$."
+      },
+      {
+        "key": "D",
+        "text": "Véctơ pháp tuyến của mặt mức $u(x, y, z) = 6$ tại $(1, 1, 1)$ cùng phương với $(1, 2, 3)$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Ta có $\\nabla u = (2x, 4y, 6z) \\implies \\nabla u(1,1,1) = (2, 4, 6)$ cùng phương với $(1, 2, 3)$ (A, D đúng). Do các biến tách rời nên $\\frac{\\partial^2 u}{\\partial x \\partial y} = 0$ (B đúng). Mặt $x^2 + 2y^2 + 3z^2 = 6$ là mặt ellipsoid, không phải mặt cầu (C sai).",
+    "topic": "Gradient và mặt mức",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu hàm hai biến $f(x, y)$ tồn tại cả hai đạo hàm riêng $f'_x(x_0, y_0)$ và $f'_y(x_0, y_0)$ tại điểm $(x_0, y_0)$ thì $f(x, y)$ chắc chắn liên tục tại $(x_0, y_0)$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Với hàm nhiều biến, sự tồn tại các đạo hàm riêng tại một điểm không suy ra tính liên tục tại điểm đó. Phản ví dụ: $f(x, y) = \\frac{xy}{x^2+y^2}$ tại $(x,y) \\ne (0,0)$ và $f(0,0)=0$ có $f'_x(0,0) = f'_y(0,0) = 0$ nhưng không liên tục tại $(0,0)$.",
+    "topic": "Liên tục và đạo hàm riêng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Tính giá trị tích phân kép $I = \\iint_D (x + 2y)\\,dx\\,dy$ trên hình chữ nhật $D = [0, 2] \\times [0, 1]$.",
+    "options": [],
+    "correctAnswer": 4,
+    "tolerance": 0,
+    "explanation": "Tính lặp theo $y$ trước rồi $x$: $I = \\int_0^2 \\left(\\int_0^1 (x + 2y)\\,dy\\right)dx = \\int_0^2 \\left[xy + y^2\\right]_0^1 dx = \\int_0^2 (x + 1)\\,dx = \\left[\\frac{x^2}{2} + x\\right]_0^2 = 2 + 2 = 4$.",
+    "topic": "Tích phân kép",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Phương trình $x^3 + y^3 - 3xy = 1$ xác định hàm ẩn $y = y(x)$ trong một lân cận điểm $(0, 1)$. Giá trị $y'(0)$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Đặt $F(x, y) = x^3 + y^3 - 3xy - 1$. Ta có $F'_x = 3x^2 - 3y$ và $F'_y = 3y^2 - 3x$. Tại $(0, 1)$, $F'_x(0,1) = -3$ và $F'_y(0,1) = 3 \\ne 0$. Suy ra $y'(0) = -\\frac{F'_x(0,1)}{F'_y(0,1)} = -\\frac{-3}{3} = 1$.",
+    "topic": "Đạo hàm hàm ẩn",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Khảo sát cực trị tự do của hàm số $f(x, y) = x^3 + y^3 - 3xy$. Kết luận nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hàm số đạt cực đại tại $(0, 0)$ và cực tiểu tại $(1, 1)$."
+      },
+      {
+        "key": "B",
+        "text": "Hàm số đạt cực tiểu tại $(1, 1)$ với giá trị cực tiểu $f_{CT} = -1$; điểm $(0, 0)$ không phải điểm cực trị."
+      },
+      {
+        "key": "C",
+        "text": "Hàm số đạt cực đại tại $(1, 1)$ với giá trị cực đại $f_{CĐ} = -1$."
+      },
+      {
+        "key": "D",
+        "text": "Hàm số không có điểm cực trị nào trên $\\mathbb{R}^2$."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Giải $f'_x = 3x^2 - 3y = 0, f'_y = 3y^2 - 3x = 0$ được hai điểm dừng $O(0, 0)$ và $M(1, 1)$. Tính $r = 6x, s = -3, t = 6y$. Tại $O(0,0)$: $rt - s^2 = -9 < 0$ (điểm yên ngựa). Tại $M(1,1)$: $rt - s^2 = 36 - 9 = 27 > 0$ và $r = 6 > 0$, nên $M(1, 1)$ là điểm cực tiểu với $f(1, 1) = -1$.",
+    "topic": "Cực trị tự do hàm nhiều biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Sử dụng tọa độ cực để tính tích phân kép $I = \\iint_D \\sqrt{x^2 + y^2}\\,dx\\,dy$, với miền $D = \\{(x, y) : x^2 + y^2 \\le 4,\\ y \\ge 0\\}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{8\\pi}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{4\\pi}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{16\\pi}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\pi$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đặt $x = r\\cos\\varphi, y = r\\sin\\varphi$ với Jacobian $r$. Miền $D$ là nửa hình tròn trên nên $0 \\le \\varphi \\le \\pi$ và $0 \\le r \\le 2$. Khi đó $I = \\int_0^\\pi d\\varphi \\int_0^2 r \\cdot r\\,dr = \\pi \\cdot \\left.\\frac{r^3}{3}\\right|_0^2 = \\frac{8\\pi}{3}$.",
+    "topic": "Tích phân kép tọa độ cực",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng công thức Green để tính tích phân đường loại 2 $I = \\oint_C (2x - y)\\,dx + (x + 3y)\\,dy$, với $C$ là đường tròn $x^2 + y^2 = 4$ định hướng dương.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$8\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đặt $P = 2x - y, Q = x + 3y$. Ta có $\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 1 - (-1) = 2$. Theo công thức Green, $I = \\iint_{x^2+y^2 \\le 4} 2\\,dx\\,dy = 2 \\cdot \\pi \\cdot 2^2 = 8\\pi$.",
+    "topic": "Công thức Green",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm giá trị tham số $a$ để tích phân đường $I = \\int_C (x^2 + ay)\\,dx + (2x - y^2)\\,dy$ không phụ thuộc vào đường đi trong toàn mặt phẳng $\\mathbb{R}^2$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a = 2$"
+      },
+      {
+        "key": "B",
+        "text": "$a = 1$"
+      },
+      {
+        "key": "C",
+        "text": "$a = -2$"
+      },
+      {
+        "key": "D",
+        "text": "$a = 0$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vì $\\mathbb{R}^2$ đơn liên và $P, Q \\in C^1(\\mathbb{R}^2)$, điều kiện cần và đủ để tích phân không phụ thuộc đường đi là $\\frac{\\partial P}{\\partial y} = \\frac{\\partial Q}{\\partial x}$, tức là $a = 2$.",
+    "topic": "Tích phân không phụ thuộc đường đi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho hàm $z = f(x, y)$ khả vi trên $\\mathbb{R}^2$, đặt $u(t) = f(t^2, e^t)$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u'(t) = 2t\\,f'_x(t^2, e^t) + e^t\\,f'_y(t^2, e^t)$."
+      },
+      {
+        "key": "B",
+        "text": "Đạo hàm của $f$ theo hướng $\\vec{l} = \\left(\\frac{3}{5}, \\frac{4}{5}\\right)$ tại $M$ là $\\frac{3}{5}f'_x(M) + \\frac{4}{5}f'_y(M)$."
+      },
+      {
+        "key": "C",
+        "text": "Nếu $\\nabla f(M) = \\vec{0}$ thì $M$ chắc chắn là điểm cực trị của $f$."
+      },
+      {
+        "key": "D",
+        "text": "Giá trị lớn nhất của đạo hàm theo hướng của $f$ tại $M$ bằng $\\|\\nabla f(M)\\|$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "A đúng theo quy tắc đạo hàm hàm hợp. B đúng vì $\\vec{l}$ đã là véctơ đơn vị ($\\sqrt{(3/5)^2+(4/5)^2}=1$). D đúng vì $\\frac{\\partial f}{\\partial l}(M) = \\nabla f(M) \\cdot \\vec{u}_l \\le \\|\\nabla f(M)\\|$. C sai vì điểm dừng $\\nabla f(M)=\\vec{0}$ có thể là điểm yên ngựa.",
+    "topic": "Đạo hàm hàm hợp và đạo hàm theo hướng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai (Định lý Schwarz): Nếu hai đạo hàm riêng cấp hai hỗn hợp $f''_{xy}$ và $f''_{yx}$ tồn tại và liên tục trong một lân cận của điểm $(x_0, y_0)$ thì $f''_{xy}(x_0, y_0) = f''_{yx}(x_0, y_0)$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Đây chính là phát biểu chuẩn của định lý Schwarz về tính đối xứng của đạo hàm riêng hỗn hợp khi chúng liên tục trong lân cận điểm xét.",
+    "topic": "Đạo hàm riêng cấp cao",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Tính tích phân bội ba $I = \\iiint_V 2(x + y + z)\\,dx\\,dy\\,dz$ với $V$ là tứ diện xác định bởi $x \\ge 0,\\ y \\ge 0,\\ z \\ge 0$ và $x + y + z \\le 1$.",
+    "options": [],
+    "correctAnswer": 0.25,
+    "tolerance": 0.01,
+    "explanation": "Do tính đối xứng của miền $V$ theo $x, y, z$, ta có $\\iiint_V x\\,dV = \\int_0^1 x\\left(\\iint_{y\\ge 0, z\\ge 0, y+z \\le 1-x} dy\\,dz\\right)dx = \\int_0^1 x\\frac{(1-x)^2}{2}\\,dx = \\frac{1}{2}\\left(\\frac{1}{2} - \\frac{2}{3} + \\frac{1}{4}\\right) = \\frac{1}{24}$. Vậy $I = 2 \\cdot 3 \\cdot \\frac{1}{24} = \\frac{1}{4} = 0.25$.",
+    "topic": "Tích phân bội ba",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Sử dụng phương pháp nhân tử Lagrange tìm giá trị lớn nhất của hàm $f(x, y) = xy$ với điều kiện $x^2 + 4y^2 = 8$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\sqrt{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Xét hàm Lagrange $L = xy + \\lambda(x^2 + 4y^2 - 8)$. Hệ điều kiện dừng: $y + 2\\lambda x = 0$ và $x + 8\\lambda y = 0$, suy ra $x^2 = 4y^2$. Thay vào ràng buộc $x^2 + 4y^2 = 8 \\implies x^2 = 4, y^2 = 1$. Do đó $\\max(xy) = 2\\cdot 1 = 2$.",
+    "topic": "Cực trị có điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Sử dụng tọa độ cầu tính tích phân bội ba $I = \\iiint_\\Omega (x^2 + y^2 + z^2)\\,dx\\,dy\\,dz$, trong đó $\\Omega$ là nửa hình cầu $x^2 + y^2 + z^2 \\le 1,\\ z \\ge 0$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{4\\pi}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2\\pi}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2\\pi}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{5}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Trong tọa độ cầu $(r, \\theta, \\varphi)$ với $dV = r^2\\sin\\theta\\,dr\\,d\\theta\\,d\\varphi$, miền nửa cầu trên ứng với $\\varphi \\in [0, 2\\pi],\\ \\theta \\in [0, \\pi/2],\\ r \\in [0, 1]$. Suy ra $I = \\int_0^{2\\pi} d\\varphi \\int_0^{\\pi/2}\\sin\\theta\\,d\\theta \\int_0^1 r^4\\,dr = 2\\pi \\cdot 1 \\cdot \\frac{1}{5} = \\frac{2\\pi}{5}$.",
+    "topic": "Tích phân bội ba tọa độ cầu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tích phân mặt loại 1 $I = \\iint_S z\\,dS$, trong đó $S$ là phần mặt nón $z = \\sqrt{x^2 + y^2}$ giới hạn bởi $0 \\le z \\le 2$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{8\\sqrt{2}\\pi}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{16\\pi}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{16\\sqrt{2}\\pi}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\sqrt{2}\\pi$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trên $z = \\sqrt{x^2+y^2}$, ta có $z'_x = \\frac{x}{\\sqrt{x^2+y^2}},\\ z'_y = \\frac{y}{\\sqrt{x^2+y^2}} \\implies dS = \\sqrt{1 + (z'_x)^2 + (z'_y)^2}\\,dx\\,dy = \\sqrt{2}\\,dx\\,dy$. Hình chiếu của $S$ xuống $Oxy$ là $x^2+y^2 \\le 4$. Chuyển sang tọa độ cực: $I = \\sqrt{2}\\int_0^{2\\pi} d\\varphi \\int_0^2 r \\cdot r\\,dr = \\frac{16\\sqrt{2}\\pi}{3}$.",
+    "topic": "Tích phân mặt loại 1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng công thức Ostrogradsky tính thông lượng $\\Phi = \\iint_S x^3\\,dy\\,dz + y^3\\,dz\\,dx + z^3\\,dx\\,dy$ hướng ra phía ngoài qua mặt cầu $S: x^2 + y^2 + z^2 = 1$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{4\\pi}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{12\\pi}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$4\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3\\pi}{5}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Theo công thức Ostrogradsky, $\\Phi = \\iiint_{V} (3x^2 + 3y^2 + 3z^2)\\,dV$ với $V$ là hình cầu đơn vị. Đổi sang tọa độ cầu: $\\Phi = 3\\int_0^{2\\pi} d\\varphi \\int_0^\\pi \\sin\\theta\\,d\\theta \\int_0^1 r^4\\,dr = 3 \\cdot 2\\pi \\cdot 2 \\cdot \\frac{1}{5} = \\frac{12\\pi}{5}$.",
+    "topic": "Công thức Ostrogradsky",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét hàm số $f(x, y) = \\begin{cases} \\dfrac{x^2 y}{x^4 + y^2}, & (x, y) \\ne (0, 0) \\\\ 0, & (x, y) = (0, 0) \\end{cases}$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giới hạn của $f(x, y)$ khi $(x, y) \\to (0, 0)$ dọc theo mọi đường thẳng $y = kx$ đều bằng $0$."
+      },
+      {
+        "key": "B",
+        "text": "Giới hạn của $f(x, y)$ khi $(x, y) \\to (0, 0)$ dọc theo đường parabol $y = x^2$ bằng $\\frac{1}{2}$."
+      },
+      {
+        "key": "C",
+        "text": "Hàm số $f(x, y)$ liên tục tại điểm $(0, 0)$."
+      },
+      {
+        "key": "D",
+        "text": "Hàm số $f(x, y)$ khả vi tại điểm $(0, 0)$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Dọc đường $y = kx$, $f(x, kx) = \\frac{kx^3}{x^4 + k^2 x^2} = \\frac{kx}{x^2 + k^2} \\to 0$ khi $x \\to 0$ (với $k=0$ hàm cũng bằng $0$), nên A đúng. Dọc parabol $y = x^2$, $f(x, x^2) = \\frac{x^4}{2x^4} = \\frac{1}{2}$ (B đúng). Vì giới hạn theo các đường khác nhau cho kết quả khác nhau nên $\\lim_{(x,y)\\to(0,0)} f(x,y)$ không tồn tại, hàm không liên tục và do đó không khả vi tại $(0,0)$ (C, D sai).",
+    "topic": "Giới hạn và liên tục hàm nhiều biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Xét trường véctơ $\\vec{F}(x, y, z) = (yz,\\ xz,\\ xy)$ trong không gian $\\mathbb{R}^3$. Những khẳng định nào sau đây **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\operatorname{rot}\\vec{F} = \\vec{0}$ trên toàn bộ $\\mathbb{R}^3$."
+      },
+      {
+        "key": "B",
+        "text": "$\\operatorname{div}\\vec{F} = 0$ trên toàn bộ $\\mathbb{R}^3$."
+      },
+      {
+        "key": "C",
+        "text": "$\\vec{F}$ là trường thế với một hàm thế vị là $u(x, y, z) = xyz$."
+      },
+      {
+        "key": "D",
+        "text": "Lưu số của $\\vec{F}$ dọc theo đường tròn đơn vị nằm trong mặt phẳng $Oxy$ khác $0$."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Ta có $\\operatorname{div}\\vec{F} = \\frac{\\partial(yz)}{\\partial x} + \\frac{\\partial(xz)}{\\partial y} + \\frac{\\partial(xy)}{\\partial z} = 0$ (B đúng) và $\\operatorname{rot}\\vec{F} = (x-x,\\ y-y,\\ z-z) = \\vec{0}$ (A đúng). Rõ ràng $\\nabla(xyz) = (yz, xz, xy) = \\vec{F}$ nên $\\vec{F}$ là trường thế (C đúng), kéo theo lưu số dọc mọi chu tuyến kín đều bằng $0$ (D sai).",
+    "topic": "Trường véctơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Có thể áp dụng trực tiếp công thức Green $\\oint_{\\partial D^+} P\\,dx + Q\\,dy = \\iint_D \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)dx\\,dy$ cho trường $\\vec{F} = \\left(\\frac{-y}{x^2+y^2},\\ \\frac{x}{x^2+y^2}\\right)$ trên hình tròn $D: x^2 + y^2 \\le 1$ để kết luận tích phân đường dọc đường tròn $x^2 + y^2 = 1$ bằng $0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Mặc dù $\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 0$ tại mọi $(x, y) \\ne (0, 0)$, nhưng $P$ và $Q$ không xác định (kỳ dị) tại điểm $(0, 0)$ nằm bên trong miền $D$, nên không thỏa mãn điều kiện của định lý Green trên toàn $D$. Thực tế tính trực tiếp tích phân trên đường tròn đơn vị thu được $2\\pi \\ne 0$.",
+    "topic": "Điều kiện áp dụng công thức Green",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Tính tích phân đường loại 2 $I = \\oint_C (x^2 + y)\\,dx + (2x - y^2)\\,dy$, trong đó $C$ là biên định hướng dương của tam giác có các đỉnh $O(0, 0),\\ A(2, 0),\\ B(0, 3)$.",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Áp dụng công thức Green trên miền tam giác $D = \\triangle OAB$: $\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y} = 2 - 1 = 1$. Do đó $I = \\iint_D 1\\,dx\\,dy = S_{\\triangle OAB} = \\frac{1}{2}\\cdot 2\\cdot 3 = 3$.",
+    "topic": "Công thức Green",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét hàm hai biến $f(x, y) = \\sqrt[3]{x^3 + y^3}$ tại gốc tọa độ $(0, 0)$. Kết luận nào sau đây là **đúng**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f$ liên tục và có cả hai đạo hàm riêng tại $(0, 0)$, nhưng $f$ không khả vi tại $(0, 0)$."
+      },
+      {
+        "key": "B",
+        "text": "$f$ có cả hai đạo hàm riêng tại $(0, 0)$ và $f$ khả vi tại $(0, 0)$."
+      },
+      {
+        "key": "C",
+        "text": "$f$ không liên tục tại $(0, 0)$ nên không có đạo hàm riêng tại $(0, 0)$."
+      },
+      {
+        "key": "D",
+        "text": "$f$ chỉ có đạo hàm riêng theo $x$, không có đạo hàm riêng theo $y$ tại $(0, 0)$."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dễ thấy $\\lim_{(x,y)\\to(0,0)} \\sqrt[3]{x^3+y^3} = 0 = f(0,0)$ nên $f$ liên tục tại $(0,0)$. Tính trực tiếp: $f'_x(0,0) = \\lim_{h\\to 0}\\frac{\\sqrt[3]{h^3}}{h} = 1$ và tương tự $f'_y(0,0) = 1$. Tuy nhiên nếu xét số gia dọc hướng $h = k > 0$: $\\frac{f(h,h) - f(0,0) - h - h}{\\sqrt{2h^2}} = \\frac{\\sqrt[3]{2} - 2}{\\sqrt{2}} \\ne 0$, nên $f$ không khả vi tại $(0, 0)$.",
+    "topic": "Tính khả vi hàm nhiều biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng công thức Stokes tính tích phân đường $I = \\oint_C y\\,dx + z\\,dy + x\\,dz$, trong đó $C$ là đường tròn giao tuyến của mặt cầu $x^2 + y^2 + z^2 = 1$ và mặt phẳng $x + y + z = 0$, định hướng ngược chiều kim đồng hồ khi nhìn từ phía dương của trục $Oz$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{3}\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\sqrt{3}\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac{\\pi}{\\sqrt{3}}$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\pi$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Với $\\vec{F} = (y, z, x)$, ta có $\\operatorname{rot}\\vec{F} = (-1, -1, -1)$. Chọn mặt $S$ là hình tròn tâm $O$ bán kính $R = 1$ trên mặt phẳng $x + y + z = 0$, có diện tích $\\pi$ và pháp tuyến đơn vị hướng lên (cùng dấu thành phần $z > 0$) là $\\vec{n} = \\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$. Theo Stokes: $I = \\iint_S (\\operatorname{rot}\\vec{F}\\cdot\\vec{n})\\,dS = -\\frac{3}{\\sqrt{3}}\\cdot\\pi = -\\sqrt{3}\\pi$.",
+    "topic": "Công thức Stokes",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính thể tích vật thể $\\Omega$ nằm bên trong mặt cầu $x^2 + y^2 + z^2 = 2z$ và phía trên mặt nón $z = \\sqrt{x^2 + y^2}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4\\pi}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Trong tọa độ cầu, mặt cầu $x^2 + y^2 + z^2 = 2z$ có phương trình $r = 2\\cos\\theta$, còn mặt nón $z = \\sqrt{x^2+y^2}$ ứng với $\\theta = \\frac{\\pi}{4}$. Suy ra $V = \\int_0^{2\\pi} d\\varphi \\int_0^{\\pi/4} \\sin\\theta\\,d\\theta \\int_0^{2\\cos\\theta} r^2\\,dr = 2\\pi \\int_0^{\\pi/4} \\frac{8}{3}\\cos^3\\theta\\sin\\theta\\,d\\theta = \\frac{16\\pi}{3}\\left[-\\frac{\\cos^4\\theta}{4}\\right]_0^{\\pi/4} = \\frac{4\\pi}{3}\\left(1 - \\frac{1}{4}\\right) = \\pi$.",
+    "topic": "Thể tích vật thể bằng tích phân bội ba",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính tích phân phụ thuộc tham số $I(a) = \\int_0^1 \\frac{x^a - 1}{\\ln x}\\,dx$ với $a > -1$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln(a + 1)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{a + 1}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\ln a$"
+      },
+      {
+        "key": "D",
+        "text": "$e^a - 1$"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đạo hàm theo tham số $a$ dưới dấu tích phân (hợp lệ trên mọi đoạn con đóng của $(-1, +\\infty)$): $I'(a) = \\int_0^1 \\frac{x^a \\ln x}{\\ln x}\\,dx = \\int_0^1 x^a\\,dx = \\frac{1}{a + 1}$. Lấy nguyên hàm theo $a$ kết hợp điều kiện $I(0) = 0$, ta được $I(a) = \\ln(a + 1)$.",
+    "topic": "Tích phân phụ thuộc tham số",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Cho miền phẳng đóng, bị chặn $D$ có diện tích $S(D)$ và biên $\\partial D$ trơn từng khúc định hướng dương. Những biểu thức tích phân đường nào sau đây luôn cho giá trị bằng đúng $S(D)$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\oint_{\\partial D} x\\,dy$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\oint_{\\partial D} y\\,dx$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}\\oint_{\\partial D} (x\\,dy - y\\,dx)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\oint_{\\partial D} (x\\,dx + y\\,dy)$"
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Áp dụng công thức Green $\\oint_{\\partial D} P\\,dx + Q\\,dy = \\iint_D (Q'_x - P'_y)\\,dx\\,dy$: với A ($P=0, Q=x \\implies Q'_x - P'_y = 1$), B ($P=-y, Q=0 \\implies Q'_x - P'_y = 1$), C ($P=-y/2, Q=x/2 \\implies Q'_x - P'_y = 1$), cả ba đều cho $\\iint_D 1\\,dx\\,dy = S(D)$. Riêng D có $Q'_x - P'_y = 0 - 0 = 0$.",
+    "topic": "Ứng dụng công thức Green",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Theo định lý Stokes và công thức Ostrogradsky, nếu trường véctơ $\\vec{F}$ thuộc lớp $C^2$ trong miền chứa mặt cong kín trơn từng khúc $S$ thì thông lượng $\\iint_S (\\operatorname{rot}\\vec{F})\\cdot\\vec{n}\\,dS = 0$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Đúng. Vì $\\operatorname{div}(\\operatorname{rot}\\vec{F}) \\equiv 0$ với mọi trường véctơ lớp $C^2$, áp dụng công thức Ostrogradsky cho miền $V$ bao bởi mặt kín $S$ thu được $\\iint_S (\\operatorname{rot}\\vec{F})\\cdot\\vec{n}\\,dS = \\iiint_V \\operatorname{div}(\\operatorname{rot}\\vec{F})\\,dV = 0$.",
+    "topic": "Giải tích véctơ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Khẳng định sau đúng hay sai: Nếu hàm hai biến $f(x, y)$ khả vi tại điểm $(x_0, y_0)$ thì các đạo hàm riêng $f'_x(x, y)$ và $f'_y(x, y)$ bắt buộc phải liên tục tại điểm $(x_0, y_0)$.",
+    "options": [
+      {
+        "key": "TRUE",
+        "text": "Đúng"
+      },
+      {
+        "key": "FALSE",
+        "text": "Sai"
+      }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Sai. Sự liên tục của các đạo hàm riêng tại $(x_0, y_0)$ chỉ là điều kiện ĐỦ để hàm khả vi, không phải điều kiện cần. Phản ví dụ: $f(x,y) = (x^2+y^2)\\sin\\frac{1}{\\sqrt{x^2+y^2}}$ (tại $(0,0)$ lấy $0$) khả vi tại $(0,0)$ nhưng $f'_x, f'_y$ gián đoạn tại $(0,0)$.",
+    "topic": "Điều kiện khả vi hàm nhiều biến",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Tính tích phân đường loại 2 $I = \\int_C (e^x\\sin y - 2y)\\,dx + (e^x\\cos y + 2x)\\,dy$, trong đó $C$ là cung nửa đường tròn $x^2 + y^2 = 4,\\ y \\ge 0$ đi từ điểm $A(2, 0)$ đến điểm $B(-2, 0)$ (lấy $\\pi \\approx 3.1416$, làm tròn kết quả đến $2$ chữ số thập phân).",
+    "options": [],
+    "correctAnswer": 25.13,
+    "tolerance": 0.01,
+    "explanation": "Nối thêm đoạn thẳng $BA$ trên trục $Ox$ ($y = 0, dy = 0$) từ $(-2, 0)$ về $(2, 0)$ để tạo biên kín $\\partial D^+$ của nửa hình tròn $D$ bán kính $R = 2$. Trên đoạn $BA$: $y = 0, dy = 0 \\implies \\int_{BA} = \\int_{-2}^2 (e^x \\sin 0 - 0)\\,dx = 0$. Theo Green: $Q'_x - P'_y = (e^x\\cos y + 2) - (e^x\\cos y - 2) = 4$. Vậy $I = \\iint_D 4\\,dx\\,dy - 0 = 4 \\cdot \\frac{\\pi \\cdot 2^2}{2} = 8\\pi \\approx 25.13$.",
+    "topic": "Công thức Green cho cung hở",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Tác phẩm nào do C. Mác và Ph. Ăngghen soạn thảo, công bố vào tháng 2 năm 1848 được đánh giá là cương lĩnh chính trị đầu tiên, đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+    "options": [
+      {"key": "A", "text": "Tuyên ngôn của Đảng Cộng sản"},
+      {"key": "B", "text": "Hệ tư tưởng Đức"},
+      {"key": "C", "text": "Gia đình thần thánh"},
+      {"key": "D", "text": "Chống Đuy-rinh"}
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tác phẩm 'Tuyên ngôn của Đảng Cộng sản' do C. Mác và Ph. Ăngghen soạn thảo theo ủy nhiệm của Đồng minh những người cộng sản, xuất bản tháng 2/1848, đánh dấu sự hình thành về cơ bản lý luận chủ nghĩa xã hội khoa học.",
+    "topic": "Nhập môn Chủ nghĩa xã hội khoa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Sự kiện lịch sử trọng đại nào diễn ra vào năm 1917 đã biến chủ nghĩa xã hội khoa học từ lý luận khoa học trở thành hiện thực sinh động trên thế giới?",
+    "options": [
+      {"key": "A", "text": "Công xã Pa-ri"},
+      {"key": "B", "text": "Cách mạng Tháng Mười Nga"},
+      {"key": "C", "text": "Cách mạng công nghiệp lần thứ hai"},
+      {"key": "D", "text": "Sự thành lập Quốc tế thứ nhất"}
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thắng lợi của Cách mạng xã hội chủ nghĩa Tháng Mười Nga năm 1917 dưới sự lãnh đạo của V.I. Lênin và Đảng Bônsêvích đã khai sinh Nhà nước Xô viết, đưa chủ nghĩa xã hội từ lý luận thành hiện thực.",
+    "topic": "Nhập môn Chủ nghĩa xã hội khoa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo chủ nghĩa xã hội khoa học, giai cấp nào mang sứ mệnh lịch sử xóa bỏ chế độ tư bản chủ nghĩa và lãnh đạo nhân dân lao động xây dựng chủ nghĩa xã hội, chủ nghĩa cộng sản?",
+    "options": [
+      {"key": "A", "text": "Giai cấp nông dân"},
+      {"key": "B", "text": "Tầng lớp tiểu tư sản thành thị"},
+      {"key": "C", "text": "Giai cấp công nhân"},
+      {"key": "D", "text": "Đội ngũ trí thức"}
+    ],
+    "correctAnswer": "C",
+    "explanation": "Do địa vị kinh tế đại diện cho phương thức sản xuất tiên tiến và địa vị chính trị - xã hội đối kháng trực tiếp với giai cấp tư sản, giai cấp công nhân là giai cấp duy nhất có sứ mệnh lịch sử lãnh đạo cách mạng xã hội chủ nghĩa.",
+    "topic": "Sứ mệnh lịch sử của giai cấp công nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong hệ thống cơ cấu xã hội, loại hình cơ cấu nào giữ vị trí quan trọng hàng đầu, chi phối các loại hình cơ cấu xã hội khác trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      {"key": "A", "text": "Cơ cấu xã hội - dân cư"},
+      {"key": "B", "text": "Cơ cấu xã hội - nghề nghiệp"},
+      {"key": "C", "text": "Cơ cấu xã hội - tôn giáo"},
+      {"key": "D", "text": "Cơ cấu xã hội - giai cấp"}
+    ],
+    "correctAnswer": "D",
+    "explanation": "Cơ cấu xã hội - giai cấp liên quan trực tiếp đến các đảng phái chính trị, nhà nước và quyền sở hữu tư liệu sản xuất, do đó có vị trí trung tâm, chi phối các loại hình cơ cấu xã hội khác.",
+    "topic": "Cơ cấu xã hội - giai cấp và liên minh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin (gồm 3 nội dung cơ bản), nội dung nào phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp?",
+    "options": [
+      {"key": "A", "text": "Liên hiệp công nhân tất cả các dân tộc"},
+      {"key": "B", "text": "Hội nhập văn hóa đơn phương"},
+      {"key": "C", "text": "Bảo hộ mậu dịch tuyệt đối"},
+      {"key": "D", "text": "Phân chia lãnh thổ theo sắc tộc"}
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cương lĩnh dân tộc của V.I. Lênin gồm ba nguyên tắc: các dân tộc hoàn toàn bình đẳng; các dân tộc được quyền tự quyết; liên hiệp công nhân tất cả các dân tộc — trong đó nguyên tắc thứ ba là tư tưởng cơ bản gắn kết giải phóng dân tộc với giải phóng giai cấp.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong các chức năng cơ bản của gia đình, chức năng nào được coi là chức năng đặc thù riêng có của gia đình mà không cộng đồng xã hội nào có thể thay thế?",
+    "options": [
+      {"key": "A", "text": "Chức năng kinh tế và tổ chức tiêu dùng"},
+      {"key": "B", "text": "Chức năng tái sản xuất ra con người"},
+      {"key": "C", "text": "Chức năng giao tiếp văn hóa cộng đồng"},
+      {"key": "D", "text": "Chức năng bảo vệ an ninh trật tự"}
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chức năng tái sản xuất ra con người là chức năng đặc thù của gia đình, không chỉ đáp ứng nhu cầu tâm sinh lý tự nhiên của con người mà còn duy trì nòi giống và cung cấp sức lao động cho xã hội.",
+    "topic": "Vấn đề gia đình trong thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Trong tác phẩm 'Phê phán Cương lĩnh Gôta', C. Mác xác định hình thái kinh tế - xã hội cộng sản chủ nghĩa phát triển qua hai giai đoạn là giai đoạn thấp (chủ nghĩa xã hội) và giai đoạn cao (chủ nghĩa cộng sản).",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "C. Mác phân chia hình thái kinh tế - xã hội cộng sản chủ nghĩa thành giai đoạn thấp (thực hiện nguyên tắc phân phối theo lao động) và giai đoạn cao (thực hiện 'làm theo năng lực, hưởng theo nhu cầu').",
+    "topic": "Chủ nghĩa xã hội và thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Dân chủ xã hội chủ nghĩa là một nền dân chủ thuần túy phi giai cấp, không mang bản chất của bất kỳ giai cấp nào.",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Dân chủ với tư cách là một hình thức nhà nước luôn mang tính giai cấp. Dân chủ xã hội chủ nghĩa là nền dân chủ rộng rãi nhất cho nhân dân lao động nhưng vẫn mang bản chất của giai cấp công nhân dưới sự lãnh đạo của Đảng Cộng sản.",
+    "topic": "Dân chủ XHCN và Nhà nước XHCN",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Khi xem xét giai cấp công nhân trên phương diện chính trị - xã hội trong chủ nghĩa tư bản, đặc điểm cơ bản nào xác định địa vị của họ?",
+    "options": [
+      {"key": "A", "text": "Là chủ sở hữu các tập đoàn công nghiệp và ngân hàng"},
+      {"key": "B", "text": "Là lực lượng quản lý hành chính cho bộ máy nhà nước tư sản"},
+      {"key": "C", "text": "Là những người lao động không sở hữu tư liệu sản xuất chủ yếu của xã hội, phải bán sức lao động và bị bóc lột giá trị thặng dư"},
+      {"key": "D", "text": "Là nhóm người sản xuất nhỏ tự chủ trên ruộng đất cá thể"}
+    ],
+    "correctAnswer": "C",
+    "explanation": "Xét về phương diện kinh tế - xã hội, công nhân là sản phẩm của đại công nghiệp; xét về phương diện chính trị - xã hội, họ không có tư liệu sản xuất chủ yếu nên phải bán sức lao động và bị nhà tư bản bóc lột giá trị thặng dư.",
+    "topic": "Sứ mệnh lịch sử của giai cấp công nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Nhân tố chủ quan nào giữ vai trò quan trọng nhất bảo đảm cho giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình?",
+    "options": [
+      {"key": "A", "text": "Tỷ lệ dân số đô thị tăng nhanh tự phát"},
+      {"key": "B", "text": "Sự nhượng bộ tự nguyện của giai cấp tư sản"},
+      {"key": "C", "text": "Các tổ chức từ thiện và công đoàn thuần túy kinh tế"},
+      {"key": "D", "text": "Sự ra đời và lãnh đạo của Đảng Cộng sản"}
+    ],
+    "correctAnswer": "D",
+    "explanation": "Đảng Cộng sản — đội tiền phong chính trị được trang bị lý luận chủ nghĩa Mác – Lênin — là nhân tố chủ quan quan trọng nhất giúp giai cấp công nhân chuyển từ đấu tranh tự phát sang tự giác và lãnh đạo thắng lợi cách mạng.",
+    "topic": "Sứ mệnh lịch sử của giai cấp công nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo phân loại hai kiểu quá độ lên chủ nghĩa xã hội của V.I. Lênin, con đường đi lên chủ nghĩa xã hội ở Việt Nam thuộc kiểu quá độ nào?",
+    "options": [
+      {"key": "A", "text": "Quá độ gián tiếp, bỏ qua chế độ tư bản chủ nghĩa từ một nước thuộc địa, nửa phong kiến, nông nghiệp lạc hậu"},
+      {"key": "B", "text": "Quá độ trực tiếp từ một nước tư bản chủ nghĩa phát triển cao"},
+      {"key": "C", "text": "Quá độ tuần tự trải qua giai đoạn chủ nghĩa tư bản độc quyền nhà nước"},
+      {"key": "D", "text": "Quá độ tức thời không cần thời kỳ cải biến xã hội cũ"}
+    ],
+    "correctAnswer": "A",
+    "explanation": "V.I. Lênin phân biệt quá độ trực tiếp (từ CNTB phát triển) và quá độ gián tiếp (từ những nước chưa qua giai đoạn phát triển CNTB). Việt Nam quá độ lên CNXH theo kiểu gián tiếp, bỏ qua chế độ tư bản chủ nghĩa.",
+    "topic": "Chủ nghĩa xã hội và thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong hai chức năng cơ bản của Nhà nước xã hội chủ nghĩa (chức năng giai cấp/trấn áp và chức năng xã hội/tổ chức xây dựng), chức năng nào là chủ yếu và căn bản nhất?",
+    "options": [
+      {"key": "A", "text": "Chức năng trấn áp bạo lực thường xuyên là duy nhất"},
+      {"key": "B", "text": "Chức năng tổ chức và xây dựng xã hội mới trên các lĩnh vực kinh tế, văn hóa, xã hội"},
+      {"key": "C", "text": "Chức năng mở rộng thuộc địa ra bên ngoài"},
+      {"key": "D", "text": "Chức năng bảo vệ độc quyền sở hữu tư nhân tư bản"}
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khác với nhà nước bóc lột lấy chức năng thống trị, trấn áp làm mục đích lâu dài, Nhà nước xã hội chủ nghĩa coi chức năng tổ chức và xây dựng (cải tạo xã hội cũ, xây dựng kinh tế - văn hóa - xã hội mới) là chủ yếu, căn bản nhất.",
+    "topic": "Dân chủ XHCN và Nhà nước XHCN",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Sự biến đổi của cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội gắn liền và bị quy định trực tiếp bởi yếu tố nền tảng nào?",
+    "options": [
+      {"key": "A", "text": "Sự thay đổi tên gọi các đơn vị hành chính"},
+      {"key": "B", "text": "Sự biến đổi của khí hậu và địa hình tự nhiên"},
+      {"key": "C", "text": "Phong tục tập quán của một nhóm nhỏ dân cư"},
+      {"key": "D", "text": "Sự biến đổi của cơ cấu kinh tế nhiều thành phần"}
+    ],
+    "correctAnswer": "D",
+    "explanation": "Tính quy luật phổ biến của sự biến đổi cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên CNXH là biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế nhiều thành phần cùng quá trình công nghiệp hóa, hiện đại hóa.",
+    "topic": "Cơ cấu xã hội - giai cấp và liên minh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Trong lịch sử cận đại Việt Nam, giai cấp công nhân Việt Nam ra đời sau giai cấp tư sản dân tộc Việt Nam.",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Một đặc điểm nổi bật của giai cấp công nhân Việt Nam là ra đời trước giai cấp tư sản dân tộc (ngay từ đầu thế kỷ XX trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp).",
+    "topic": "Sứ mệnh lịch sử của giai cấp công nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Chế độ hôn nhân tiến bộ trong thời kỳ quá độ lên chủ nghĩa xã hội là hôn nhân tự nguyện, một vợ một chồng, vợ chồng bình đẳng và được bảo đảm về mặt pháp lý.",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Theo giáo trình Chủ nghĩa xã hội khoa học, hôn nhân tiến bộ xuất phát từ tình yêu chân chính (tự nguyện), thực hiện chế độ một vợ một chồng, bình đẳng giữa vợ và chồng và được pháp luật thừa nhận, bảo vệ.",
+    "topic": "Vấn đề gia đình trong thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Ba phát kiến vĩ đại của C. Mác và Ph. Ăngghen tạo cơ sở khoa học trực tiếp cho chủ nghĩa xã hội khoa học gồm những phát kiến nào sau đây?",
+    "options": [
+      {"key": "A", "text": "Chủ nghĩa duy vật lịch sử"},
+      {"key": "B", "text": "Học thuyết về giá trị thặng dư"},
+      {"key": "C", "text": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"},
+      {"key": "D", "text": "Thuyết nhà nước phúc lợi tư sản vĩnh cửu"}
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Từ hai phát kiến triết học và kinh tế là chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư, C. Mác và Ph. Ăngghen đi đến phát kiến thứ ba mang tính chính trị - xã hội là sứ mệnh lịch sử toàn thế giới của giai cấp công nhân.",
+    "topic": "Nhập môn Chủ nghĩa xã hội khoa học",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Điểm khác biệt căn bản về nguyên tắc tổ chức quyền lực của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam so với mô hình tam quyền phân lập tư sản là gì?",
+    "options": [
+      {"key": "A", "text": "Ba quyền lập pháp, hành pháp, tư pháp hoàn toàn tách rời và đối trọng triệt tiêu lẫn nhau"},
+      {"key": "B", "text": "Không tồn tại hệ thống hiến pháp và pháp luật thành văn"},
+      {"key": "C", "text": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp, đặt dưới sự lãnh đạo của Đảng"},
+      {"key": "D", "text": "Tất cả quyền lực tập trung vào một cơ quan hành chính địa phương không qua bầu cử"}
+    ],
+    "correctAnswer": "C",
+    "explanation": "Nhà nước pháp quyền XHCN ở Việt Nam không phân chia quyền lực thành ba nhánh đối lập kiểu tư sản, mà tổ chức theo nguyên tắc quyền lực nhà nước là thống nhất (thuộc về nhân dân), có sự phân công, phối hợp và kiểm soát lẫn nhau giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+    "topic": "Dân chủ XHCN và Nhà nước XHCN",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Theo nhận thức mới của Đảng Cộng sản Việt Nam từ Đại hội IX (2001) và Cương lĩnh năm 2011, nội hàm 'bỏ qua chế độ tư bản chủ nghĩa' trong thời kỳ quá độ lên chủ nghĩa xã hội được hiểu đúng như thế nào?",
+    "options": [
+      {"key": "A", "text": "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa những thành tựu nhân loại đạt được dưới chủ nghĩa tư bản, đặc biệt về khoa học và công nghệ"},
+      {"key": "B", "text": "Cự tuyệt hoàn toàn mọi thành tựu khoa học, kỹ thuật và kinh nghiệm quản lý từ các nước tư bản"},
+      {"key": "C", "text": "Bỏ qua giai đoạn công nghiệp hóa và không phát triển kinh tế hàng hóa nhiều thành phần"},
+      {"key": "D", "text": "Xóa bỏ ngay lập tức mọi thành phần kinh tế ngoài quốc doanh ngay khi bước vào thời kỳ quá độ"}
+    ],
+    "correctAnswer": "A",
+    "explanation": "Quan điểm chính thống khẳng định 'bỏ qua chế độ tư bản chủ nghĩa' tức là bỏ qua sự thống trị của QHSX và KTTT tư bản chủ nghĩa, đồng thời kế thừa thành tựu khoa học, công nghệ, quản lý tiên tiến của nhân loại để phát triển nhanh lực lượng sản xuất.",
+    "topic": "Chủ nghĩa xã hội và thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong Cương lĩnh dân tộc của V.I. Lênin, nguyên tắc 'Các dân tộc được quyền tự quyết' cần được nhận thức đúng đắn như thế nào để không bị xuyên tạc?",
+    "options": [
+      {"key": "A", "text": "Ủng hộ mọi hoạt động ly khai dân tộc do các thế lực thù địch kích động"},
+      {"key": "B", "text": "Là quyền tự quyết định vận mệnh, chế độ chính trị và con đường phát triển của mỗi dân tộc trên lập trường giai cấp công nhân, bao gồm quyền tách ra hoặc tự nguyện liên hiệp bình đẳng"},
+      {"key": "C", "text": "Bắt buộc mọi dân tộc thiểu số trong một quốc gia thống nhất phải tách thành quốc gia riêng biệt"},
+      {"key": "D", "text": "Đặt lợi ích cục bộ của một tộc người lên trên chủ quyền và toàn vẹn lãnh thổ quốc gia"}
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quyền dân tộc tự quyết là quyền làm chủ vận mệnh của mỗi dân tộc, luôn gắn liền với lập trường giai cấp công nhân và lợi ích chung của nhân dân lao động; kiên quyết đấu tranh chống lợi dụng chiêu bài 'tự quyết' để chia rẽ khối thống nhất quốc gia.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Vì sao trong quá trình giải quyết vấn đề tôn giáo ở thời kỳ quá độ lên chủ nghĩa xã hội, cần phân biệt rõ hai mặt chính trị và tư tưởng của tôn giáo?",
+    "options": [
+      {"key": "A", "text": "Để hợp thức hóa việc cấm đoán hoàn toàn tự do tín ngưỡng của người dân"},
+      {"key": "B", "text": "Để đồng nhất mọi hoạt động tín ngưỡng hợp pháp với âm mưu chống phá nhà nước"},
+      {"key": "C", "text": "Vì tôn giáo chỉ thuần túy là hoạt động chính trị không mang yếu tố tâm linh"},
+      {"key": "D", "text": "Vì mặt tư tưởng phản ánh nhu cầu tín ngưỡng của quần chúng cần được tôn trọng và giải quyết lâu dài, còn mặt chính trị liên quan đến việc lợi dụng tôn giáo gây phương hại xã hội thì phải kịp thời đấu tranh theo pháp luật"}
+    ],
+    "correctAnswer": "D",
+    "explanation": "Phân biệt hai mặt giúp tránh cả khuynh hướng tả khuynh (trấn áp cả niềm tin tín ngưỡng chính đáng của quần chúng) lẫn khuynh hướng hữu khuynh (mất cảnh giác trước sự lợi dụng tôn giáo cho mục đích chính trị phản động).",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay, khối liên minh nào đóng vai trò nền tảng cho khối đại đoàn kết toàn dân tộc dưới sự lãnh đạo của Đảng Cộng sản Việt Nam?",
+    "options": [
+      {"key": "A", "text": "Liên minh giữa các nhà đầu tư nước ngoài và tiểu thương"},
+      {"key": "B", "text": "Liên minh giữa tầng lớp trí thức và chủ trang trại riêng lẻ"},
+      {"key": "C", "text": "Liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức"},
+      {"key": "D", "text": "Liên minh thuần túy giữa các hiệp hội doanh nghiệp tư nhân"}
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ở Việt Nam hiện nay, bên cạnh liên minh công - nông kinh điển, đội ngũ trí thức có vai trò ngày càng trọng yếu trong kinh tế tri thức và CNH-HĐH, hợp thành khối liên minh nền tảng công nhân - nông dân - trí thức.",
+    "topic": "Cơ cấu xã hội - giai cấp và liên minh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Để khắc phục những ảnh hưởng tiêu cực của tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội, Nhà nước cần sử dụng các biện pháp hành chính cưỡng chế để xóa bỏ nhanh niềm tin tôn giáo.",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Chủ nghĩa Mác – Lênin khẳng định tôn giáo là vấn đề nhận thức và tâm lý xã hội lâu dài; tuyệt đối không dùng mệnh lệnh hành chính cấm đoán mà phải tôn trọng tự do tín ngưỡng, kết hợp phát triển kinh tế, nâng cao dân trí và cải tạo xã hội mới.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Theo nghiên cứu của V.I. Lênin, hai xu hướng khách quan trong sự phát triển của quan hệ dân tộc bao gồm những xu hướng nào sau đây?",
+    "options": [
+      {"key": "A", "text": "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập"},
+      {"key": "B", "text": "Các dân tộc trong từng quốc gia và giữa các quốc gia muốn liên hiệp lại với nhau"},
+      {"key": "C", "text": "Xóa bỏ hoàn toàn mọi bản sắc ngôn ngữ và văn hóa dân tộc bằng cưỡng chế"},
+      {"key": "D", "text": "Khép kín biên giới kinh tế vĩnh viễn không giao lưu quốc tế"}
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "V.I. Lênin phát hiện hai xu hướng khách quan: (1) cộng đồng dân cư muốn tách ra thành dân tộc độc lập do sự thức tỉnh ý thức dân tộc; (2) các dân tộc muốn liên hiệp lại do nhu cầu phát triển lực lượng sản xuất và giao lưu kinh tế - văn hóa.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Theo quan điểm của chủ nghĩa Mác – Lênin, sự tồn tại của tôn giáo bắt nguồn từ những nguồn gốc nào sau đây?",
+    "options": [
+      {"key": "A", "text": "Nguồn gốc tự nhiên, kinh tế - xã hội (sự bất lực của con người trước tự nhiên và áp bức xã hội)"},
+      {"key": "B", "text": "Nguồn gốc nhận thức (giới hạn tri thức khoa học qua các thời kỳ lịch sử)"},
+      {"key": "C", "text": "Nguồn gốc tâm lý (nỗi sợ hãi, nhu cầu an ủi tinh thần trước biến cố cuộc sống)"},
+      {"key": "D", "text": "Nguồn gốc sinh học bất biến do di truyền bẩm sinh"}
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Tôn giáo có ba nguồn gốc cơ bản: nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức; và nguồn gốc tâm lý của con người trong những điều kiện lịch sử nhất định.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét từ góc độ kinh tế, nguyên nhân khách quan sâu xa nào quyết định tính tất yếu của liên minh giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      {"key": "A", "text": "Yêu cầu gắn kết chặt chẽ giữa công nghiệp, nông nghiệp và khoa học - công nghệ trong quá trình công nghiệp hóa, hiện đại hóa để xây dựng cơ cấu kinh tế quốc dân thống nhất"},
+      {"key": "B", "text": "Nhu cầu sáp nhập toàn bộ ruộng đất nông nghiệp thành các nhà máy cơ khí nặng"},
+      {"key": "C", "text": "Sự suy giảm hoàn toàn vai trò của công nghiệp trong nền kinh tế hiện đại"},
+      {"key": "D", "text": "Thỏa thuận hành chính tạm thời nhằm chia đều ngân sách giữa các địa phương"}
+    ],
+    "correctAnswer": "A",
+    "explanation": "Về kinh tế, công nghiệp và nông nghiệp là hai ngành sản xuất vật chất cơ bản gắn bó hữu cơ; việc thực hiện công nghiệp hóa, hiện đại hóa đòi hỏi sự liên kết chặt chẽ giữa công nhân, nông dân và trí thức để thỏa mãn nhu cầu lợi ích kinh tế của các bên.",
+    "topic": "Cơ cấu xã hội - giai cấp và liên minh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đại hội đại biểu toàn quốc lần thứ XIII của Đảng Cộng sản Việt Nam (năm 2021) đã phát triển phương châm thực hiện dân chủ ở cơ sở thành sáu nội dung đầy đủ nào sau đây?",
+    "options": [
+      {"key": "A", "text": "Dân nghe, dân họp, dân làm, dân kiểm tra, dân giám sát, dân góp vốn"},
+      {"key": "B", "text": "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng"},
+      {"key": "C", "text": "Dân bàn, dân bầu, dân quyết, dân tự quản, dân thi hành, dân phản biện"},
+      {"key": "D", "text": "Dân biết, dân thảo luận, dân đóng góp, dân bảo vệ, dân giám sát, dân báo cáo"}
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kế thừa phương châm 'dân biết, dân bàn, dân làm, dân kiểm tra', Văn kiện Đại hội XIII (2021) của Đảng đã bổ sung thêm 'dân giám sát, dân thụ hưởng', làm sâu sắc hơn quyền làm chủ thực chất của nhân dân.",
+    "topic": "Dân chủ XHCN và Nhà nước XHCN",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Từ thực tiễn đặc điểm dân tộc ở Việt Nam, vì sao vùng đồng bào dân tộc thiểu số và miền núi luôn được Đảng và Nhà nước xác định có vị trí chiến lược đặc biệt quan trọng?",
+    "options": [
+      {"key": "A", "text": "Vì đây là khu vực tập trung toàn bộ các khu công nghiệp nặng và cảng biển lớn"},
+      {"key": "B", "text": "Vì các dân tộc thiểu số chiếm đa số tuyệt đối trong tổng dân số cả nước"},
+      {"key": "C", "text": "Vì điều kiện giao thông ở miền núi thuận lợi hơn nhiều so với vùng đồng bằng"},
+      {"key": "D", "text": "Vì đồng bào dân tộc thiểu số cư trú xen kẽ chủ yếu tại các địa bàn trọng yếu về biên giới, quốc phòng, an ninh, tài nguyên rừng và nguồn sinh thủy của quốc gia"}
+    ],
+    "correctAnswer": "D",
+    "explanation": "Tuy 53 dân tộc thiểu số chỉ chiếm khoảng 14,7% dân số, nhưng địa bàn cư trú chủ yếu là miền núi, biên giới, vùng sâu vùng xa — những khu vực giữ vị trí xung yếu về quốc phòng, an ninh, sinh thái và tài nguyên chiến lược của đất nước.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Phân tích sự biến đổi của gia đình Việt Nam hiện nay trong thời kỳ quá độ lên chủ nghĩa xã hội, nhận định tổng hợp nào sau đây phản ánh đúng thực tiễn?",
+    "options": [
+      {"key": "A", "text": "Mô hình gia đình nhiều thế hệ tuyệt đối thay thế hoàn toàn gia đình hạt nhân ở đô thị"},
+      {"key": "B", "text": "Gia đình không còn bất kỳ chức năng giáo dục hay tình cảm nào đối với thế hệ trẻ"},
+      {"key": "C", "text": "Quy mô gia đình hạt nhân phổ biến hơn; chức năng kinh tế chuyển sang sản xuất hàng hóa gắn thị trường; quan hệ bình đẳng giới và quyền trẻ em ngày càng được chú trọng"},
+      {"key": "D", "text": "Mọi gia đình Việt Nam đều quay trở lại nền kinh tế tự cung tự túc khép kín"}
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong quá trình công nghiệp hóa và hội nhập, gia đình Việt Nam thu gọn quy mô (gia đình hạt nhân hai thế hệ phổ biến), chuyển chức năng kinh tế từ tự cấp sang kinh tế hàng hóa, đồng thời đề cao dân chủ, bình đẳng trong quan hệ vợ chồng và giữa các thế hệ.",
+    "topic": "Vấn đề gia đình trong thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) của Đảng Cộng sản Việt Nam xác định mô hình xã hội xã hội chủ nghĩa ở nước ta gồm 8 đặc trưng cơ bản, với đặc trưng bao trùm đầu tiên là 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh'.",
+    "options": [
+      {"key": "TRUE", "text": "Đúng"},
+      {"key": "FALSE", "text": "Sai"}
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "So với Cương lĩnh năm 1991 (6 đặc trưng), Cương lĩnh bổ sung, phát triển năm 2011 đã khái quát thành 8 đặc trưng của xã hội XHCN mà nhân dân ta xây dựng, đứng đầu là đặc trưng 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh'.",
+    "topic": "Chủ nghĩa xã hội và thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Theo giáo trình Chủ nghĩa xã hội khoa học, nội dung sứ mệnh lịch sử của giai cấp công nhân được triển khai toàn diện trên ba phương diện cụ thể nào sau đây?",
+    "options": [
+      {"key": "A", "text": "Nội dung kinh tế: phát triển lực lượng sản xuất hiện đại và xây dựng quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu"},
+      {"key": "B", "text": "Nội dung chính trị - xã hội: lật đổ sự thống trị của giai cấp bóc lột, thiết lập nhà nước kiểu mới mang bản chất giai cấp công nhân của nhân dân lao động"},
+      {"key": "C", "text": "Nội dung văn hóa, tư tưởng: xây dựng hệ giá trị mới (lao động, công bằng, dân chủ, bình đẳng, tự do) và củng cố hệ tư tưởng tiên tiến của giai cấp công nhân"},
+      {"key": "D", "text": "Nội dung tách biệt quốc gia khỏi mọi tiến bộ khoa học công nghệ nhân loại"}
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Sứ mệnh lịch sử của giai cấp công nhân bao gồm ba nội dung gắn bó chặt chẽ trên các lĩnh vực kinh tế, chính trị - xã hội và văn hóa - tư tưởng nhằm cải tạo xã hội cũ và xây dựng xã hội mới.",
+    "topic": "Sứ mệnh lịch sử của giai cấp công nhân",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khi phân tích đặc điểm của dân tộc Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội, những nhận định thực tiễn nào sau đây là chính xác?",
+    "options": [
+      {"key": "A", "text": "Có sự chênh lệch đáng kể về số dân giữa các dân tộc (dân tộc Kinh chiếm khoảng 85,3%, 53 dân tộc thiểu số chiếm khoảng 14,7%)"},
+      {"key": "B", "text": "Các dân tộc cư trú xen kẽ nhau, không có vùng lãnh thổ tộc người biệt lập hoàn toàn"},
+      {"key": "C", "text": "Các dân tộc có trình độ phát triển kinh tế - xã hội chưa đồng đều nhưng có truyền thống đoàn kết gắn bó lâu đời và bản sắc văn hóa riêng phong phú"},
+      {"key": "D", "text": "54 dân tộc Việt Nam hoàn toàn không có sự khác biệt nào về phong tục, tập quán hay ngôn ngữ"}
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Giáo trình Chủ nghĩa xã hội khoa học tổng kết 6 đặc điểm cơ bản của dân tộc Việt Nam: chênh lệch dân số; cư trú xen kẽ; dân tộc thiểu số phân bố ở địa bàn chiến lược; trình độ phát triển không đều; truyền thống đoàn kết gắn bó; mỗi dân tộc có bản sắc văn hóa riêng tạo nên sự thống nhất trong đa dạng.",
+    "topic": "Vấn đề dân tộc và tôn giáo",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những cơ sở nền tảng nào quyết định việc xây dựng gia đình mới trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      {"key": "A", "text": "Cơ sở kinh tế - xã hội gắn với sự phát triển lực lượng sản xuất và từng bước xóa bỏ bất bình đẳng do chế độ tư hữu bóc lột"},
+      {"key": "B", "text": "Cơ sở chính trị - xã hội với nhà nước xã hội chủ nghĩa và hệ thống luật pháp bảo vệ quyền bình đẳng trong gia đình"},
+      {"key": "C", "text": "Cơ sở văn hóa tiến bộ và chế độ hôn nhân tự nguyện, một vợ một chồng, vợ chồng bình đẳng"},
+      {"key": "D", "text": "Duy trì trật tự gia trưởng phong kiến và tư tưởng trọng nam khinh nữ"}
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Việc xây dựng gia đình trong thời kỳ quá độ lên CNXH dựa trên 4 cơ sở đồng bộ: cơ sở kinh tế - xã hội, cơ sở chính trị - xã hội, cơ sở văn hóa và chế độ hôn nhân tiến bộ.",
+    "topic": "Vấn đề gia đình trong thời kỳ quá độ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

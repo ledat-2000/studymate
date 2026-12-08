@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong bảng chữ cái Hangul tiếng Hàn, khi ghép phụ âm đầu \"ㅁ\" (m), nguyên âm \"ㅜ\" (u) và phụ âm cuối (받침) \"ㄹ\" (l), ta tạo thành chữ nào mang nghĩa là \"nước\"?",
+    "options": [
+      { "key": "A", "text": "불 (bul)" },
+      { "key": "B", "text": "물 (mul)" },
+      { "key": "C", "text": "문 (mun)" },
+      { "key": "D", "text": "말 (mal)" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phụ âm \"ㅁ\" (m) + nguyên âm \"ㅜ\" (u) đặt phía dưới + phụ âm cuối \"ㄹ\" (l) ghép thành âm tiết \"물 (mul)\", nghĩa là nước. Các chữ khác: 불 (lửa), 문 (cửa), 말 (lời nói/ngựa).",
+    "topic": "Hangul & Phát âm cơ bản",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn tiểu từ chủ ngữ (이/가) đúng để điền vào chỗ trống:\n\"책상 위에 책______ 있습니다. (Trên bàn học có quyển sách.)\"",
+    "options": [
+      { "key": "A", "text": "이" },
+      { "key": "B", "text": "가" },
+      { "key": "C", "text": "를" },
+      { "key": "D", "text": "는" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Với mẫu câu \"N + 이/가 있다\" (có cái gì đó), ta chọn \"이\" khi danh từ đứng trước kết thúc bằng phụ âm cuối (받침), và chọn \"가\" khi không có phụ âm cuối. Danh từ \"책\" (sách) có phụ âm cuối là \"ㄱ\" nên dùng \"이\".",
+    "topic": "Tiểu từ cơ bản – 이/가",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn tiểu từ tân ngữ (을/를) thích hợp điền vào chỗ trống:\n\"저는 매일 아침 커피______ 마십니다. (Mỗi sáng tôi đều uống cà phê.)\"",
+    "options": [
+      { "key": "A", "text": "을" },
+      { "key": "B", "text": "를" },
+      { "key": "C", "text": "이" },
+      { "key": "D", "text": "은" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tân ngữ chịu tác động của ngoại động từ \"마십니다\" (uống) phải gắn tiểu từ \"을/를\". Vì từ \"커피\" (cà phê) kết thúc bằng nguyên âm \"ㅣ\" (không có phụ âm cuối) nên chọn \"를\".",
+    "topic": "Tiểu từ cơ bản – 을/를",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đuôi câu trần thuật lịch sự đúng chuẩn để giới thiệu bản thân:\n\"저는 베트남 사람______. (Tôi là người Việt Nam.)\"",
+    "options": [
+      { "key": "A", "text": "입니다" },
+      { "key": "B", "text": "입니까" },
+      { "key": "C", "text": "있습니다" },
+      { "key": "D", "text": "갑니다" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"명사 + 입니다\" là cấu trúc trần thuật trang trọng có nghĩa \"là [danh từ]\". \"입니까?\" dùng cho câu hỏi nghi vấn; \"있습니다\" là \"có/ở\"; \"갑니다\" là \"đi\".",
+    "topic": "Cấu trúc câu cơ bản TOPIK I",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong lần đầu gặp mặt đối tác hoặc bạn mới, câu chào hỏi lịch sự nào mang nghĩa \"Rất vui được gặp anh/chị\"?",
+    "options": [
+      { "key": "A", "text": "잘 자요." },
+      { "key": "B", "text": "만나서 반갑습니다." },
+      { "key": "C", "text": "죄송합니다." },
+      { "key": "D", "text": "안녕히 가세요." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"만나서 반갑습니다\" (mannaseo bangapseumnida) nghĩa là \"Rất vui được gặp bạn/anh/chị\". Các câu khác: 잘 자요 (ngủ ngon), 죄송합니다 (xin lỗi), 안녕히 가세요 (chào tạm biệt người ra về).",
+    "topic": "Hội thoại giao tiếp TOPIK I",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các cặp từ vựng tiếng Hàn (TOPIK I) và nghĩa tiếng Việt ĐÚNG sau đây:",
+    "options": [
+      { "key": "A", "text": "학교 (hakgyo) – trường học" },
+      { "key": "B", "text": "선생님 (seonsaengnim) – giáo viên" },
+      { "key": "C", "text": "도서관 (doseogwan) – thư viện" },
+      { "key": "D", "text": "병원 (byeongwon) – nhà hàng" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "학교 (trường học), 선생님 (giáo viên), và 도서관 (thư viện) đều chính xác. Phương án D sai vì 병원 nghĩa là bệnh viện (nhà hàng là 식당 sikdang).",
+    "topic": "Từ vựng thông dụng TOPIK I",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các cụm danh từ ghép ĐÚNG tiểu từ (은/는, 이/가, 을/를) theo quy tắc phụ âm cuối (받침):",
+    "options": [
+      { "key": "A", "text": "학생은 (học sinh – tiểu từ chủ đề)" },
+      { "key": "B", "text": "친구가 (bạn – tiểu từ chủ ngữ)" },
+      { "key": "C", "text": "빵을 (bánh mì – tiểu từ tân ngữ)" },
+      { "key": "D", "text": "우유을 (sữa – tiểu từ tân ngữ)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "학생 (có patchim ㅇ) đi với 은; 친구 (không có patchim) đi với 가; 빵 (có patchim ㅇ) đi với 을. Phương án D sai vì \"우유\" (sữa) kết thúc bằng nguyên âm \"ㅠ\" (không có patchim) nên phải dùng \"우유를\".",
+    "topic": "Tiểu từ cơ bản – 은/는, 이/가, 을/를",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Hai cặp tiểu từ \"은/는\" và \"이/가\" đều tuân theo cùng một quy tắc phụ âm cuối: dùng \"은\" hoặc \"이\" khi danh từ đứng trước CÓ phụ âm cuối (받침), và dùng \"는\" hoặc \"가\" khi danh từ đứng trước KHÔNG có phụ âm cuối.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Khi danh từ có 받침, ta nối với tiểu từ bắt đầu bằng nguyên âm (은, 이, 을); khi không có 받침, ta nối với tiểu từ bắt đầu bằng phụ âm (는, 가, 를).",
+    "topic": "Tiểu từ cơ bản – 은/는, 이/가",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn tiểu từ chỉ địa điểm đúng (에 hoặc 에서) điền vào chỗ trống:\n\"어제 친구와 같이 도서관______ 한국어를 공부했어요. (Hôm qua tôi đã học tiếng Hàn cùng bạn ở thư viện.)\"",
+    "options": [
+      { "key": "A", "text": "에" },
+      { "key": "B", "text": "에서" },
+      { "key": "C", "text": "을" },
+      { "key": "D", "text": "으로" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khi diễn tả địa điểm nơi một hành động cụ thể đang diễn ra (như học bài – 공부했어요, ăn cơm, làm việc), phải dùng tiểu từ \"에서\". Tiểu từ \"에\" chỉ nơi tồn tại tĩnh (있다/없다) hoặc đích đến (가다/오다).",
+    "topic": "Tiểu từ địa điểm – 에 và 에서",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn dạng chia thì quá khứ ĐÚNG của động từ \"보다\" (xem) để hoàn thành câu:\n\"어제 집에서 한국 영화를 ______. (Hôm qua tôi đã xem phim Hàn Quốc ở nhà.)\"",
+    "options": [
+      { "key": "A", "text": "보었어요" },
+      { "key": "B", "text": "봤어요" },
+      { "key": "C", "text": "볼 거예요" },
+      { "key": "D", "text": "보고 있어요" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Động từ \"보다\" có thân từ \"보-\" chứa nguyên âm dương \"ㅗ\", nên chia thì quá khứ cộng với \"-았어요\", khi hợp âm (ㅗ + ㅏ = ㅘ) rút gọn chuẩn thành \"봤어요\". \"볼 거예요\" là thì tương lai và \"보고 있어요\" là thì hiện tại tiếp diễn.",
+    "topic": "Chia thì – Quá khứ -았/었어요",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn dạng chia thì tương lai ĐÚNG của động từ \"만나다\" (gặp gỡ) cho câu kế hoạch:\n\"내일 오후에 친구를 ______. (Chiều mai tôi sẽ gặp bạn.)\"",
+    "options": [
+      { "key": "A", "text": "만날 거예요" },
+      { "key": "B", "text": "만났어요" },
+      { "key": "C", "text": "만나고 있어요" },
+      { "key": "D", "text": "만나세요" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc thì tương lai dự định là V + -(으)ㄹ 거예요. Vì thân động từ \"만나-\" không có phụ âm cuối nên ghép trực tiếp với \"-ㄹ 거예요\" thành \"만날 거예요\".",
+    "topic": "Chia thì – Tương lai -(으)ㄹ 거예요",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Khi nói một cách kính trọng về việc ông bà hoặc thầy cô đang ăn/dùng bữa (thay cho động từ thường \"먹다\"), ta dùng động từ kính ngữ đặc biệt nào?",
+    "options": [
+      { "key": "A", "text": "드시다 (드세요 / 드셨어요)" },
+      { "key": "B", "text": "주무시다 (주무세요)" },
+      { "key": "C", "text": "계시다 (계세요)" },
+      { "key": "D", "text": "편찮으시다" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"드시다\" (hoặc 잡수시다) là động từ kính ngữ đặc biệt tương ứng với \"먹다 / 마시다\" (ăn / uống). Còn \"주무시다\" là ngủ (자다), \"계시다\" là ở/có mặt (있다), \"편찮으시다\" là đau ốm (아프다).",
+    "topic": "Kính ngữ tiếng Hàn TOPIK I",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đuôi liên kết câu thích hợp để nối hai hành động/sở thích song song:\n\"저는 음악을 듣______ 책을 읽는 것을 좋아해요. (Tôi thích nghe nhạc và đọc sách.)\"",
+    "options": [
+      { "key": "A", "text": "고" },
+      { "key": "B", "text": "지만" },
+      { "key": "C", "text": "아서" },
+      { "key": "D", "text": "면" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đuôi liên kết \"-고\" gắn sau thân động từ hoặc tính từ để liệt kê song song hai hành động hoặc tính chất (\"và\"), không biến đổi bất quy tắc: 듣다 → 듣고.",
+    "topic": "Liên kết câu – -고",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu chia thì và sử dụng kính ngữ ĐÚNG chuẩn tiếng Hàn (TOPIK I):",
+    "options": [
+      { "key": "A", "text": "할머니께서 지금 방에 계십니다. (Bà hiện đang ở trong phòng.)" },
+      { "key": "B", "text": "어제 저녁에 불고기를 맛있게 먹었어요. (Tối hôm qua tôi đã ăn món bulgogi rất ngon.)" },
+      { "key": "C", "text": "선생님께서 지금 집에 가세요. (Thầy/cô giáo hiện đang đi về nhà.)" },
+      { "key": "D", "text": "아버지께서 지금 밥을 먹으십니다. (Bố hiện đang ăn cơm.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A dùng đúng \"께서 + 계십니다\"; câu B chia quá khứ \"먹었어요\" chuẩn; câu C dùng đúng kính ngữ \"가시다 → 가세요\". Câu D sai vì đối với động từ \"먹다\" (ăn), tiếng Hàn KHÔNG gắn -(으)시- thành \"먹으시다\" mà phải dùng từ kính ngữ riêng là \"드시다\" (드십니다).",
+    "topic": "Kính ngữ & Chia thì TOPIK I",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Hai câu \"학교에 가요\" và \"학교에서 가요\" có ý nghĩa hoàn toàn giống nhau đều là \"Tôi đi đến trường\".",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Với các động từ chỉ hướng di chuyển đến một địa điểm đích (가다, 오다, 다니다), bắt buộc dùng tiểu từ \"에\" (학교에 가요 = đi đến trường). Nếu dùng \"에서\" (학교에서 가요) thì nghĩa lại thành đi từ điểm xuất phát là trường học đi nơi khác.",
+    "topic": "Tiểu từ địa điểm – 에 và 에서",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khi chia ở thì hiện tại đuôi lịch sự thân mật (-아요/어요), động từ \"공부하다\" (học tập) luôn biến đổi thành \"공부해요\".",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Mọi động từ và tính từ kết thúc bằng \"하다\" khi chia đuôi -아요/어요 đều biến đổi cố định thành \"해요\" (như 공부해요, 일해요, 좋아해요).",
+    "topic": "Chia thì hiện tại – -아요/어요",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn dạng liên kết câu ĐÚNG diễn tả quan hệ nguyên nhân – kết quả:\n\"비가 많이 ______ 집에서 쉬었어요. (Vì trời mưa nhiều nên tôi đã nghỉ ở nhà.)\"",
+    "options": [
+      { "key": "A", "text": "와서" },
+      { "key": "B", "text": "오지만" },
+      { "key": "C", "text": "오고" },
+      { "key": "D", "text": "오면" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đuôi liên kết nguyên nhân \"-아서/어서\" gắn với động từ \"오다\" (mưa rơi: 비가 오다): thân từ \"오-\" có nguyên âm \"ㅗ\" kết hợp với \"-아서\" tạo thành \"와서\". Các phương án còn lại mang nghĩa tương phản (nhưng), liệt kê (và), điều kiện (nếu).",
+    "topic": "Liên kết câu – -아서/어서",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đuôi liên kết câu phù hợp diễn tả ý tương phản:\n\"한국어는 발음이 조금 어렵______ 아주 재미있어요. (Tiếng Hàn phát âm hơi khó nhưng rất thú vị.)\"",
+    "options": [
+      { "key": "A", "text": "지만" },
+      { "key": "B", "text": "어서" },
+      { "key": "C", "text": "고" },
+      { "key": "D", "text": "려고" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đuôi liên kết \"-지만\" (nhưng) dùng để nối hai vế có nghĩa đối lập, tương phản và gắn trực tiếp sau thân tính từ/động từ mà không bị biến đổi bất quy tắc: 어렵다 → 어렵지만.",
+    "topic": "Liên kết câu – -지만",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Áp dụng quy tắc chia bất quy tắc phụ âm \"ㅂ\" để hoàn thành câu sau với tính từ \"춥다\" (lạnh):\n\"오늘 날씨가 너무 ______ 따뜻한 차를 마시고 싶어요. (Hôm nay thời tiết lạnh quá nên tôi muốn uống trà ấm.)\"",
+    "options": [
+      { "key": "A", "text": "춥아서" },
+      { "key": "B", "text": "추워서" },
+      { "key": "C", "text": "춥어서" },
+      { "key": "D", "text": "추와서" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tính từ \"춥다\" (lạnh) thuộc nhóm bất quy tắc \"ㅂ\": khi gặp nguyên âm, \"ㅂ\" biến đổi thành \"우\", sau đó kết hợp với \"-어서\" tạo thành \"추워서\".",
+    "topic": "Ngữ pháp TOPIK I–II – Bất quy tắc ㅂ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đuôi liên kết câu chỉ mục đích phù hợp để hoàn thành câu:\n\"한국 회사에 취직하______ 한국어를 열심히 공부하고 있어요. (Để xin việc vào công ty Hàn Quốc, tôi đang học tiếng Hàn chăm chỉ.)\"",
+    "options": [
+      { "key": "A", "text": "려고" },
+      { "key": "B", "text": "지만" },
+      { "key": "C", "text": "아서" },
+      { "key": "D", "text": "거나" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc \"V + -(으)려고\" biểu thị mục đích của hành động ở vế sau (\"để làm gì\"). Vì thân động từ \"취직하-\" không có patchim nên gắn trực tiếp \"-려고\" thành \"취직하려고\".",
+    "topic": "Liên kết câu – -(으)려고",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn tin nhắn sau và trả lời câu hỏi:\n\"민수 씨, 오늘 오후 3시에 도서관 앞에서 만나기로 했는데, 제가 갑자기 감기에 걸려서 못 갈 것 같아요. 정말 미안해요. 내일 오후에 만나도 괜찮을까요?\"\nNội dung chính của tin nhắn trên là gì?",
+    "options": [
+      { "key": "A", "text": "Người gửi bất ngờ bị cảm nên không thể đến gặp Minsu lúc 3 giờ chiều nay và xin dời lịch sang chiều mai." },
+      { "key": "B", "text": "Người gửi đang đứng đợi Minsu trước cửa thư viện lúc 3 giờ chiều." },
+      { "key": "C", "text": "Minsu bị cảm nên chủ động đề nghị hủy cuộc hẹn vào ngày mai." },
+      { "key": "D", "text": "Hai người thống nhất đổi địa điểm gặp mặt từ thư viện sang bệnh viện." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tin nhắn gửi cho Minsu giải thích: dù đã hẹn gặp trước thư viện lúc 3 giờ chiều nay (오늘 오후 3시에 도서관 앞에서 만나기로 했는데), nhưng người viết bị cảm đột ngột (갑자기 감기에 걸려서) nên chắc không đi được và hỏi xem ngày mai gặp có ổn không (내일 오후에 만나도 괜찮을까요?).",
+    "topic": "Đọc hiểu hội thoại TOPIK I–II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng ĐÚNG quy tắc ngữ pháp của liên kết nguyên nhân \"-아서/어서\":",
+    "options": [
+      { "key": "A", "text": "배가 고파서 비빔밥을 먹었어요. (Vì đói bụng nên tôi đã ăn cơm trộn.)" },
+      { "key": "B", "text": "날씨가 좋아서 공원에 산책하러 갔어요. (Vì thời tiết đẹp nên tôi đã ra công viên đi dạo.)" },
+      { "key": "C", "text": "어제 늦게 잤어서 오늘 많이 피곤해요. (Vì hôm qua ngủ muộn nên hôm nay rất mệt.)" },
+      { "key": "D", "text": "머리가 아파서 약을 좀 드세요. (Vì đau đầu nên hãy uống chút thuốc đi.)" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Câu A và B dùng đúng chuẩn. Câu C sai vì tuyệt đối KHÔNG gắn thì quá khứ (-았/었-) vào trước -아서/어서 (phải viết \"자서\"). Câu D sai vì vế sau của -아서/어서 không được dùng câu mệnh lệnh hay rủ rê (드세요); trường hợp đó phải dùng \"-(으)니까\" (아프니까 약을 드세요).",
+    "topic": "Liên kết câu – -아서/어서",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng ĐÚNG kính ngữ và khiêm nhường ngữ tiếng Hàn:",
+    "options": [
+      { "key": "A", "text": "할아버지께서 거실에서 신문을 읽고 계세요. (Ông đang đọc báo ở phòng khách.)" },
+      { "key": "B", "text": "어머니께 생신 선물을 드렸어요. (Tôi đã tặng quà sinh nhật cho mẹ.)" },
+      { "key": "C", "text": "모르는 문제가 있어서 교수님께 여쭤봤어요. (Vì có câu hỏi chưa rõ nên tôi đã hỏi giáo sư.)" },
+      { "key": "D", "text": "할머니께 예쁜 꽃을 주었어요. (Tôi đã tặng hoa đẹp cho bà.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A dùng đúng \"께서\" và \"고 계세요\"; câu B dùng đúng cặp khiêm nhường ngữ \"께\" (cho bề trên) và \"드리다\" (biếu/tặng); câu C dùng đúng \"여쭤보다\" (hỏi người bề trên). Câu D sai ở động từ cuối: khi đã dùng \"할머니께\" thì phải dùng \"드렸어요\", không dùng \"주었어요\".",
+    "topic": "Kính ngữ & Khiêm nhường ngữ TOPIK II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khi sử dụng đuôi liên kết nguyên nhân \"-아서/어서\" nói về sự việc xảy ra trong quá khứ, ta phải chia thì quá khứ ngay trước \"-어서\" (ví dụ: \"어제 비가 왔어서 못 갔어요\").",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Đuôi liên kết \"-아서/어서\" KHÔNG bao giờ đi kèm thì quá khứ (-았/었-) hay tương lai (-겠-) ở vế trước; yếu tố thời gian quá khứ chỉ thể hiện ở động từ cuối câu: \"어제 비가 와서 못 갔어요\".",
+    "topic": "Liên kết câu – -아서/어서",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Phân biệt hai cấu trúc chỉ nguyên nhân \"-아서/어서\" và \"-(으)니까\" (TOPIK II). Khi vế sau là câu rủ rê \"-(으)ㅂ시다\", phương án nào đúng ngữ pháp với tính từ \"춥다\" (lạnh)?\n\"날씨가 많이 ______ 따뜻한 국밥을 먹읍시다. (Vì trời lạnh lắm rồi nên chúng ta cùng ăn canh cơm nóng đi.)\"",
+    "options": [
+      { "key": "A", "text": "추우니까" },
+      { "key": "B", "text": "추워서" },
+      { "key": "C", "text": "춥으니까" },
+      { "key": "D", "text": "춥지만" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vì vế sau là câu đề nghị/rủ rê \"먹읍시다\", ta bắt buộc dùng \"-(으)니까\" chứ không dùng \"-아서/어서\" (loại B). Đồng thời \"춥다\" thuộc bất quy tắc \"ㅂ\": bỏ ㅂ thêm 우 → \"추우\" + \"니까\" = \"추우니까\" (loại C).",
+    "topic": "Liên kết câu nâng cao – -(으)니까",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu diễn đạt đúng cấu trúc \"vừa... vừa...\" (-(으)면서) kết hợp quy tắc bất quy tắc phụ âm \"ㄷ\" (với động từ \"듣다\" – nghe):\n\"Tôi thường vừa nghe nhạc vừa dọn dẹp phòng.\"",
+    "options": [
+      { "key": "A", "text": "저는 보통 음악을 들으면서 방을 청소해요." },
+      { "key": "B", "text": "저는 보통 음악을 듣으면서 방을 청소해요." },
+      { "key": "C", "text": "저는 보통 음악을 들거나 방을 청소해요." },
+      { "key": "D", "text": "저는 보통 음악을 들으려고 방을 청소해요." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc diễn tả hai hành động diễn ra đồng thời bởi cùng một chủ thể là \"V + -(으)면서\". Động từ \"듣다\" thuộc bất quy tắc \"ㄷ\": khi gặp nguyên âm \"으\" thì \"ㄷ\" đổi thành \"ㄹ\", tạo thành \"들으면서\".",
+    "topic": "Ngữ pháp TOPIK II – -(으)면서 & Bất quy tắc ㄷ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn câu tường thuật gián tiếp ĐÚNG cho phát ngôn trần thuật sau của bạn Nam:\n남: \"저는 내년에 한국으로 유학을 갈 거예요.\" (Nam nói: \"Sang năm tôi sẽ đi du học Hàn Quốc.\")",
+    "options": [
+      { "key": "A", "text": "남 씨가 내년에 한국으로 유학을 갈 거라고 했어요." },
+      { "key": "B", "text": "남 씨가 내년에 한국으로 유학을 가라고 했어요." },
+      { "key": "C", "text": "남 씨가 내년에 한국으로 유학을 가냐고 했어요." },
+      { "key": "D", "text": "남 씨가 내년에 한국으로 유학을 가자고 했어요." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Câu gốc là lời kể dự định ở thì tương lai (\"갈 거예요\" = V + -(으)ㄹ 거예요), khi chuyển sang câu gián tiếp trần thuật ta dùng \"-(으)ㄹ 거라고 하다\" → \"갈 거라고 했어요\". Các đuôi khác sai loại câu: -라고 하다 (mệnh lệnh), -냐고 하다 (nghi vấn), -자고 하다 (rủ rê).",
+    "topic": "Ngữ pháp TOPIK II – Câu gián tiếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cấu trúc ngữ pháp TOPIK II phù hợp nhất để điền vào chỗ trống:\n\"지하철은 요금이 저렴할 ______ 시간도 정확해서 출퇴근할 때 편리해요. (Tàu điện ngầm không những giá vé rẻ mà giờ giấc cũng chính xác nên rất tiện khi đi làm.)\"",
+    "options": [
+      { "key": "A", "text": "뿐만 아니라" },
+      { "key": "B", "text": "수밖에 없다" },
+      { "key": "C", "text": "지도 모르다" },
+      { "key": "D", "text": "기 마련이다" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cấu trúc \"-(으)ㄹ 뿐만 아니라\" mang nghĩa \"không những... mà còn...\", phù hợp nối hai ưu điểm bổ sung cho nhau (giá rẻ + đúng giờ). Các cụm còn lại: -ㄹ 수밖에 없다 (chỉ còn cách/đành phải), -ㄹ지도 모르다 (có lẽ), -기 마련이다 (tất nhiên sẽ).",
+    "topic": "Ngữ pháp TOPIK II – -(으)ㄹ 뿐만 아니라",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn văn ngắn (Trình độ TOPIK II) và trả lời câu hỏi:\n\"최근에는 일회용 컵 사용을 줄이기 위해 개인 텀블러를 가지고 다니는 사람들이 늘고 있습니다. 많은 카페에서도 텀블러를 사용하는 손님에게 음료 가격을 할인해 줍니다. 처음에는 텀블러를 챙기고 씻는 것이 조금 번거로울 수 있지만, 환경을 보호하고 돈도 절약할 수 있어서 좋은 습관으로 자리 잡고 있습니다.\"\nThông tin nào ĐÚNG theo nội dung đoạn văn?",
+    "options": [
+      { "key": "A", "text": "Dùng bình cá nhân (텀블러) giúp bảo vệ môi trường và tiết kiệm tiền vì nhiều quán cà phê giảm giá đồ uống cho khách sử dụng." },
+      { "key": "B", "text": "Các quán cà phê hiện nay từ chối phục vụ khách mang bình cá nhân do tốn thời gian rửa." },
+      { "key": "C", "text": "Đa số người dân chuyển sang dùng cốc nhựa dùng một lần để bảo vệ môi trường." },
+      { "key": "D", "text": "Việc mang theo và rửa bình cá nhân hoàn toàn không có bất kỳ sự bất tiện nào ngay từ đầu." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đoạn văn nêu rõ: người dân tăng cường dùng bình cá nhân để giảm cốc dùng một lần; nhiều quán cà phê giảm giá đồ uống (음료 가격을 할인해 줍니다); tuy ban đầu mang theo và rửa hơi phiền một chút (조금 번거로울 수 있지만) nhưng vì bảo vệ môi trường và tiết kiệm tiền (환경을 보호하고 돈도 절약할 수 있어서) nên trở thành thói quen tốt.",
+    "topic": "Đọc hiểu ngắn TOPIK II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG cấu trúc ngữ pháp và quy tắc chia bất quy tắc trong tiếng Hàn (TOPIK II):",
+    "options": [
+      { "key": "A", "text": "모르는 단어가 있으면 사전을 찾아보세요. (Nếu có từ chưa biết thì hãy thử tra từ điển.)" },
+      { "key": "B", "text": "어제는 날씨가 너무 더워서 에어컨을 켰어요. (Hôm qua trời nóng quá nên đã bật điều hòa.)" },
+      { "key": "C", "text": "수업 시간에 집중해서 선생님의 말씀을 잘 들었어요. (Trong giờ học đã tập trung nghe kỹ lời thầy cô.)" },
+      { "key": "D", "text": "이 김치는 너무 맵어서 외국 친구가 못 먹을 것 같아요. (Món kim chi này cay quá nên bạn nước ngoài chắc không ăn được.)" }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Câu A dùng đúng điều kiện -(으)면 kết hợp -아/어 보다; câu B chia đúng bất quy tắc ㅂ (덥다 → 더워서); câu C chia đúng bất quy tắc ㄷ (듣다 → 들었어요). Câu D sai vì tính từ \"맵다\" (cay) cũng theo bất quy tắc ㅂ, phải chia thành \"매워서\", không viết \"맵어서\".",
+    "topic": "Ngữ pháp tổng hợp TOPIK II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Khác với \"-아서/어서\", đuôi liên kết tương phản \"-지만\" cho phép chia thì quá khứ (-았/었-) ở vế đứng trước nó, ví dụ câu \"어제는 많이 바빴지만 오늘은 한가해요\" hoàn toàn đúng ngữ pháp.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Đuôi liên kết \"-지만\" (nhưng) có thể kết hợp tự nhiên với dấu hiệu thì quá khứ (-았/었-) hoặc tương lai (-겠-) ở vế trước để diễn tả sự đối lập giữa hai mốc thời gian khác nhau (hôm qua bận nhưng hôm nay rảnh).",
+    "topic": "Liên kết câu – -지만",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong hệ thống kính ngữ tiếng Hàn, khi chủ ngữ của câu là người lớn tuổi cần tôn kính (như ông bà, bố mẹ, giáo sư), ta dùng tiểu từ \"께\" để đánh dấu chủ ngữ thay cho \"이/가\", còn tiểu từ \"께서\" dùng để thay cho \"에게/한테\".",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai do đảo ngược hai tiểu từ kính ngữ. Thực tế: \"께서\" dùng thay cho tiểu từ chủ ngữ \"이/가\" (ví dụ: 선생님께서), còn \"께\" dùng thay cho tiểu từ chỉ đối tượng nhận hành động \"에게/한테\" (ví dụ: 부모님께 드리다).",
+    "topic": "Kính ngữ tiếng Hàn TOPIK II",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

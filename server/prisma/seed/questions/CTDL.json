@@ -1,0 +1,488 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cấu trúc dữ liệu Ngăn xếp (Stack) hoạt động theo nguyên tắc nào sau đây?",
+    "options": [
+      { "key": "A", "text": "LIFO (Last-In, First-Out — Vào sau, ra trước)" },
+      { "key": "B", "text": "FIFO (First-In, First-Out — Vào trước, ra trước)" },
+      { "key": "C", "text": "Truy cập ngẫu nhiên theo chỉ số bất kỳ" },
+      { "key": "D", "text": "Ưu tiên phần tử có khóa nhỏ nhất ra trước" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ngăn xếp (Stack) chỉ cho phép thêm (`push`) và lấy ra (`pop`) tại một đầu gọi là đỉnh (top), do đó phần tử đưa vào sau cùng sẽ được lấy ra đầu tiên (LIFO).",
+    "topic": "Ngăn xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Cấu trúc dữ liệu Hàng đợi (Queue) chuẩn thực hiện hai thao tác cơ bản `enqueue` và `dequeue` theo nguyên tắc nào?",
+    "options": [
+      { "key": "A", "text": "LIFO (Vào sau, ra trước)" },
+      { "key": "B", "text": "FIFO (Vào trước, ra trước)" },
+      { "key": "C", "text": "Phần tử lớn nhất luôn ra trước" },
+      { "key": "D", "text": "Thêm và xóa đều thực hiện ở cùng một đầu" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hàng đợi (Queue) thêm phần tử mới vào cuối (`rear`) và lấy phần tử ra ở đầu (`front`), đảm bảo phần tử vào trước được phục vụ trước (FIFO).",
+    "topic": "Hàng đợi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Độ phức tạp thời gian (Big-O) của thuật toán tìm kiếm nhị phân (Binary Search) trên một mảng đã sắp xếp gồm $n$ phần tử là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$O(1)$" },
+      { "key": "B", "text": "$O(n)$" },
+      { "key": "C", "text": "$O(\\log n)$" },
+      { "key": "D", "text": "$O(n \\log n)$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sau mỗi phép so sánh với phần tử giữa, tìm kiếm nhị phân loại bỏ được một nửa không gian tìm kiếm. Số bước tối đa tỷ lệ với $\\log_2 n$, nên độ phức tạp là $O(\\log n)$.",
+    "topic": "Độ phức tạp Big-O",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong danh sách liên kết đơn (Singly Linked List) lưu con trỏ `head` trỏ tới nút đầu tiên, độ phức tạp thời gian để chèn một nút mới vào ĐẦU danh sách là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$O(1)$" },
+      { "key": "B", "text": "$O(\\log n)$" },
+      { "key": "C", "text": "$O(n)$" },
+      { "key": "D", "text": "$O(n^2)$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Chèn vào đầu chỉ cần gán `newNode->next = head` và cập nhật `head = newNode` trong một số hằng số phép toán, không phụ thuộc số nút $n$, nên độ phức tạp là $O(1)$.",
+    "topic": "Danh sách liên kết",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Phép duyệt cây nào trên một Cây nhị phân tìm kiếm (BST) có khóa phân biệt luôn cho ra dãy giá trị theo thứ tự tăng dần?",
+    "options": [
+      { "key": "A", "text": "Duyệt tiền thứ tự (Pre-order: Node - Left - Right)" },
+      { "key": "B", "text": "Duyệt hậu thứ tự (Post-order: Left - Right - Node)" },
+      { "key": "C", "text": "Duyệt theo mức (Level-order / BFS)" },
+      { "key": "D", "text": "Duyệt trung thứ tự (In-order: Left - Node - Right)" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo tính chất BST, mọi khóa ở cây con trái đều nhỏ hơn khóa nút gốc và mọi khóa ở cây con phải đều lớn hơn khóa nút gốc. Vì vậy duyệt Left - Node - Right (In-order) luôn thu được dãy tăng dần.",
+    "topic": "Cây nhị phân tìm kiếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những thuật toán sắp xếp nào sau đây có độ phức tạp thời gian trong trường hợp xấu nhất là $O(n^2)$?",
+    "options": [
+      { "key": "A", "text": "Bubble Sort (Sắp xếp nổi bọt)" },
+      { "key": "B", "text": "Insertion Sort (Sắp xếp chèn)" },
+      { "key": "C", "text": "Merge Sort (Sắp xếp trộn)" },
+      { "key": "D", "text": "Selection Sort (Sắp xếp chọn)" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Bubble Sort, Insertion Sort và Selection Sort đều có độ phức tạp trường hợp xấu nhất là $O(n^2)$. Riêng Merge Sort có độ phức tạp trường hợp xấu nhất là $O(n \\log n)$.",
+    "topic": "Sắp xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Một hàm đệ quy đúng đắn bắt buộc phải có ít nhất một trường hợp cơ sở (base case / điều kiện dừng) để tránh gọi lặp vô hạn gây tràn ngăn xếp (Stack Overflow).",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nếu không có trường hợp cơ sở hoặc bước đệ quy không tiến về trường hợp cơ sở, hàm sẽ tự gọi vô tận làm đầy bộ nhớ ngăn xếp gọi hàm (Call Stack) và gây lỗi tràn ngăn xếp.",
+    "topic": "Đệ quy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "NUMERIC",
+    "content": "Ban đầu ngăn xếp `S` rỗng. Thực hiện lần lượt chuỗi thao tác sau:\n`push(5)`, `push(8)`, `pop()`, `push(3)`, `push(7)`, `pop()`, `push(2)`.\nSau khi hoàn tất, tổng giá trị tất cả các phần tử còn lại trong ngăn xếp `S` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 10,
+    "tolerance": 0,
+    "explanation": "Diễn biến ngăn xếp (đáy $\\rightarrow$ đỉnh): `[5]` $\\rightarrow$ `[5, 8]` $\\rightarrow$ `pop` còn `[5]` $\\rightarrow$ `[5, 3]` $\\rightarrow$ `[5, 3, 7]` $\\rightarrow$ `pop` còn `[5, 3]` $\\rightarrow$ `[5, 3, 2]`. Tổng các phần tử còn lại là `5 + 3 + 2 = 10`.",
+    "topic": "Ngăn xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Xác định độ phức tạp thời gian theo $n$ của đoạn mã giả sau:\n```text\nfor i = 1 to n:\n    j = 1\n    while j < n:\n        j = j * 2\n```",
+    "options": [
+      { "key": "A", "text": "$O(n)$" },
+      { "key": "B", "text": "$O(n \\log n)$" },
+      { "key": "C", "text": "$O(n^2)$" },
+      { "key": "D", "text": "$O(\\log^2 n)$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vòng lặp ngoài `for` chạy $n$ lần. Với mỗi lần lặp ngoài, vòng `while` nhân đôi `j` từ $1$ cho tới khi đạt $n$, mất $\\lceil\\log_2 n\\rceil$ bước. Do đó tổng độ phức tạp là $O(n \\log n)$.",
+    "topic": "Độ phức tạp Big-O",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tính giá trị của biểu thức hậu tố (Postfix / RPN) sau đây bằng cách sử dụng ngăn xếp: `5 3 2 * + 9 3 / -`.",
+    "options": [
+      { "key": "A", "text": "$10$" },
+      { "key": "B", "text": "$5$" },
+      { "key": "C", "text": "$8$" },
+      { "key": "D", "text": "$14$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đẩy `5, 3, 2` vào stack; gặp `*` tính `3 * 2 = 6` (stack: `[5, 6]`); gặp `+` tính `5 + 6 = 11` (stack: `[11]`); đẩy `9, 3`; gặp `/` tính `9 / 3 = 3` (stack: `[11, 3]`); gặp `-` tính `11 - 3 = 8`.",
+    "topic": "Ngăn xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong duyệt đồ thị, cấu trúc dữ liệu phụ trợ chuẩn được sử dụng để cài đặt thuật toán tìm kiếm theo chiều rộng (BFS) và tìm kiếm theo chiều sâu không đệ quy (DFS) lần lượt là gì?",
+    "options": [
+      { "key": "A", "text": "Hàng đợi (Queue) cho BFS và Ngăn xếp (Stack) cho DFS" },
+      { "key": "B", "text": "Ngăn xếp (Stack) cho BFS và Hàng đợi (Queue) cho DFS" },
+      { "key": "C", "text": "Cả BFS và DFS đều bắt buộc dùng Hàng đợi (Queue)" },
+      { "key": "D", "text": "Bảng băm (Hash Table) cho BFS và Cây tìm kiếm cho DFS" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "BFS duyệt các đỉnh theo từng lớp khoảng cách tăng dần nên dùng Hàng đợi (FIFO). DFS đi sâu hết một nhánh trước khi quay lui nên dùng Ngăn xếp (LIFO) tường minh hoặc ngăn xếp gọi hàm qua đệ quy.",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho bảng băm có kích thước $M = 7$ (chỉ số từ $0$ đến $6$) sử dụng hàm băm $h(k) = k \\bmod 7$ và xử lý đụng độ bằng phương pháp thăm dò tuyến tính (Linear Probing). Khi chèn lần lượt các khóa `10`, `17`, `24` vào bảng ban đầu rỗng, khóa `24` sẽ được lưu ở chỉ số nào?",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$4$" },
+      { "key": "C", "text": "$6$" },
+      { "key": "D", "text": "$5$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "`h(10) = 10 mod 7 = 3` (đặt vào ô `3`). `h(17) = 3` bị đụng độ ô `3`, thăm dò tuyến tính sang ô `4` trống nên đặt vào `4`. `h(24) = 3` bị đụng độ tại ô `3` và `4`, tiếp tục dò sang ô `5` trống nên đặt `24` tại chỉ số `5`.",
+    "topic": "Bảng băm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những phát biểu nào sau đây ĐÚNG khi so sánh Mảng (Array) và Danh sách liên kết đơn (Singly Linked List)?",
+    "options": [
+      { "key": "A", "text": "Mảng truy cập phần tử ở vị trí bất kỳ `a[i]` mất thời gian $O(1)$, trong khi danh sách liên kết đơn cần duyệt tuần tự mất $O(n)$" },
+      { "key": "B", "text": "Danh sách liên kết đơn chèn hoặc xóa một nút trong thời gian $O(1)$ nếu đã có sẵn con trỏ tới nút đứng ngay trước vị trí thao tác" },
+      { "key": "C", "text": "Danh sách liên kết đơn không tốn bộ nhớ phụ trợ để lưu con trỏ liên kết" },
+      { "key": "D", "text": "Mảng tận dụng bộ nhớ đệm (cache locality) tốt hơn vì các phần tử được cấp phát liên tiếp nhau trong bộ nhớ" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D là các đặc tính chuẩn xác của hai cấu trúc. C sai vì mỗi nút của danh sách liên kết đơn bắt buộc phải lưu thêm ít nhất một con trỏ `next`.",
+    "topic": "Danh sách liên kết",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Thuật toán sắp xếp trộn (Merge Sort) có độ phức tạp thời gian là $O(n \\log n)$ trong cả trường hợp tốt nhất, trung bình và xấu nhất.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Merge Sort luôn chia đôi mảng thành hai phần bằng nhau ở mọi mức (độ sâu $\\log_2 n$) và trộn ở mỗi mức với chi phí $O(n)$, nên độ phức tạp luôn là $\\Theta(n \\log n)$ bất kể dữ liệu đầu vào.",
+    "topic": "Sắp xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Khi biểu diễn đồ thị có $V$ đỉnh và $E$ cạnh bằng danh sách kề (Adjacency List), độ phức tạp thời gian của thuật toán duyệt BFS là $O(V \\cdot E)$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Với danh sách kề, mỗi đỉnh chỉ vào/ra hàng đợi tối đa $1$ lần và mỗi cạnh chỉ được duyệt qua tối đa $2$ lần (vô hướng) hoặc $1$ lần (có hướng), nên độ phức tạp của BFS là $O(V + E)$ chứ không phải $O(V \\cdot E)$.",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "NUMERIC",
+    "content": "Chèn lần lượt các khóa `50, 30, 70, 20, 40, 60, 80, 35` vào một Cây nhị phân tìm kiếm (BST) ban đầu rỗng. Biết chiều cao của cây được tính là số cạnh trên đường đi dài nhất từ nút gốc tới nút lá (cây chỉ có $1$ nút có chiều cao $0$). Chiều cao của cây thu được bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Gốc là `50` (mức 0). Mức 1 gồm `30` (trái) và `70` (phải). Mức 2 gồm `20`, `40` (dưới `30`) và `60`, `80` (dưới `70`). Khóa cuối `35 < 50`, `> 30`, `< 40` nên là con trái của `40` ở mức 3. Đường đi dài nhất `50 -> 30 -> 40 -> 35` có $3$ cạnh.",
+    "topic": "Cây nhị phân tìm kiếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chèn lần lượt các khóa `15, 10, 20, 8, 12, 17, 25` vào một Cây nhị phân tìm kiếm (BST) ban đầu rỗng. Thứ tự các khóa khi duyệt cây theo hậu thứ tự (Post-order: Left - Right - Node) là dãy nào?",
+    "options": [
+      { "key": "A", "text": "`15, 10, 8, 12, 20, 17, 25`" },
+      { "key": "B", "text": "`8, 12, 10, 17, 25, 20, 15`" },
+      { "key": "C", "text": "`8, 10, 12, 15, 17, 20, 25`" },
+      { "key": "D", "text": "`8, 17, 12, 25, 10, 20, 15`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cây gồm gốc `15`, cây con trái gốc `10` (trái `8`, phải `12`), cây con phải gốc `20` (trái `17`, phải `25`). Duyệt Post-order cây trái cho `8, 12, 10`, cây phải cho `17, 25, 20`, cuối cùng thăm gốc `15`.",
+    "topic": "Cây nhị phân tìm kiếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đồ thị vô hướng gồm $6$ đỉnh với danh sách kề (sắp xếp theo thứ tự tăng dần):\n`1: [3, 4]`, `2: [3, 6]`, `3: [1, 2, 5]`, `4: [1, 5]`, `5: [3, 4, 6]`, `6: [2, 5]`.\nThực hiện duyệt theo chiều rộng (BFS) bắt đầu từ đỉnh `1` (khi duyệt kề xét theo đúng thứ tự trong danh sách), thứ tự các đỉnh được thăm là dãy nào?",
+    "options": [
+      { "key": "A", "text": "`1, 3, 2, 5, 4, 6`" },
+      { "key": "B", "text": "`1, 3, 4, 5, 2, 6`" },
+      { "key": "C", "text": "`1, 3, 4, 2, 5, 6`" },
+      { "key": "D", "text": "`1, 4, 3, 5, 2, 6`" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Thăm `1` (queue: `[1]`). Lấy `1`: thêm kề `3, 4` (queue: `[3, 4]`). Lấy `3`: thêm kề chưa thăm `2, 5` (queue: `[4, 2, 5]`). Lấy `4`: các kề `1, 5` đã đánh dấu. Lấy `2`: thêm kề chưa thăm `6` (queue: `[5, 6]`). Lấy `5`, `6`. Thứ tự thăm: `1, 3, 4, 2, 5, 6`.",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Với thuật toán Quick Sort cài đặt chuẩn chọn chốt (pivot) là phần tử cuối cùng của đoạn mảng đang xét, trường hợp nào sau đây làm Quick Sort có độ phức tạp thời gian xấu nhất $\\Theta(n^2)$?",
+    "options": [
+      { "key": "A", "text": "Mảng đầu vào đã được sắp xếp tăng dần hoặc giảm dần" },
+      { "key": "B", "text": "Các phần tử được xáo trộn ngẫu nhiên hoàn toàn" },
+      { "key": "C", "text": "Chốt luôn chia mảng thành hai nửa gần bằng nhau" },
+      { "key": "D", "text": "Mảng có kích thước là lũy thừa của $2$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Khi mảng đã sắp xếp tăng hoặc giảm dần và chọn chốt là phần tử cuối, mỗi bước phân hoạch luôn lệch cực đại thành một đoạn rỗng ($0$ phần tử) và một đoạn có $n - 1$ phần tử, dẫn tới chi phí $n + (n-1) + \\dots + 1 = \\Theta(n^2)$.",
+    "topic": "Sắp xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Bài toán Tháp Hà Nội (Tower of Hanoi) với $n$ đĩa khác kích thước yêu cầu ít nhất bao nhiêu bước di chuyển để chuyển toàn bộ $n$ đĩa từ cọc nguồn sang cọc đích?",
+    "options": [
+      { "key": "A", "text": "$n^2$" },
+      { "key": "B", "text": "$2n - 1$" },
+      { "key": "C", "text": "$2^n$" },
+      { "key": "D", "text": "$2^n - 1$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Gọi $T(n)$ là số bước tối thiểu. Để chuyển $n$ đĩa ta chuyển $n-1$ đĩa sang cọc trung gian ($T(n-1)$ bước), chuyển đĩa lớn nhất ($1$ bước), rồi chuyển $n-1$ đĩa sang cọc đích ($T(n-1)$ bước): $T(n) = 2T(n-1) + 1$ với $T(1) = 1$, giải ra được $T(n) = 2^n - 1$.",
+    "topic": "Đệ quy",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Một hàng đợi vòng (Circular Queue) cài đặt bằng mảng kích thước $N = 6$ (chỉ số `0..5`), dùng biến `front` (vị trí phần tử đầu), `rear` (vị trí phần tử cuối) và `size` (số phần tử hiện có). Hiện tại `front = 4`, `rear = 0`, `size = 3`. Nếu thực hiện $1$ lần `dequeue()` rồi $1$ lần `enqueue(99)`, giá trị `99` sẽ được lưu vào chỉ số nào của mảng?",
+    "options": [
+      { "key": "A", "text": "$0$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$5$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lệnh `dequeue()` tăng `front = (4 + 1) % 6 = 5` và giảm `size` xuống `2` (phần tử còn ở chỉ số `5` và `0`). Sau đó `enqueue(99)` cập nhật `rear = (rear + 1) % 6 = (0 + 1) % 6 = 1` và ghi `99` vào vị trí `1`.",
+    "topic": "Hàng đợi",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những thuật toán sắp xếp chuẩn nào sau đây có tính chất **ổn định (stable)** — tức luôn bảo toàn thứ tự tương đối ban đầu giữa các phần tử có khóa bằng nhau?",
+    "options": [
+      { "key": "A", "text": "Insertion Sort" },
+      { "key": "B", "text": "Merge Sort" },
+      { "key": "C", "text": "Quick Sort (cài đặt phân hoạch tại chỗ chuẩn)" },
+      { "key": "D", "text": "Heap Sort" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "Insertion Sort (chỉ dịch phần tử khi nghiêm ngặt lớn hơn) và Merge Sort (ưu tiên lấy phần tử ở nửa trái khi bằng nhau) đều ổn định. Quick Sort phân hoạch tại chỗ và Heap Sort đều hoán đổi các phần tử cách xa nhau nên không ổn định.",
+    "topic": "Sắp xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Khi xóa một nút có đủ cả $2$ cây con khác rỗng trong Cây nhị phân tìm kiếm (BST), ta có thể thay khóa của nút đó bằng khóa nhỏ nhất ở cây con bên phải (hoặc khóa lớn nhất ở cây con bên trái) rồi xóa nút thay thế đó mà vẫn giữ nguyên tính chất của BST.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Phần tử nhỏ nhất của cây con phải (In-order successor) luôn lớn hơn mọi phần tử ở cây con trái và nhỏ hơn tất cả các phần tử còn lại ở cây con phải, đồng thời nó không có con trái nên xóa rất dễ dàng.",
+    "topic": "Cây nhị phân tìm kiếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "NUMERIC",
+    "content": "Cho thuật toán tìm kiếm nhị phân sau:\n```text\na = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]  // chỉ số 0..9\nl = 0, r = 9, count = 0\nwhile l <= r:\n    count = count + 1\n    mid = (l + r) // 2\n    if a[mid] == 23:\n        break\n    elif a[mid] < 23:\n        l = mid + 1\n    else:\n        r = mid - 1\n```\nSau khi dừng thuật toán, giá trị của `count` (số lần lặp đã thực hiện) bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Lần 1: `l=0, r=9`, `mid=4`, `a[4]=16 < 23` nên `l=5`. Lần 2: `l=5, r=9`, `mid=7`, `a[7]=56 > 23` nên `r=6`. Lần 3: `l=5, r=6`, `mid=5`, `a[5]=23 == 23` nên thoát. Tổng số lần lặp là `count = 3`.",
+    "topic": "Độ phức tạp Big-O",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Giải hệ thức truy hồi thời gian thực thi của một thuật toán chia để trị: $T(n) = 2T(n/2) + \\Theta(n)$ với điều kiện dừng $T(1) = \\Theta(1)$. Độ phức tạp tiệm cận chặt của $T(n)$ là gì?",
+    "options": [
+      { "key": "A", "text": "$\\Theta(n)$" },
+      { "key": "B", "text": "$\\Theta(\\log n)$" },
+      { "key": "C", "text": "$\\Theta(n \\log n)$" },
+      { "key": "D", "text": "$\\Theta(n^2)$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Theo Định lý Thợ (Master Theorem) với $a = 2, b = 2, f(n) = \\Theta(n)$: ta có $n^{\\log_b a} = n^{\\log_2 2} = n$. Vì $f(n) = \\Theta(n^{\\log_b a})$ (Trường hợp 2), nghiệm tiệm cận là $T(n) = \\Theta(n \\log n)$.",
+    "topic": "Độ phức tạp Big-O",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Biết thứ tự duyệt tiền thứ tự (Pre-order) của một Cây nhị phân tìm kiếm (BST) là `10, 5, 1, 7, 40, 50`. Thứ tự duyệt hậu thứ tự (Post-order) của cây này là dãy nào?",
+    "options": [
+      { "key": "A", "text": "`1, 5, 7, 40, 50, 10`" },
+      { "key": "B", "text": "`1, 7, 5, 50, 40, 10`" },
+      { "key": "C", "text": "`7, 1, 5, 50, 40, 10`" },
+      { "key": "D", "text": "`1, 7, 5, 40, 50, 10`" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Từ Pre-order: gốc là `10`. Các phần tử nhỏ hơn `10` tạo cây con trái `[5, 1, 7]` (gốc `5`, trái `1`, phải `7`), các phần tử lớn hơn `10` tạo cây con phải `[40, 50]` (gốc `40`, phải `50`). Duyệt Post-order cho `1, 7, 5, 50, 40, 10`.",
+    "topic": "Cây nhị phân tìm kiếm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Cho đồ thị có hướng $G$ gồm $4$ đỉnh `{1, 2, 3, 4}` với các cung: `1 -> 2`, `2 -> 3`, `3 -> 1`, `3 -> 4`. Khi duyệt DFS bắt đầu từ đỉnh `1`, cung `3 -> 1` thuộc loại cung nào trong cây DFS và kết luận gì về chu trình?",
+    "options": [
+      { "key": "A", "text": "Cung ngược (Back edge), chứng tỏ đồ thị có chu trình có hướng" },
+      { "key": "B", "text": "Cung chéo (Cross edge), đồ thị không có chu trình" },
+      { "key": "C", "text": "Cung xuôi (Forward edge), chứng tỏ đồ thị có chu trình" },
+      { "key": "D", "text": "Cung cây (Tree edge), đồ thị không có chu trình" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trong quá trình DFS từ `1 -> 2 -> 3`, đỉnh `1` vẫn đang nằm trên ngăn xếp đệ quy (tổ tiên của `3`, trạng thái đang thăm). Cung `3 -> 1` nối từ một đỉnh về tổ tiên của nó là cung ngược (Back edge), khẳng định đồ thị có chu trình có hướng (`1 -> 2 -> 3 -> 1`).",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Xét bảng băm dùng phương pháp nối kết (Separate Chaining) gồm $M$ bucket lưu $n$ khóa theo giả thiết băm đều đơn giản (Simple Uniform Hashing), với hệ số tải $\\alpha = n / M$. Độ phức tạp thời gian kỳ vọng cho một thao tác tìm kiếm (thành công hoặc thất bại) là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\Theta(n)$" },
+      { "key": "B", "text": "$\\Theta(\\log M)$" },
+      { "key": "C", "text": "$\\Theta(M)$" },
+      { "key": "D", "text": "$\\Theta(1 + \\alpha)$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo giả thiết băm đều đơn giản, chiều dài kỳ vọng của mỗi danh sách liên kết tại một bucket là $\\alpha = n / M$. Cộng thêm chi phí $O(1)$ tính hàm băm và truy cập bucket, thời gian tìm kiếm kỳ vọng là $\\Theta(1 + \\alpha)$.",
+    "topic": "Bảng băm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những khẳng định nào sau đây ĐÚNG về biểu diễn đồ thị và các thuật toán duyệt BFS/DFS trên đồ thị có $V$ đỉnh và $E$ cạnh?",
+    "options": [
+      { "key": "A", "text": "Ma trận kề cho phép kiểm tra hai đỉnh $u, v$ có kề nhau hay không trong $O(1)$, nhưng luôn tốn $\\Theta(V^2)$ bộ nhớ" },
+      { "key": "B", "text": "Trên đồ thị không trọng số, BFS từ đỉnh nguồn $s$ luôn tìm được đường đi có ít cạnh nhất từ $s$ tới mọi đỉnh liên thông với $s$" },
+      { "key": "C", "text": "Thứ tự duyệt các đỉnh bằng DFS trên một đồ thị luôn duy nhất bất kể thứ tự sắp xếp danh sách kề" },
+      { "key": "D", "text": "Khi biểu diễn đồ thị vô hướng bằng danh sách kề, tổng số phần tử lưu trong tất cả các danh sách kề đúng bằng $2E$" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "A, B và D đều đúng. C sai vì thứ tự DFS phụ thuộc trực tiếp vào thứ tự chọn đỉnh kề tiếp theo trong danh sách kề.",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Những nhận định nào sau đây ĐÚNG về thiết kế và hiệu năng của các cấu trúc dữ liệu?",
+    "options": [
+      { "key": "A", "text": "Có thể cài đặt một Hàng đợi (FIFO) bằng $2$ Ngăn xếp (LIFO) sao cho chi phí phân bổ trung bình (amortized) mỗi phép `enqueue`/`dequeue` là $O(1)$" },
+      { "key": "B", "text": "Cây nhị phân tìm kiếm (BST) không tự cân bằng có thể suy biến thành dạng danh sách chiều cao $n - 1$ nếu chèn dãy khóa đã sắp xếp" },
+      { "key": "C", "text": "Có thể tìm kiếm nhị phân trên một Danh sách liên kết đơn đã sắp xếp với độ phức tạp $O(\\log n)$ bằng cách tìm nút giữa trực tiếp trong $O(1)$" },
+      { "key": "D", "text": "Trong bảng băm thăm dò tuyến tính, khi xóa phần tử chỉ cần đặt ô về rỗng (`EMPTY`) như ban đầu mà không cần đánh dấu xóa (`DELETED`) thì hàm tìm kiếm vẫn luôn đúng" }
+    ],
+    "correctAnswer": ["A", "B"],
+    "explanation": "A đúng (mỗi phần tử chỉ được đẩy vào stack nhập $1$ lần, chuyển sang stack xuất tối đa $1$ lần và lấy ra $1$ lần). B đúng (cây lệch hoàn toàn về một phía). C sai vì tìm nút giữa trong danh sách liên kết tốn $O(n)$. D sai vì đặt về `EMPTY` sẽ cắt đứt chuỗi thăm dò và làm mất khả năng tìm thấy các khóa từng đụng độ nằm phía sau.",
+    "topic": "Bảng băm",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Trong thuật toán Merge Sort cài đặt chuẩn trên mảng $n$ phần tử, thao tác trộn hai mảng con đã sắp xếp có độ phức tạp thời gian $O(n)$ và yêu cầu bộ nhớ phụ trợ $O(n)$.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Phép trộn hai nửa đã sắp xếp duyệt tuyến tính qua tất cả phần tử của hai nửa nên mất $O(n)$ thời gian và cần mảng tạm kích thước $O(n)$ để ghi kết quả trộn trước khi sao chép lại.",
+    "topic": "Sắp xếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "NUMERIC",
+    "content": "Cho đồ thị vô hướng không trọng số gồm $7$ đỉnh đánh số từ $1$ đến $7$ với tập các cạnh sau: `(1, 2), (1, 3), (2, 4), (3, 4), (4, 5), (5, 6), (3, 6), (6, 7)`. Sử dụng thuật toán BFS, số cạnh ít nhất trên đường đi từ đỉnh `1` đến đỉnh `7` bằng bao nhiêu?",
+    "options": [],
+    "correctAnswer": 3,
+    "tolerance": 0,
+    "explanation": "Theo BFS từ đỉnh `1`: khoảng cách $1$ có `{2, 3}`; khoảng cách $2$ (từ `2, 3`) có `{4, 6}`; khoảng cách $3$ (từ `4, 6`) có `{5, 7}`. Đường đi ngắn nhất `1 -> 3 -> 6 -> 7` gồm $3$ cạnh.",
+    "topic": "Đồ thị BFS/DFS",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]

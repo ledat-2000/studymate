@@ -1,0 +1,502 @@
+[
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn mạo từ đúng điền vào chỗ trống (Trình độ A2 – Đời sống):\n\"My sister wants to become ______ architect because she loves designing modern houses.\"",
+    "options": [
+      { "key": "A", "text": "a" },
+      { "key": "B", "text": "an" },
+      { "key": "C", "text": "the" },
+      { "key": "D", "text": "không dùng mạo từ" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khi nhắc đến nghề nghiệp nói chung ở dạng số ít, ta dùng mạo từ không xác định \"a/an\". Vì danh từ \"architect\" (/ˈɑːkɪtekt/) bắt đầu bằng âm nguyên âm, ta chọn \"an\".",
+    "topic": "Ngữ pháp A2 – Mạo từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cặp giới từ đúng để hoàn thành câu thông báo lịch họp:\n\"Our team meeting starts ______ 9:30 a.m. ______ Monday morning.\"",
+    "options": [
+      { "key": "A", "text": "on / at" },
+      { "key": "B", "text": "in / on" },
+      { "key": "C", "text": "at / on" },
+      { "key": "D", "text": "at / in" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quy tắc giới từ chỉ thời gian: dùng \"at\" trước giờ giấc cụ thể (at 9:30 a.m.) và dùng \"on\" trước thứ trong tuần hoặc buổi của một ngày cụ thể (on Monday morning).",
+    "topic": "Ngữ pháp A2 – Giới từ thời gian",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn thì động từ phù hợp trong tình huống giao tiếp hằng ngày:\n\"I ______ my keys! Could you help me look for them before we leave?\"",
+    "options": [
+      { "key": "A", "text": "lose" },
+      { "key": "B", "text": "have lost" },
+      { "key": "C", "text": "am losing" },
+      { "key": "D", "text": "will lose" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dùng thì hiện tại hoàn thành (\"have lost\") để diễn tả một sự việc mới xảy ra không rõ thời điểm chính xác và để lại kết quả ở hiện tại (bây giờ vẫn chưa tìm thấy chìa khóa để đi).",
+    "topic": "Ngữ pháp A2 – Thì giao tiếp",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Trong nhà hàng, câu nói nào sau đây lịch sự và tự nhiên nhất để yêu cầu nhân viên mang hóa đơn thanh toán?",
+    "options": [
+      { "key": "A", "text": "Give me the money paper right now." },
+      { "key": "B", "text": "Excuse me, could we have the bill, please?" },
+      { "key": "C", "text": "You must bring the check immediately." },
+      { "key": "D", "text": "I want to pay, hurry up." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cấu trúc \"Excuse me, could we have..., please?\" là cách yêu cầu chuẩn mực, lịch sự trong giao tiếp dịch vụ. Các phương án còn lại quá thô lỗ hoặc sai cách diễn đạt tự nhiên (\"money paper\").",
+    "topic": "Giao tiếp thực tế – Dịch vụ & Đời sống",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ chỉ định lượng phù hợp điền vào chỗ trống:\n\"We only have ______ milk left in the fridge, so I'll buy another carton on my way home.\"",
+    "options": [
+      { "key": "A", "text": "a few" },
+      { "key": "B", "text": "many" },
+      { "key": "C", "text": "a little" },
+      { "key": "D", "text": "several" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "\"Milk\" (sữa) là danh từ không đếm được nên không đi với \"a few\", \"many\" hay \"several\" (chỉ dùng cho danh từ đếm được số nhiều). Ta chọn \"a little\" (còn một ít).",
+    "topic": "Ngữ pháp A2 – Từ chỉ lượng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Khi đồng nghiệp nói: \"Thank you so much for helping me carry those heavy boxes.\", những câu đáp lại nào sau đây lịch sự và tự nhiên?",
+    "options": [
+      { "key": "A", "text": "You're welcome! Anytime." },
+      { "key": "B", "text": "No problem at all. Glad I could help." },
+      { "key": "C", "text": "My pleasure!" },
+      { "key": "D", "text": "Yes, you owe me a lot now." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "Các câu \"You're welcome! Anytime.\", \"No problem at all. Glad I could help.\" và \"My pleasure!\" đều là cách đáp lại lời cảm ơn thân thiện và lịch sự. Câu D mang ý đòi hỏi/đùa cợt thiếu tinh tế trong môi trường công sở.",
+    "topic": "Giao tiếp công sở – Phản hồi lịch sự",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng ĐÚNG giới từ chỉ phương tiện di chuyển và thời gian trong tiếng Anh:",
+    "options": [
+      { "key": "A", "text": "I usually commute to work by subway." },
+      { "key": "B", "text": "She walked to the café on foot." },
+      { "key": "C", "text": "They arrived at the airport on 6 p.m." },
+      { "key": "D", "text": "We are planning a trip to Da Lat in July." }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Dùng \"by + phương tiện\" (by subway), \"on foot\" (đi bộ), và \"in + tháng\" (in July) đều chính xác. Câu C sai vì trước giờ giấc (6 p.m.) phải dùng \"at\", không dùng \"on\".",
+    "topic": "Ngữ pháp A2 – Giới từ thông dụng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "BASIC",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong tiếng Anh chuẩn, các danh từ \"advice\" (lời khuyên), \"information\" (thông tin) và \"luggage\" (hành lý) đều là danh từ đếm được nên có thể viết ở dạng số nhiều là \"advices\", \"informations\" hoặc \"luggages\".",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Cả \"advice\", \"information\" và \"luggage\" đều là danh từ KHÔNG đếm được trong tiếng Anh; ta không thêm -s và muốn đếm phải dùng cụm như \"a piece of advice\" hoặc \"some information\".",
+    "topic": "Ngữ pháp A2 – Danh từ đếm được & không đếm được",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cụm động từ (phrasal verb) phù hợp trong ngữ cảnh công việc (Trình độ B1):\n\"Due to the client's flight delay, we had to ______ the afternoon presentation until Thursday morning.\"",
+    "options": [
+      { "key": "A", "text": "put on" },
+      { "key": "B", "text": "put off" },
+      { "key": "C", "text": "put out" },
+      { "key": "D", "text": "put away" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Put off\" nghĩa là hoãn lại sang thời điểm khác (tương đương postpone). Các cụm khác: put on (mặc vào/tăng cân), put out (dập tắt lửa), put away (cất gọn đồ đạc).",
+    "topic": "Từ vựng B1 – Cụm động từ công sở",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm lỗi sai ngữ pháp (đặt trong ngoặc vuông) trong câu sau:\n\"Although [she was exhausted] (A), [but] (B) Linh stayed up [to finish] (C) the quarterly budget report [on time] (D).\"",
+    "options": [
+      { "key": "A", "text": "(A) she was exhausted" },
+      { "key": "B", "text": "(B) but" },
+      { "key": "C", "text": "(C) to finish" },
+      { "key": "D", "text": "(D) on time" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lỗi sai phổ biến của người Việt: trong tiếng Anh KHÔNG dùng \"but\" khi mệnh đề trước đã có liên từ \"Although / Even though / Though\". Cần bỏ từ \"but\" ở vị trí (B).",
+    "topic": "Sửa lỗi sai – Liên từ nhượng bộ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng hoàn thành câu kết email công việc lịch sự:\n\"I look forward ______ from you at your earliest convenience.\"",
+    "options": [
+      { "key": "A", "text": "to hear" },
+      { "key": "B", "text": "hearing" },
+      { "key": "C", "text": "to hearing" },
+      { "key": "D", "text": "hear" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trong cụm \"look forward to\", từ \"to\" đóng vai trò là giới từ chứ không phải \"to V\", vì vậy phía sau bắt buộc dùng danh động từ (V-ing) hoặc danh từ -> \"look forward to hearing\".",
+    "topic": "Giao tiếp công sở – Viết email",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ vựng phù hợp nhất điền vào chỗ trống trong tình huống đời sống/tài chính cá nhân:\n\"Before signing the apartment lease, make sure you read every clause carefully to avoid any hidden ______.\"",
+    "options": [
+      { "key": "A", "text": "fees" },
+      { "key": "B", "text": "salaries" },
+      { "key": "C", "text": "rewards" },
+      { "key": "D", "text": "tips" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"Hidden fees\" là cụm từ thông dụng chỉ các khoản phụ phí ẩn trong hợp đồng thuê nhà hoặc dịch vụ. Các phương án còn lại (lương, phần thưởng, tiền bo/mẹo) không hợp ngữ cảnh hợp đồng thuê.",
+    "topic": "Từ vựng B1 – Đời sống & Tài chính",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc thông báo nội bộ sau và trả lời câu hỏi:\n\"Notice to all staff: The building's main elevator will undergo routine maintenance this Saturday from 8:00 a.m. to 1:00 p.m. Employees working on floors 4 to 8 are kindly requested to use the service lift near the east staircase. Please avoid carrying heavy equipment up the emergency stairs.\"\nNhân viên làm việc ở tầng 6 vào lúc 10:00 sáng thứ Bảy nên di chuyển như thế nào?",
+    "options": [
+      { "key": "A", "text": "Sử dụng thang máy chính như bình thường" },
+      { "key": "B", "text": "Sử dụng thang máy dịch vụ (service lift) gần cầu thang phía đông" },
+      { "key": "C", "text": "Vận chuyển thiết bị nặng theo lối cầu thang thoát hiểm" },
+      { "key": "D", "text": "Chờ đến sau 1:00 trưa mới được phép vào tòa nhà" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thông báo nêu rõ thang máy chính bảo trì từ 8:00 sáng đến 1:00 trưa thứ Bảy, và nhân viên ở tầng 4–8 (bao gồm tầng 6) được đề nghị dùng \"service lift near the east staircase\".",
+    "topic": "Đọc hiểu ngữ cảnh – Thông báo văn phòng",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu sử dụng ĐÚNG nghĩa cụm động từ (phrasal verbs) thông dụng trong giao tiếp B1:",
+    "options": [
+      { "key": "A", "text": "Could you look after my plants while I'm away on a business trip?" },
+      { "key": "B", "text": "We've run out of printer paper, so let's order another box." },
+      { "key": "C", "text": "He turned down the job offer because the commute was too long." },
+      { "key": "D", "text": "She decided to give up coffee, meaning she now drinks four cups every morning." }
+    ],
+    "correctAnswer": ["A", "B", "C"],
+    "explanation": "\"Look after\" (chăm sóc), \"run out of\" (cạn kiệt/hết sạch), và \"turn down\" (từ chối lời đề nghị) đều dùng đúng ngữ cảnh. Câu D sai nghĩa vì \"give up\" nghĩa là từ bỏ hoàn toàn chứ không phải uống nhiều thêm.",
+    "topic": "Từ vựng B1 – Cụm động từ đời sống",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Câu \"You don't have to wear a suit to the Friday team lunch; smart casual is completely fine.\" có nghĩa là nhân viên BỊ CẤM mặc vest khi đi ăn trưa thứ Sáu.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. \"Don't have to\" nghĩa là KHÔNG BẮT BUỘC (tùy chọn, không cần thiết), khác hoàn toàn với \"mustn't\" (cấm đoán). Nếu muốn mặc vest vẫn được, chỉ là không cần thiết.",
+    "topic": "Ngữ pháp B1 – Động từ khuyết thiếu",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "INTERMEDIATE",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong câu \"I've been working at this marketing agency for three years.\", việc dùng thì hiện tại hoàn thành tiếp diễn nhấn mạnh quá trình làm việc bắt đầu từ 3 năm trước và vẫn đang tiếp diễn đến hiện tại.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Thì hiện tại hoàn thành tiếp diễn (have/has been + V-ing) kết hợp với \"for + khoảng thời gian\" diễn tả hành động kéo dài liên tục từ quá khứ đến hiện tại.",
+    "topic": "Ngữ pháp B1 – Thì động từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn dạng đúng của động từ theo ngữ cảnh công sở (Trình độ B2):\n\"Did you remember ______ the signed invoice to the accounting department before leaving the office?\"",
+    "options": [
+      { "key": "A", "text": "sending" },
+      { "key": "B", "text": "to send" },
+      { "key": "C", "text": "send" },
+      { "key": "D", "text": "sent" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phân biệt cấu trúc với \"remember\": \"remember + to V\" nghĩa là nhớ phải làm một nhiệm vụ nào đó (chưa làm hoặc cần thực hiện trước khi rời đi); còn \"remember + V-ing\" nghĩa là nhớ lại một ký ức đã làm trong quá khứ.",
+    "topic": "Ngữ pháp B2 – Gerund & Infinitive",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm phần chứa lỗi sai ngữ pháp (đặt trong ngoặc vuông) trong câu sau:\n\"[The number] (A) of remote employees [working] (B) across different time zones [have increased] (C) sharply over the past [two years] (D).\"",
+    "options": [
+      { "key": "A", "text": "(A) The number" },
+      { "key": "B", "text": "(B) working" },
+      { "key": "C", "text": "(C) have increased" },
+      { "key": "D", "text": "(D) two years" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Phân biệt chủ ngữ: \"The number of + N(số nhiều)\" (con số, số lượng của...) chia động từ ở SỐ ÍT, khác với \"A number of + N(số nhiều)\" (một số nhiều...). Do đó vị trí (C) phải sửa thành \"has increased\".",
+    "topic": "Sửa lỗi sai – Hòa hợp chủ vị",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn thành ngữ giao tiếp công sở phù hợp nhất với ngữ cảnh (Trình độ B2):\n\"Before we launch the product campaign, let's schedule a quick sync to make sure everyone is ______.\"",
+    "options": [
+      { "key": "A", "text": "under the weather" },
+      { "key": "B", "text": "on the same page" },
+      { "key": "C", "text": "out of the blue" },
+      { "key": "D", "text": "behind the times" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Be on the same page\" là thành ngữ công sở phổ biến, nghĩa là mọi người cùng thống nhất cách hiểu và mục tiêu chung. Các cụm khác: under the weather (hơi mệt/ốm), out of the blue (bất ngờ), behind the times (lạc hậu).",
+    "topic": "Giao tiếp công sở – Thành ngữ B2",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cụm liên từ chỉ điều kiện phù hợp trong hợp đồng/công việc:\n\"We can approve the extended deadline ______ the updated draft reaches our desk by Friday noon.\"",
+    "options": [
+      { "key": "A", "text": "in case of" },
+      { "key": "B", "text": "provided that" },
+      { "key": "C", "text": "unless" },
+      { "key": "D", "text": "despite" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Provided that\" (miễn là / với điều kiện là) nối với một mệnh đề điều kiện đầy đủ (\"the updated draft reaches...\"). \"In case of\" và \"despite\" đi với cụm danh từ; \"unless\" (trừ khi) làm ngược nghĩa câu.",
+    "topic": "Ngữ pháp B2 – Liên từ điều kiện",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn email nội bộ sau và trả lời câu hỏi:\n\"Hi team, following yesterday's QA review, we have decided to push the mobile app update back by one week. While the user interface redesign is complete, our security engineers flagged a minor latency issue under heavy server load. Conducting additional stress tests now will spare our customers disruptions later. Please use the extra week to update the help-center articles accordingly.\"\nLý do chính khiến nhóm quyết định lùi lịch phát hành bản cập nhật ứng dụng là gì?",
+    "options": [
+      { "key": "A", "text": "Bộ phận thiết kế giao diện chưa hoàn thiện phần chỉnh sửa." },
+      { "key": "B", "text": "Kỹ sư bảo mật phát hiện vấn đề độ trễ khi tải nặng và cần kiểm thử thêm để tránh gián đoạn cho người dùng." },
+      { "key": "C", "text": "Nhân viên viết tài liệu hướng dẫn xin nghỉ phép một tuần." },
+      { "key": "D", "text": "Khách hàng yêu cầu giữ nguyên phiên bản ứng dụng cũ vĩnh viễn." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Email nêu rõ phần thiết kế UI đã xong (\"is complete\"), nhưng kỹ sư bảo mật phát hiện lỗi độ trễ nhỏ khi máy chủ tải nặng nên cần thêm thời gian chạy kiểm thử chịu tải (stress tests) nhằm tránh sự cố cho khách hàng.",
+    "topic": "Đọc hiểu ngữ cảnh – Email công việc",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG cấu trúc ngữ pháp trong tiếng Anh giao tiếp – học thuật trình độ B2:",
+    "options": [
+      { "key": "A", "text": "I'm used to working with international clients across different time zones." },
+      { "key": "B", "text": "She apologized for not replying to your email sooner." },
+      { "key": "C", "text": "He explained me the updated travel reimbursement policy." },
+      { "key": "D", "text": "Neither option seems practical given our current departmental budget." }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "\"Be used to + V-ing\" (quen với việc), \"apologize for + (not) V-ing\" (xin lỗi vì đã không...), và \"Neither + N(số ít) + V(số ít)\" đều chuẩn xác. Câu C sai vì động từ \"explain\" không nhận tân ngữ gián tiếp chỉ người ngay sau nó; phải viết là \"explained the updated policy to me\".",
+    "topic": "Ngữ pháp B2 – Cấu trúc động từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các cụm kết hợp từ (collocations) TỰ NHIÊN và ĐÚNG chuẩn trong tiếng Anh học thuật/công sở:",
+    "options": [
+      { "key": "A", "text": "conduct a survey (tiến hành khảo sát)" },
+      { "key": "B", "text": "make a decision (đưa ra quyết định)" },
+      { "key": "C", "text": "do a mistake (mắc lỗi)" },
+      { "key": "D", "text": "reach a consensus (đạt được sự đồng thuận)" }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Các collocations chuẩn gồm \"conduct a survey\", \"make a decision\" và \"reach a consensus\". Phương án C sai vì đi với \"mistake\" phải dùng động từ \"make\" (make a mistake), không dùng \"do\".",
+    "topic": "Từ vựng B2 – Collocations",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "GOOD",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Hai câu \"She stopped buying bottled water.\" và \"She stopped to buy bottled water.\" mang ý nghĩa hoàn toàn giống nhau.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. \"Stop + V-ing\" (stopped buying) nghĩa là dừng hẳn thói quen mua nước đóng chai; còn \"stop + to V\" (stopped to buy) nghĩa là dừng việc đang làm (như đang đi bộ/lái xe) lại để ghé mua nước đóng chai.",
+    "topic": "Ngữ pháp B2 – Gerund & Infinitive",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn từ vựng trình độ C1 phù hợp nhất về sắc thái ngữ nghĩa trong văn phong điều hành:\n\"To eliminate redundant approval steps across departments, the operations director proposed ______ the procurement workflow.\"",
+    "options": [
+      { "key": "A", "text": "streamlining" },
+      { "key": "B", "text": "prolonging" },
+      { "key": "C", "text": "obscuring" },
+      { "key": "D", "text": "escalating" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\"Streamline\" (động từ) mang nghĩa tinh giản, hợp lý hóa một quy trình để hoạt động trơn tru và hiệu quả hơn, khớp với mục tiêu loại bỏ các bước phê duyệt thừa (redundant steps).",
+    "topic": "Từ vựng C1 – Quản trị & Học thuật",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn cụm giới từ trang trọng (trình độ C1) phù hợp nhất với ngữ cảnh câu:\n\"______ the recent audit findings, the board decided to revise its internal compliance guidelines immediately.\"",
+    "options": [
+      { "key": "A", "text": "At the expense of" },
+      { "key": "B", "text": "In light of" },
+      { "key": "C", "text": "Regardless of" },
+      { "key": "D", "text": "By virtue of" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"In light of\" nghĩa là \"xét đến / căn cứ vào (những phát hiện mới nhất)\", rất hay dùng trong văn bản trang trọng khi đưa ra quyết định dựa trên kết quả kiểm toán/nghiên cứu. \"At the expense of\" nghĩa là gây tổn hại đến; \"regardless of\" là bất chấp.",
+    "topic": "Từ vựng & Cấu trúc C1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Tìm phần chứa lỗi sai về cấu trúc song song hoặc kết hợp từ trong câu sau (Trình độ C1):\n\"Effective leadership requires [not only] (A) articulating a clear strategic vision, [but also] (B) [the ability of listening] (C) actively to frontline [feedback] (D).\"",
+    "options": [
+      { "key": "A", "text": "(A) not only" },
+      { "key": "B", "text": "(B) but also" },
+      { "key": "C", "text": "(C) the ability of listening" },
+      { "key": "D", "text": "(D) feedback" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Có hai lỗi ở vị trí (C): thứ nhất, cấu trúc song song \"not only + V-ing (articulating)... but also + V-ing\" đòi hỏi vế sau phải là \"listening\"; thứ hai, danh từ \"ability\" không đi với \"of V-ing\" mà dùng \"ability to V\". Do đó cần sửa (C) thành \"listening\".",
+    "topic": "Sửa lỗi sai C1 – Cấu trúc song song",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Đọc đoạn trích học thuật/nghề nghiệp (Trình độ C1) và trả lời câu hỏi:\n\"Asynchronous messaging tools were originally championed as an antidote to rigid office schedules, granting employees greater autonomy over when they work. Paradoxically, in organizations where response-time norms remain unspoken, the same tools often perpetuate an 'always-on' culture, eroding evening recovery time. Research in organizational psychology therefore suggests that establishing explicit norms around digital disconnection matters far more than merely offering flexible hours.\"\nNghịch lý mà đoạn trích trên chỉ ra là gì?",
+    "options": [
+      { "key": "A", "text": "Công cụ nhắn tin bất đồng bộ làm giảm tốc độ truyền tải thông tin trong văn phòng truyền thống." },
+      { "key": "B", "text": "Những công cụ vốn được thiết kế để tăng tính linh hoạt lại vô tình duy trì văn hóa trực tuyến liên tục nếu thiếu quy ước rõ ràng về thời gian phản hồi." },
+      { "key": "C", "text": "Nhân viên có giờ làm việc linh hoạt thường từ chối sử dụng các công cụ giao tiếp trực tuyến." },
+      { "key": "D", "text": "Tâm lý học tổ chức khuyên các công ty nên quay lại lịch làm việc cố định 100% tại văn phòng." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn trích dùng từ \"Paradoxically\" để nêu nghịch lý: công cụ giao tiếp bất đồng bộ ban đầu nhằm tạo sự tự chủ và linh hoạt, nhưng khi thiếu quy ước rõ ràng về thời gian phản hồi (\"unspoken\"), chúng lại tạo ra áp lực luôn sẵn sàng trực tuyến (\"always-on\"), làm xói mòn thời gian nghỉ ngơi.",
+    "topic": "Đọc hiểu ngữ cảnh C1",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "SINGLE_CHOICE",
+    "content": "Chọn đáp án đúng để nối hai mệnh đề thành một câu phức chuẩn văn phong C1 (tránh lỗi ghép câu comma splice):\n\"The investment committee reviewed three funding proposals, ______ met all the criteria for sustainable financing.\"",
+    "options": [
+      { "key": "A", "text": "none of them" },
+      { "key": "B", "text": "none of which" },
+      { "key": "C", "text": "neither of which" },
+      { "key": "D", "text": "none of whom" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sau dấu phẩy cần một đại từ quan hệ để liên kết mệnh đề quan hệ (dùng \"none of them\" sẽ tạo lỗi nối sai hai mệnh đề độc lập bằng dấu phẩy – comma splice). Vì có 3 đề xuất (số lượng >= 3, chỉ vật), ta không dùng \"neither\" (chỉ 2) hay \"whom\" (chỉ người), mà chọn \"none of which\".",
+    "topic": "Ngữ pháp C1 – Mệnh đề quan hệ lượng từ",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "MULTIPLE_CHOICE",
+    "content": "Chọn các câu viết ĐÚNG chuẩn văn phong học thuật và giao tiếp cấp cao (trình độ C1):",
+    "options": [
+      { "key": "A", "text": "Preliminary data suggest that flexible scheduling may improve retention among mid-career staff." },
+      { "key": "B", "text": "The discrepancy in quarterly figures warrants closer scrutiny before any conclusions are drawn." },
+      { "key": "C", "text": "There is a bunch of stuff going wrong in this report, which is super annoying." },
+      { "key": "D", "text": "Had the risk assessment been conducted more rigorously, the supply bottleneck might have been averted." }
+    ],
+    "correctAnswer": ["A", "B", "D"],
+    "explanation": "Câu A sử dụng ngôn ngữ rào đón học thuật chuẩn mực (\"Preliminary data suggest... may\"). Câu B dùng từ vựng chính xác trang trọng (\"discrepancy\", \"warrants closer scrutiny\"). Câu D dùng đảo ngữ điều kiện loại 3 chuẩn xác. Câu C dùng văn nói xuồng xã (\"a bunch of stuff\", \"super annoying\"), không phù hợp văn phong học thuật/công sở C1.",
+    "topic": "Văn phong học thuật C1 – Register & Hedging",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Trong văn viết học thuật tiếng Anh, hai danh từ \"research\" (nghiên cứu) và \"evidence\" (bằng chứng) thường xuyên được chia ở dạng số nhiều là \"researches\" và \"evidences\" để tăng tính trang trọng.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "FALSE",
+    "explanation": "Nhận định này sai. Trong tiếng Anh chuẩn học thuật, cả \"research\" và \"evidence\" đều là danh từ không đếm được; không viết \"researches\" hay \"evidences\". Khi muốn diễn đạt số nhiều, người viết dùng \"studies\" hoặc \"pieces of evidence\".",
+    "topic": "Văn phong học thuật C1 – Danh từ học thuật",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  },
+  {
+    "level": "ADVANCED",
+    "type": "TRUE_FALSE",
+    "content": "Nhận định sau đây đúng hay sai: Câu \"What sets this candidate apart from the others is her ability to translate complex technical data into actionable business insights.\" sử dụng cấu trúc câu chẻ với \"What...\" (wh-cleft sentence) nhằm nhấn mạnh lợi thế khác biệt của ứng viên.",
+    "options": [
+      { "key": "TRUE", "text": "Đúng" },
+      { "key": "FALSE", "text": "Sai" }
+    ],
+    "correctAnswer": "TRUE",
+    "explanation": "Nhận định này đúng. Cấu trúc câu chẻ \"What + mệnh đề... + is + cụm danh từ\" dồn trọng tâm thông tin vào phần đứng sau động từ \"to be\" (khả năng chuyển hóa dữ liệu kỹ thuật thành góc nhìn kinh doanh thực tiễn), rất hiệu quả trong viết báo cáo và phỏng vấn C1.",
+    "topic": "Ngữ pháp C1 – Câu nhấn mạnh",
+    "status": "PUBLISHED",
+    "source": "Dữ liệu mẫu do AI soạn – cần giáo viên kiểm duyệt"
+  }
+]
