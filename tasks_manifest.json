@@ -1,40 +1,35 @@
 {
   "project": "StudyMate",
-  "stage": "Giai đoạn 2 – Ghép bạn học",
+  "stage": "Giai đoạn 3 – Phòng học trực tuyến (Đã cài thư viện, sẵn sàng triển khai)",
   "sequential_tasks": [
     {
-      "id": "s2-seq-1-socketio-setup",
-      "title": "Cài đặt Socket.IO server/client và middleware xác thực cookie JWT",
-      "status": "done"
-    },
-    {
-      "id": "s2-seq-2-presence-manager",
-      "title": "Xây dựng trình quản lý trạng thái người dùng (OFFLINE/IDLE/SEARCHING/MATCHED/IN_ROOM) hỗ trợ nhiều tab & giữ chỗ 15s",
+      "id": "s3-seq-1-deps",
+      "title": "Cài đặt @excalidraw/excalidraw và mathjax-full cho client",
       "status": "done"
     }
   ],
   "parallel_independent_tasks": [
     {
-      "id": "s2-par-1-matching-engine",
-      "title": "Xây dựng thuật toán ghép 1-1 & nhóm (2–3 người) có mutex, lọc chặn, tách THPT và vòng quét 5s",
-      "status": "done"
+      "id": "s3-par-1-board-chat-backend",
+      "title": "Xây dựng board state in-memory + lưu DB 10s, API upload ảnh phòng (/rooms/:id/files), chat filter/anti-spam/sanitize và timeout 5p/30p",
+      "status": "pending"
     },
     {
-      "id": "s2-par-2-room-lifecycle-base",
-      "title": "Xây dựng API & Socket sự kiện phòng học cơ bản (join/leave/end, kiểm tra quyền thành viên)",
-      "status": "done"
+      "id": "s3-par-2-excalidraw-mathjax-ui",
+      "title": "Xây dựng bảng trắng Excalidraw (vi-VN), delta sync + reconcileElements, con trỏ cộng tác, chèn/sửa công thức MathJax SVG và chèn ảnh",
+      "status": "pending"
     },
     {
-      "id": "s2-par-3-frontend-matching",
-      "title": "Xây dựng Socket store, FindMatePage, thanh trạng thái tìm kiếm toàn cục, màn hình ghép thành công 5s và StudyRoomPage cơ bản",
-      "status": "done"
+      "id": "s3-par-3-chat-summary-ui",
+      "title": "Xây dựng khung Chat KaTeX + ngăn kéo mobile + trang Tổng kết buổi học (/rooms/:roomId/summary)",
+      "status": "pending"
     }
   ],
   "verification_tasks": [
     {
-      "id": "s2-ver-1-e2e-stage2",
-      "title": "Chạy seed:demo và kiểm thử toàn bộ 11 tiêu chí nghiệm thu Giai đoạn 2 + cập nhật README.md, CHANGELOG.md",
-      "status": "done"
+      "id": "s3-ver-1-e2e-stage3",
+      "title": "Kiểm thử 7 tiêu chí nghiệm thu Giai đoạn 3 + cập nhật README.md, CHANGELOG.md",
+      "status": "pending"
     }
   ]
 }
