@@ -32,6 +32,7 @@ import {
   Sparkles,
   Terminal,
   TestTube2,
+  Users,
   Zap,
 } from 'lucide-react';
 import toast from 'react-hot-toast';
@@ -364,17 +365,27 @@ export function SubjectsPage() {
                                         Tiếp tục làm bài
                                       </Button>
                                     ) : subject.latestAttempt ? (
-                                      <Button
-                                        size="sm"
-                                        className="flex-1"
-                                        disabled={cooldownSecs > 0}
-                                        onClick={() => navigate(`/tests/${subject.code}`)}
-                                      >
-                                        <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                                        {cooldownSecs > 0
-                                          ? `Chờ ${cooldownMins}p để làm lại`
-                                          : 'Kiểm tra lại'}
-                                      </Button>
+                                      <>
+                                        <Button
+                                          size="sm"
+                                          className="flex-1"
+                                          onClick={() => navigate(`/find-mate?subject=${subject.code}`)}
+                                        >
+                                          <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                                          Tìm bạn học
+                                        </Button>
+                                        <Button
+                                          size="sm"
+                                          variant="outline"
+                                          disabled={cooldownSecs > 0}
+                                          onClick={() => navigate(`/tests/${subject.code}`)}
+                                        >
+                                          <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                                          {cooldownSecs > 0
+                                            ? `Chờ ${cooldownMins}p`
+                                            : 'Kiểm tra lại'}
+                                        </Button>
+                                      </>
                                     ) : (
                                       <Button
                                         size="sm"

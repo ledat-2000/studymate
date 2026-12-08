@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { BookOpen, ChevronDown, Home, KeyRound, LogOut, Menu, Shield, X } from 'lucide-react';
+import { BookOpen, ChevronDown, Home, KeyRound, LogOut, Menu, Shield, Users, X } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { useAuthStore } from '../stores/useAuthStore';
 import { Avatar } from './Avatar';
@@ -23,6 +23,7 @@ export function Navbar() {
   const navItems = [
     { to: '/', label: 'Trang chủ', icon: Home },
     { to: '/subjects', label: 'Môn học', icon: BookOpen },
+    { to: '/find-mate', label: 'Tìm bạn học', icon: Users },
     ...(user.role === 'ADMIN' ? [{ to: '/admin', label: 'Quản trị', icon: Shield }] : []),
   ];
 

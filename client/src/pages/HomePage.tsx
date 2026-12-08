@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowRight, BookOpen, CheckCircle2, Circle, ClipboardCheck, Clock, Play } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Circle, ClipboardCheck, Clock, Play, Users } from 'lucide-react';
 import { getMyAttemptsApi } from '../api/auth';
 import { listSubjectsApi, SubjectItem } from '../api/subjects';
 import { Button } from '../components/Button';
@@ -74,14 +74,21 @@ export function HomePage() {
                 StudyMate – Learn Together, Grow Together. Chọn môn học quan tâm và hoàn thành bài kiểm tra đầu vào để xác định trình độ của bạn.
               </p>
             </div>
-            <div className="shrink-0">
+            <div className="shrink-0 flex flex-wrap gap-3">
               <Link
-                to="/subjects"
+                to="/find-mate"
                 className="inline-flex items-center gap-2 rounded-[12px] bg-white px-5 py-3 text-sm font-semibold text-[#2563EB] shadow-sm hover:bg-blue-50 transition-colors"
               >
-                <BookOpen className="h-4 w-4" aria-hidden="true" />
-                Khám phá danh mục môn học
+                <Users className="h-4 w-4" aria-hidden="true" />
+                Tìm bạn học ngay
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                to="/subjects"
+                className="inline-flex items-center gap-2 rounded-[12px] border border-white/40 bg-white/10 px-4 py-3 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+              >
+                <BookOpen className="h-4 w-4" aria-hidden="true" />
+                Danh mục môn học
               </Link>
             </div>
           </div>
@@ -96,7 +103,7 @@ export function HomePage() {
             <p className="mt-1 text-sm text-[#64748B]">
               Hoàn thành các bước bên dưới để ghi nhận trình độ môn học của bạn.
             </p>
-            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
               <div
                 className={`flex items-start gap-3 rounded-[12px] border p-4 ${
                   hasSelected ? 'border-emerald-200 bg-emerald-50/50' : 'border-[#E2E8F0] bg-[#F8FAFC]'
@@ -109,12 +116,12 @@ export function HomePage() {
                 )}
                 <div className="space-y-1">
                   <p className="text-sm font-semibold text-[#0F172A]">
-                    Bước 1: Chọn môn học quan tâm
+                    Bước 1: Chọn môn học
                   </p>
                   <p className="text-xs text-[#64748B]">
                     {hasSelected
                       ? `Bạn đã chọn ${selectedSubjects.length} môn học.`
-                      : 'Chọn một hoặc nhiều môn học bạn muốn ôn tập và kiểm tra trình độ.'}
+                      : 'Chọn một hoặc nhiều môn học bạn muốn ôn tập.'}
                   </p>
                   {!hasSelected && (
                     <Link
@@ -141,12 +148,24 @@ export function HomePage() {
                 )}
                 <div className="space-y-1">
                   <p className="text-sm font-semibold text-[#0F172A]">
-                    Bước 2: Làm bài kiểm tra đầu vào
+                    Bước 2: Làm bài kiểm tra
                   </p>
                   <p className="text-xs text-[#64748B]">
                     {hasCompletedTest
                       ? `Bạn đã hoàn thành ${attempts.length} bài kiểm tra.`
-                      : 'Làm bài kiểm tra 20 câu (25 phút) để hệ thống xếp loại trình độ.'}
+                      : 'Làm bài kiểm tra 20 câu (25 phút) để xác định trình độ.'}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3 rounded-[12px] border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+                <Circle className="mt-0.5 h-5 w-5 shrink-0 text-[#64748B]" aria-hidden="true" />
+                <div className="space-y-1">
+                  <p className="text-sm font-semibold text-[#0F172A]">
+                    Bước 3: Tìm bạn học
+                  </p>
+                  <p className="text-xs text-[#64748B]">
+                    Ghép tự động với bạn học cùng môn có trình độ tương đương (chênh ≤ 10 điểm).
                   </p>
                 </div>
               </div>
@@ -238,14 +257,15 @@ export function HomePage() {
                         <>
                           <Button
                             size="sm"
-                            variant="outline"
                             className="flex-1"
-                            onClick={() => navigate(`/results/${subject.latestAttempt!.id}`)}
+                            onClick={() => navigate(`/find-mate?subject=${subject.code}`)}
                           >
-                            Xem kết quả
+                            <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                            Tìm bạn
                           </Button>
                           <Button
                             size="sm"
+                            variant="outline"
                             className="flex-1"
                             disabled={cooldownSecs > 0}
                             onClick={() => navigate(`/tests/${subject.code}`)}

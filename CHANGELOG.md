@@ -1,5 +1,20 @@
 # Nhật ký thay đổi (CHANGELOG)
 
+## [0.2.0] - 2026-12-08 (Giai đoạn 2 – Ghép bạn học)
+### Đã triển khai
+- **Socket.IO & Trạng thái người dùng:**
+  - Tích hợp Socket.IO xác thực bằng JWT trong cookie `httpOnly` ngay khi kết nối (`server/src/socket/index.ts`).
+  - Xây dựng máy trạng thái in-memory (`OFFLINE`, `IDLE`, `SEARCHING`, `MATCHED`, `IN_ROOM`) hỗ trợ mở nhiều tab đồng thời, giữ chỗ hàng đợi **15 giây** khi đóng toàn bộ tab và tự giải phóng nếu quá hạn (`presence.service.ts`).
+- **Thuật toán ghép bạn học tự động (`matching.service.ts`):**
+  - Hàng đợi phân tách theo `(subjectId, mode)` bảo vệ bằng khóa tuần tự (`mutex`) chống ghép trùng khi nhiều người bấm tìm cùng lúc.
+  - Thực thi đầy đủ quy tắc ghép: chênh lệch điểm ≤ 10 điểm (thang 100), chọn ngẫu nhiên trong tập phù hợp, không ghép người đang ở phòng khác, không ghép 2 người đã chặn nhau, và tách riêng nhóm **Học sinh THPT** (chỉ ghép với nhau).
+  - Hỗ trợ **Học 1-1** và **Học nhóm (2–3 người)** với vòng quét định kỳ mỗi **5 giây** tự động ghép phòng 2 người nếu đã chờ ≥ `GROUP_WAIT_SECONDS` (mặc định 60 giây).
+- **Giao diện Tìm bạn học & Phòng học cơ bản:**
+  - Trang **Tìm bạn học** (`/find-mate`): hiển thị môn đã chọn & điểm kiểm tra tự động, môn chưa kiểm tra hiển thị mờ kèm nút làm bài, bộ lọc 1-1/Nhóm, bộ đếm thời gian chờ và số người đang tìm thật.
+  - Thanh trạng thái tìm kiếm toàn cục ở đầu trang (`SearchStatusBanner`) khi người dùng chuyển sang trang khác trong lúc chờ.
+  - Màn hình ghép thành công (`MatchFoundOverlay`): âm thanh thông báo nhẹ, nhấp nháy tiêu đề tab *"Đã tìm thấy bạn học!"*, danh sách thành viên (ẩn email), đếm ngược 5 giây tự động vào phòng và nút *"Vào phòng ngay"*.
+  - Nền tảng phòng học (`/rooms/:roomId`) với kiểm tra quyền truy cập thành viên, hiển thị trạng thái trực tuyến/mất kết nối/đã rời, rời phòng và kết thúc buổi học.
+
 ## [0.1.0] - 2026-12-08 (Giai đoạn 1 – Nền tảng)
 ### Đã triển khai
 - **Hạ tầng & Cơ sở dữ liệu:**

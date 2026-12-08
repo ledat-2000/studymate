@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Award, CheckCircle2, Clock, HelpCircle, RotateCcw, XCircle } from 'lucide-react';
+import { Award, CheckCircle2, Clock, HelpCircle, RotateCcw, Users, XCircle } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { getApiErrorMessage } from '../api/client';
 import { getAttemptApi, ReviewQuestion, SubmittedAttempt } from '../api/tests';
@@ -171,7 +171,12 @@ export function TestResultPage() {
           </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#E2E8F0] pt-5">
+            <Button onClick={() => navigate(`/find-mate?subject=${result.subject.code}`)}>
+              <Users className="h-4 w-4" aria-hidden="true" />
+              Tìm bạn học môn này
+            </Button>
             <Button
+              variant="outline"
               disabled={cooldownSecs > 0}
               onClick={() => navigate(`/tests/${result.subject.code}`)}
             >

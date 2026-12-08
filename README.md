@@ -144,8 +144,12 @@ Giải thích:
 npm run seed:demo
 ```
 
-Lệnh này tạo 6 tài khoản thử nghiệm `demo1` … `demo6` (email `demo1@studymate.test` … `demo6@studymate.test`, mật khẩu chung `Demo@1234`, tên có tiền tố `[Thử nghiệm]`).  
-Bạn có thể mở đồng thời trên nhiều trình duyệt khác nhau (ví dụ: **Chrome**, **Edge**, và **Cửa sổ ẩn danh**) để kiểm tra các phiên đăng nhập độc lập.
+Lệnh này tạo 6 tài khoản thử nghiệm `demo1` … `demo6` (email `demo1@studymate.test` … `demo6@studymate.test`, mật khẩu chung `Demo@1234`, tên có tiền tố `[Thử nghiệm]`) kèm sẵn kết quả Giải tích 1 (`60, 70, 75, 78, 82, 88`).  
+Để thử nghiệm ghép bạn học theo thời gian thực:
+1. Mở nhiều trình duyệt hoặc cửa sổ khác nhau (ví dụ: **Chrome**, **Edge**, và **Cửa sổ ẩn danh**).
+2. Đăng nhập mỗi cửa sổ bằng một tài khoản (`demo2`, `demo3`, `demo4`, `demo5`…).
+3. Vào trang **Tìm bạn học** (`/find-mate`), chọn môn **Giải tích 1**, chọn **Học 1-1** hoặc **Học nhóm (2–3 người)** rồi bấm **Bắt đầu tìm kiếm**.
+4. Hệ thống sẽ ghép những người có chênh lệch điểm ≤ 10 điểm và đưa vào phòng học sau 5 giây.
 
 Khi muốn xóa sạch toàn bộ tài khoản thử nghiệm này:
 ```bash
