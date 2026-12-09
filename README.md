@@ -219,9 +219,15 @@ Nếu muốn hệ thống gửi email thật khi người dùng quên mật kh�
 
 ## 10. Đưa StudyMate lên mạng 24/7 miễn phí (Render + Neon)
 
-Dự án đã có sẵn file [render.yaml](render.yaml) để triển khai trọn bộ Frontend + Backend + Socket.IO trên một đường link HTTPS cố định:
+Dự án đã cấu hình sẵn file [render.yaml](render.yaml) (mặc định đặt tên dịch vụ **`studymate-hust`** → đường dẫn **`https://studymate-hust.onrender.com`**; bạn có thể sửa trường `name` trong [render.yaml](render.yaml) thành tên khác nếu muốn):
 
-1. Tạo cơ sở dữ liệu PostgreSQL 16 miễn phí trên **[Neon](https://neon.tech)** (lấy chuỗi kết nối `DATABASE_URL`).
-2. Đăng nhập **[Render.com](https://render.com)** bằng tài khoản GitHub → bấm **New +** → chọn **Blueprint** → chọn kho `ledat-2000/studymate`.
-3. Khi Render hỏi biến môi trường chưa điền, dán chuỗi `DATABASE_URL` từ Neon và nhập `ADMIN_PASSWORD` tùy chọn (các biến khác như `JWT_SECRET` sẽ tự sinh).
-4. Bấm **Apply** và chờ khoảng 3–5 phút để Render chạy `npm install && npm run build`, tự tạo bảng, seed 26 môn học + bộ câu hỏi và mở link `https://studymate-xxxx.onrender.com` để gửi cho bạn bè sử dụng mọi lúc.
+1. Tạo cơ sở dữ liệu PostgreSQL 16 miễn phí trên **[Neon](https://neon.tech)**:
+   - Bấm **Connect** để lấy chuỗi kết nối `DATABASE_URL`.
+   - Lưu ý: tắt tùy chọn **Connection pooling** (chọn **Direct connection**, chuỗi **không** chứa `-pooler`) để lệnh migrate của Prisma chạy ổn định.
+2. Đăng nhập **[Render.com](https://render.com)** bằng tài khoản GitHub → bấm **New +** → chọn **Blueprint** → chọn kho `ledat-2000/studymate` (hoặc kho bạn đã fork).
+3. Ở màn hình điền biến môi trường của Render:
+   - `DATABASE_URL`: dán chuỗi kết nối từ Neon ở bước 1.
+   - `ADMIN_PASSWORD`: đặt mật khẩu quản trị viên bạn muốn (tối thiểu 8 ký tự).
+   - Các biến khác như `JWT_SECRET` sẽ tự sinh ngẫu nhiên; `CLIENT_URL` tự nhận diện từ tên miền Render (`RENDER_EXTERNAL_URL`).
+4. Bấm **Apply** và chờ khoảng 3–5 phút để Render cài thư viện, build mã nguồn, tự tạo bảng DB, nạp 26 môn học + bộ câu hỏi và mở link **`https://studymate-hust.onrender.com`**.
+5. Lưu ý gói **Free** trên Render: nếu không có người truy cập trong 15 phút, server sẽ tạm ngủ và mất khoảng 30–50 giây để đánh thức lại ở lượt mở đầu tiên. Dữ liệu tài khoản, điểm kiểm tra, phòng học, chat và bảng trắng lưu trên Neon vẫn được giữ nguyên.
