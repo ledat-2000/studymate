@@ -1,5 +1,20 @@
 # Nhật ký thay đổi (CHANGELOG)
 
+## [1.0.0] - 2026-12-09 (Giai đoạn 4 – Hoàn thiện)
+### Đã triển khai
+- **Hồ sơ cá nhân & Hồ sơ thu gọn (`/profile`, `/profile/edit`):**
+  - Trang **Hồ sơ cá nhân** (`/profile`): hiển thị đầy đủ thông tin tài khoản, ngày tham gia, thống kê thật (**tổng số buổi học**, **tổng thời gian học**, **bài kiểm tra đã hoàn thành**), danh sách môn đã chọn kèm số lần làm & nút làm lại/tìm bạn, bảng **Lịch sử kết quả kiểm tra** (bấm xem lại chi tiết bài làm), bảng **Lịch sử buổi học** (bấm xem lại bảng trắng & chat chỉ đọc tại `/history/:roomId`), và danh sách người dùng đã chặn (cho phép bỏ chặn).
+  - Trang **Chỉnh sửa hồ sơ** (`/profile/edit`): chỉnh sửa họ tên, đối tượng, trường học (giữ nguyên Email và Tên tài khoản cố định); tính năng **Đổi ảnh đại diện** (`POST /api/users/me/avatar`) chấp nhận JPG/PNG/WEBP tối đa 2MB, tự động cắt vuông và nén còn **256×256** bằng `sharp`.
+  - **Hồ sơ thu gọn** (`GET /api/users/:id/public`, modal trong tab Thành viên phòng học): chỉ hiển thị tên, ảnh đại diện, đối tượng, trường học, môn học và trình độ cho thành viên từng ghép chung phòng (tuyệt đối không lộ email hay lịch sử).
+  - Cập nhật **Thanh điều hướng** (`Navbar`) bổ sung lối vào Hồ sơ cá nhân và cập nhật **Trang chủ** bổ sung khu vực **Buổi học gần đây** từ dữ liệu thật (`GET /api/users/me/sessions`).
+- **Trang Quản trị đầy đủ (`/admin`):**
+  - Tab **Tổng quan** (`GET /api/admin/stats`): hiển thị toàn bộ số liệu thật — tổng người dùng, tài khoản đang trực tuyến, số người đang tìm bạn theo từng môn học, phòng đang hoạt động, bài kiểm tra hôm nay (múi giờ `Asia/Ho_Chi_Minh`) và báo cáo chờ xử lý.
+  - Tab **Người dùng** (`GET /api/admin/users`, `PATCH /api/admin/users/:id/lock`): tìm kiếm không dấu, lọc theo trạng thái, xem hồ sơ chi tiết, khóa/mở khóa tài khoản; tài khoản bị khóa bị đẩy ngay khỏi hàng đợi tìm bạn học, ngắt kết nối Socket.IO (`auth:locked`) và không thể đăng nhập.
+  - Tab **Báo cáo vi phạm** (`GET /api/admin/reports`, `PATCH /api/admin/reports/:id/resolve`): xem chi tiết báo cáo kèm toàn bộ lịch sử chat của phòng học liên quan, đánh dấu đã xử lý và hỗ trợ khóa nhanh tài khoản vi phạm.
+- **Tối ưu Responsive & Tài liệu:**
+  - Rà soát và tinh chỉnh responsive trên cả 3 kích thước `375px`, `768px`, `1280px` (bao gồm sửa lỗi tràn ngang `Navbar` khi mở tài khoản Admin ở `768px`), kiểm thử thao tác vẽ cảm ứng (touch) trên màn hình điện thoại và rà sạch toàn bộ nút chức năng.
+  - Hoàn thiện hướng dẫn sử dụng chi tiết và mục khắc phục sự cố trong `README.md`.
+
 ## [0.3.0] - 2026-12-09 (Giai đoạn 3 – Phòng học trực tuyến)
 ### Đã triển khai
 - **Bảng trắng tương tác Excalidraw & Đồng bộ thời gian thực:**

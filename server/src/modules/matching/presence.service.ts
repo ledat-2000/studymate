@@ -206,3 +206,28 @@ export function getOnlineUserCount(): number {
   }
   return count;
 }
+
+export async function forceDisconnectUser(userId: string, reasonMessage: string): Promise<void> {
+  const rec = users.get(userId);
+  if (rec) {
+    if (rec.disconnectTimer) {
+      clearTimeout(rec.disconnectTimer);
+      rec.disconnectTimer = null;
+    }
+    if (rec.matchedTimeout) {
+      clearTimeout(rec.matchedTimeout);
+      rec.matchedTimeout = null;
+    }
+    rec.status = 'OFFLINE';
+    rec.activeRoomId = null;
+    rec.socketIds.clear();
+  }
+
+  if (ioInstance) {
+    ioInstance.to(`user:${userId}`).emit('auth:locked', { message: reasonMessage });
+    const sockets = await ioInstance.in(`user:${userId}`).fetchSockets();
+    for (const sock of sockets) {
+      sock.disconnect(true);
+    }
+  }
+}

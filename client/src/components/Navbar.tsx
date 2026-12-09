@@ -1,6 +1,17 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { BookOpen, ChevronDown, Home, KeyRound, LogOut, Menu, Shield, Users, X } from 'lucide-react';
+import {
+  BookOpen,
+  ChevronDown,
+  Home,
+  KeyRound,
+  LogOut,
+  Menu,
+  Shield,
+  User,
+  Users,
+  X,
+} from 'lucide-react';
 import toast from 'react-hot-toast';
 import { useAuthStore } from '../stores/useAuthStore';
 import { Avatar } from './Avatar';
@@ -37,10 +48,10 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-[#E2E8F0] bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <div className="flex items-center gap-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6">
+        <div className="flex min-w-0 items-center gap-3 lg:gap-6">
           <Logo to="/" />
-          <nav aria-label="Điều hướng chính" className="hidden md:flex items-center gap-1">
+          <nav aria-label="Điều hướng chính" className="hidden md:flex items-center gap-0.5 lg:gap-1">
             {navItems.map((item) => {
               const Icon = item.icon;
               const active = isActive(item.to);
@@ -49,13 +60,13 @@ export function Navbar() {
                   key={item.to}
                   to={item.to}
                   aria-current={active ? 'page' : undefined}
-                  className={`inline-flex items-center gap-2 rounded-[10px] px-3 py-2 text-sm font-medium transition-colors duration-150 ${
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-[10px] px-2.5 py-2 text-sm font-medium transition-colors duration-150 lg:gap-2 lg:px-3 ${
                     active
                       ? 'bg-blue-50 text-[#2563EB]'
                       : 'text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]'
                   }`}
                 >
-                  <Icon className="h-4 w-4" aria-hidden="true" />
+                  <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
                   {item.label}
                 </Link>
               );
@@ -63,7 +74,7 @@ export function Navbar() {
           </nav>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           {/* Menu tài khoản trên desktop */}
           <div className="relative hidden md:block">
             <button
@@ -71,10 +82,10 @@ export function Navbar() {
               onClick={() => setMenuOpen((prev) => !prev)}
               aria-expanded={menuOpen}
               aria-haspopup="true"
-              className="inline-flex items-center gap-2.5 rounded-[12px] border border-[#E2E8F0] bg-white px-2.5 py-1.5 text-sm font-medium text-[#0F172A] hover:bg-slate-50 transition-colors"
+              className="inline-flex items-center gap-2 rounded-[12px] border border-[#E2E8F0] bg-white px-2.5 py-1.5 text-sm font-medium text-[#0F172A] hover:bg-slate-50 transition-colors"
             >
               <Avatar fullName={user.fullName} avatarUrl={user.avatarUrl} size="sm" />
-              <span className="max-w-[140px] truncate">{user.fullName}</span>
+              <span className="max-w-[92px] truncate lg:max-w-[140px]">{user.fullName}</span>
               <ChevronDown className="h-4 w-4 text-[#64748B]" aria-hidden="true" />
             </button>
 
@@ -90,6 +101,14 @@ export function Navbar() {
                     <p className="text-sm font-semibold text-[#0F172A] truncate">{user.fullName}</p>
                     <p className="text-xs text-[#64748B] truncate">@{user.username}</p>
                   </div>
+                  <Link
+                    to="/profile"
+                    onClick={() => setMenuOpen(false)}
+                    className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[#0F172A] hover:bg-slate-100"
+                  >
+                    <User className="h-4 w-4 text-[#64748B]" aria-hidden="true" />
+                    Hồ sơ cá nhân
+                  </Link>
                   <Link
                     to="/change-password"
                     onClick={() => setMenuOpen(false)}
@@ -157,6 +176,14 @@ export function Navbar() {
               </Link>
             );
           })}
+          <Link
+            to="/profile"
+            onClick={() => setMobileOpen(false)}
+            className="flex items-center gap-2.5 rounded-[10px] px-3 py-2.5 text-sm font-medium text-[#0F172A] hover:bg-slate-100"
+          >
+            <User className="h-4 w-4 text-[#64748B]" aria-hidden="true" />
+            Hồ sơ cá nhân
+          </Link>
           <Link
             to="/change-password"
             onClick={() => setMobileOpen(false)}

@@ -101,3 +101,12 @@ export const questionPayloadSchema = z
 export type CreateSubjectInput = z.infer<typeof createSubjectSchema>;
 export type UpdateSubjectInput = z.infer<typeof updateSubjectSchema>;
 export type QuestionPayloadInput = z.infer<typeof questionPayloadSchema>;
+
+export const lockUserSchema = z.object({
+  isLocked: z.boolean(),
+});
+
+export const resolveReportSchema = z.object({
+  lockReportedUser: z.boolean().optional().default(false),
+});
+

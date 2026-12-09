@@ -553,3 +553,29 @@ export async function removeUserFromQueueIfSearching(userId: string): Promise<vo
     }
   });
 }
+
+export function getSearchingStatsBySubject(): Array<{
+  subjectId: string;
+  code: string;
+  name: string;
+  count: number;
+}> {
+  const map = new Map<string, { subjectId: string; code: string; name: string; count: number }>();
+  for (const list of queues.values()) {
+    for (const entry of list) {
+      if (getUserStatus(entry.userId) !== 'SEARCHING') continue;
+      const prev = map.get(entry.subjectId);
+      if (prev) {
+        prev.count += 1;
+      } else {
+        map.set(entry.subjectId, {
+          subjectId: entry.subjectId,
+          code: entry.subjectCode,
+          name: entry.subjectName,
+          count: 1,
+        });
+      }
+    }
+  }
+  return Array.from(map.values()).sort((a, b) => b.count - a.count);
+}

@@ -2,13 +2,19 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, BookOpen, CheckCircle2, Circle, ClipboardCheck, Clock, Play, Users } from 'lucide-react';
 import { getMyAttemptsApi } from '../api/auth';
+import { getMySessionsApi, StudySessionSummary } from '../api/rooms';
 import { listSubjectsApi, SubjectItem } from '../api/subjects';
 import { Button } from '../components/Button';
 import { LevelBadge } from '../components/LevelBadge';
 import { Navbar } from '../components/Navbar';
 import { SkeletonBox } from '../components/Skeleton';
 import { useAuthStore } from '../stores/useAuthStore';
-import { AUDIENCE_LABELS, formatDateTimeVN, QuestionLevelType } from '../utils/format';
+import {
+  AUDIENCE_LABELS,
+  formatDateTimeVN,
+  formatDurationSeconds,
+  QuestionLevelType,
+} from '../utils/format';
 
 type AttemptHistoryItem = Awaited<ReturnType<typeof getMyAttemptsApi>>[number];
 
@@ -18,6 +24,7 @@ export function HomePage() {
 
   const [subjects, setSubjects] = useState<SubjectItem[]>([]);
   const [attempts, setAttempts] = useState<AttemptHistoryItem[]>([]);
+  const [sessions, setSessions] = useState<StudySessionSummary[]>([]);
   const [loading, setLoading] = useState(true);
   const [nowMs, setNowMs] = useState(() => Date.now());
 
@@ -29,13 +36,15 @@ export function HomePage() {
     let mounted = true;
     (async () => {
       try {
-        const [subjData, attemptData] = await Promise.all([
+        const [subjData, attemptData, sessionData] = await Promise.all([
           listSubjectsApi(),
           getMyAttemptsApi(),
+          getMySessionsApi(),
         ]);
         if (!mounted) return;
         setSubjects(subjData);
         setAttempts(attemptData);
+        setSessions(sessionData);
       } finally {
         if (mounted) setLoading(false);
       }
@@ -53,6 +62,7 @@ export function HomePage() {
   const selectedSubjects = subjects.filter((s) => s.isSelected);
   const hasSelected = selectedSubjects.length > 0;
   const hasCompletedTest = attempts.length > 0;
+  const hasJoinedSession = sessions.length > 0;
 
   return (
     <div className="min-h-screen bg-[#F8FAFC]">
@@ -95,7 +105,7 @@ export function HomePage() {
         </section>
 
         {/* Hướng dẫn các bước cho người mới */}
-        {!loading && (!hasSelected || !hasCompletedTest) && (
+        {!loading && (!hasSelected || !hasCompletedTest || !hasJoinedSession) && (
           <section className="rounded-[12px] border border-[#E2E8F0] bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-base font-semibold text-[#0F172A]">
               Bắt đầu cùng StudyMate
@@ -158,15 +168,33 @@ export function HomePage() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 rounded-[12px] border border-[#E2E8F0] bg-[#F8FAFC] p-4">
-                <Circle className="mt-0.5 h-5 w-5 shrink-0 text-[#64748B]" aria-hidden="true" />
+              <div
+                className={`flex items-start gap-3 rounded-[12px] border p-4 ${
+                  hasJoinedSession ? 'border-emerald-200 bg-emerald-50/50' : 'border-[#E2E8F0] bg-[#F8FAFC]'
+                }`}
+              >
+                {hasJoinedSession ? (
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#16A34A]" aria-hidden="true" />
+                ) : (
+                  <Circle className="mt-0.5 h-5 w-5 shrink-0 text-[#64748B]" aria-hidden="true" />
+                )}
                 <div className="space-y-1">
                   <p className="text-sm font-semibold text-[#0F172A]">
                     Bước 3: Tìm bạn học
                   </p>
                   <p className="text-xs text-[#64748B]">
-                    Ghép tự động với bạn học cùng môn có trình độ tương đương (chênh ≤ 10 điểm).
+                    {hasJoinedSession
+                      ? `Bạn đã tham gia ${sessions.length} buổi học cùng bạn học.`
+                      : 'Ghép tự động với bạn học cùng môn có trình độ tương đương (chênh ≤ 10 điểm).'}
                   </p>
+                  {!hasJoinedSession && hasCompletedTest && (
+                    <Link
+                      to="/find-mate"
+                      className="inline-block pt-1 text-xs font-semibold text-[#2563EB] hover:underline"
+                    >
+                      Tìm bạn học ngay →
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>
@@ -343,6 +371,94 @@ export function HomePage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+          )}
+        </section>
+
+        {/* Buổi học gần đây (Mục XIII.5) */}
+        <section className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg font-bold text-[#0F172A]">Buổi học gần đây</h2>
+            <Link to="/profile" className="text-sm font-medium text-[#2563EB] hover:underline">
+              Xem toàn bộ hồ sơ →
+            </Link>
+          </div>
+
+          {loading ? (
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <SkeletonBox className="h-32" />
+              <SkeletonBox className="h-32" />
+            </div>
+          ) : sessions.length === 0 ? (
+            <div className="rounded-[12px] border border-[#E2E8F0] bg-white p-6 text-center text-sm text-[#64748B]">
+              Bạn chưa có buổi học nào.{' '}
+              <Link to="/find-mate" className="font-semibold text-[#2563EB] hover:underline">
+                Tìm bạn học ngay
+              </Link>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              {sessions.slice(0, 4).map((ses) => {
+                const isActiveJoinable = ses.status === 'ACTIVE' && !ses.leftAt;
+                return (
+                  <article
+                    key={ses.id}
+                    className="flex flex-col justify-between rounded-[12px] border border-[#E2E8F0] bg-white p-5 shadow-sm space-y-3"
+                  >
+                    <div className="space-y-1.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="rounded-lg bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-[#2563EB]">
+                          {ses.subject.code}
+                        </span>
+                        <span
+                          className={`rounded-lg px-2.5 py-0.5 text-xs font-medium ${
+                            ses.status === 'ACTIVE'
+                              ? 'bg-emerald-50 text-[#16A34A]'
+                              : 'bg-slate-100 text-[#64748B]'
+                          }`}
+                        >
+                          {ses.status === 'ACTIVE' ? 'Đang hoạt động' : 'Đã kết thúc'}
+                        </span>
+                      </div>
+                      <h3 className="text-base font-bold text-[#0F172A]">{ses.name}</h3>
+                      <p className="text-xs text-[#64748B]">
+                        {formatDateTimeVN(ses.createdAt)} · Thời lượng:{' '}
+                        <strong className="text-[#0F172A]">
+                          {formatDurationSeconds(ses.durationSeconds)}
+                        </strong>
+                      </p>
+                      <p className="text-xs text-[#64748B] truncate">
+                        Thành viên: {ses.members.map((m) => m.fullName).join(', ')}
+                      </p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      {isActiveJoinable ? (
+                        <Button size="sm" onClick={() => navigate(`/rooms/${ses.id}`)}>
+                          Vào lại phòng học
+                        </Button>
+                      ) : (
+                        <>
+                          <Button
+                            size="sm"
+                            variant="outline"
+                            onClick={() => navigate(`/history/${ses.id}`)}
+                          >
+                            Xem lại bảng & chat
+                          </Button>
+                          <Button
+                            size="sm"
+                            variant="ghost"
+                            onClick={() => navigate(`/rooms/${ses.id}/summary`)}
+                          >
+                            Tổng kết
+                          </Button>
+                        </>
+                      )}
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           )}
         </section>

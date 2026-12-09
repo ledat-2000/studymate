@@ -1,4 +1,4 @@
-import { Flag, ShieldBan } from 'lucide-react';
+import { Flag, ShieldBan, User } from 'lucide-react';
 import { useState } from 'react';
 import toast from 'react-hot-toast';
 import { getApiErrorMessage } from '../../api/client';
@@ -7,6 +7,7 @@ import { Avatar } from '../../components/Avatar';
 import { Button } from '../../components/Button';
 import { LevelBadge } from '../../components/LevelBadge';
 import { Modal } from '../../components/Modal';
+import { PublicProfileModal } from '../../components/PublicProfileModal';
 import { AUDIENCE_LABELS } from '../../utils/format';
 
 interface RoomMembersPanelProps {
@@ -24,6 +25,7 @@ export function RoomMembersPanel({
 }: RoomMembersPanelProps) {
   const [blockTarget, setBlockTarget] = useState<RoomMemberState | null>(null);
   const [blocking, setBlocking] = useState(false);
+  const [publicUserId, setPublicUserId] = useState<string | null>(null);
 
   const handleConfirmBlock = async () => {
     if (!blockTarget) return;
@@ -73,9 +75,7 @@ export function RoomMembersPanel({
                   <p className="truncate text-xs text-[#64748B]">
                     @{m.username} · {AUDIENCE_LABELS[m.audience]}
                   </p>
-                  {m.school && (
-                    <p className="truncate text-xs text-[#64748B]">{m.school}</p>
-                  )}
+                  {m.school && <p className="truncate text-xs text-[#64748B]">{m.school}</p>}
                 </div>
               </div>
               <div className="flex flex-col items-end gap-1 shrink-0">
@@ -86,14 +86,22 @@ export function RoomMembersPanel({
               </div>
             </div>
 
-            <div className="flex items-center justify-between border-t border-[#E2E8F0] pt-2">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#E2E8F0] pt-2">
               <div className="inline-flex items-center gap-1.5 text-xs text-[#64748B]">
                 <span className={`h-2 w-2 rounded-full ${statusDot}`} />
                 <span>{statusLabel}</span>
               </div>
 
               {!isSelf && (
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setPublicUserId(m.id)}
+                    className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-medium text-[#2563EB] hover:bg-blue-50 transition-colors"
+                  >
+                    <User className="h-3.5 w-3.5" aria-hidden="true" />
+                    Hồ sơ
+                  </button>
                   <button
                     type="button"
                     onClick={() => onReportMember(m)}
@@ -136,6 +144,8 @@ export function RoomMembersPanel({
           </div>
         </div>
       </Modal>
+
+      <PublicProfileModal userId={publicUserId} onClose={() => setPublicUserId(null)} />
     </div>
   );
 }

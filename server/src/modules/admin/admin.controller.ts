@@ -1,9 +1,12 @@
 import { NextFunction, Request, Response } from 'express';
-import { QuestionLevel, QuestionStatus, QuestionType } from '@prisma/client';
+import { QuestionLevel, QuestionStatus, QuestionType, ReportStatus } from '@prisma/client';
 import { AppError } from '../../utils/errors.js';
+import * as adminOpsService from './admin-ops.service.js';
 import {
   createSubjectSchema,
+  lockUserSchema,
   questionPayloadSchema,
+  resolveReportSchema,
   updateSubjectSchema,
 } from './admin.schema.js';
 import * as adminService from './admin.service.js';
@@ -133,6 +136,94 @@ export async function exportQuestions(req: Request, res: Response, next: NextFun
     );
     res.setHeader('Content-Disposition', 'attachment; filename="studymate_ngan_hang_cau_hoi.xlsx"');
     res.send(buffer);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function getStats(_req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const stats = await adminOpsService.getAdminOverviewStats();
+    res.json({ stats });
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function listUsers(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const isLocked =
+      req.query.isLocked === 'true'
+        ? true
+        : req.query.isLocked === 'false'
+          ? false
+          : undefined;
+    const result = await adminOpsService.listAdminUsers({
+      q: typeof req.query.q === 'string' ? req.query.q : undefined,
+      isLocked,
+      page: req.query.page ? Number(req.query.page) : 1,
+      limit: req.query.limit ? Number(req.query.limit) : 20,
+    });
+    res.json(result);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function getUserDetail(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const user = await adminOpsService.getAdminUserDetail(req.params.id);
+    res.json({ user });
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function toggleUserLock(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const input = lockUserSchema.parse(req.body);
+    const result = await adminOpsService.setUserLockedStatus(
+      req.user!.id,
+      req.params.id,
+      input.isLocked
+    );
+    res.json(result);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function listReports(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const result = await adminOpsService.listAdminReports({
+      status: parseEnumQuery(req.query.status, Object.values(ReportStatus)),
+      page: req.query.page ? Number(req.query.page) : 1,
+      limit: req.query.limit ? Number(req.query.limit) : 20,
+    });
+    res.json(result);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function getReportDetail(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const report = await adminOpsService.getAdminReportDetail(req.params.id);
+    res.json({ report });
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function resolveReport(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const input = resolveReportSchema.parse(req.body ?? {});
+    const result = await adminOpsService.resolveAdminReport(
+      req.user!.id,
+      req.params.id,
+      input.lockReportedUser
+    );
+    res.json(result);
   } catch (err) {
     next(err);
   }

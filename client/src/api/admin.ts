@@ -1,10 +1,12 @@
 import { api } from './client';
 import {
+  AudienceType,
   QuestionLevelType,
   QuestionStatusType,
   QuestionTypeEnum,
   SubjectCategoryType,
 } from '../utils/format';
+import { ReportReasonType } from './rooms';
 
 export interface AdminSubjectItem {
   id: string;
@@ -138,5 +140,176 @@ export async function importAdminQuestionsExcelApi(file: File) {
       headers: { 'Content-Type': 'multipart/form-data' },
     }
   );
+  return res.data;
+}
+
+export interface AdminStatsPayload {
+  totalUsers: number;
+  lockedUsers: number;
+  onlineUsersCount: number;
+  searchingCount: number;
+  searchingBySubject: Array<{
+    subjectId: string;
+    code: string;
+    name: string;
+    count: number;
+  }>;
+  activeRoomsCount: number;
+  testsTodayCount: number;
+  openReportsCount: number;
+}
+
+export interface AdminUserListItem {
+  id: string;
+  fullName: string;
+  username: string;
+  email: string;
+  school: string | null;
+  audience: AudienceType;
+  avatarUrl: string | null;
+  role: 'USER' | 'ADMIN';
+  isLocked: boolean;
+  createdAt: string;
+  _count: {
+    testAttempts: number;
+    roomMemberships: number;
+    reportsReceived: number;
+  };
+}
+
+export interface AdminUserDetailPayload {
+  id: string;
+  fullName: string;
+  username: string;
+  email: string;
+  school: string | null;
+  audience: AudienceType;
+  avatarUrl: string | null;
+  role: 'USER' | 'ADMIN';
+  isLocked: boolean;
+  createdAt: string;
+  userSubjects: Array<{
+    subject: { id: string; code: string; name: string };
+  }>;
+  testAttempts: Array<{
+    id: string;
+    score: number;
+    level: QuestionLevelType;
+    submittedAt: string;
+    subject: { code: string; name: string };
+  }>;
+  _count: {
+    roomMemberships: number;
+    reportsReceived: number;
+  };
+}
+
+export interface AdminReportListItem {
+  id: string;
+  reason: ReportReasonType;
+  detail: string | null;
+  status: 'OPEN' | 'RESOLVED';
+  createdAt: string;
+  reporter: { id: string; fullName: string; username: string };
+  reportedUser: { id: string; fullName: string; username: string; isLocked: boolean };
+  resolvedBy: { id: string; fullName: string } | null;
+  room: {
+    id: string;
+    code: string;
+    subject: { code: string; name: string };
+  } | null;
+}
+
+export interface AdminReportDetailPayload extends AdminReportListItem {
+  reportedUser: {
+    id: string;
+    fullName: string;
+    username: string;
+    email: string;
+    isLocked: boolean;
+  };
+  room: {
+    id: string;
+    code: string;
+    subject: { code: string; name: string };
+    messages: Array<{
+      id: string;
+      type: 'USER' | 'SYSTEM';
+      content: string;
+      createdAt: string;
+      user: { id: string; fullName: string; username: string } | null;
+    }>;
+  } | null;
+}
+
+export async function getAdminStatsApi() {
+  const res = await api.get<{ stats: AdminStatsPayload }>('/admin/stats');
+  return res.data.stats;
+}
+
+export async function listAdminUsersApi(params: {
+  q?: string;
+  isLocked?: 'true' | 'false' | '';
+  page?: number;
+  limit?: number;
+}) {
+  const cleanParams: Record<string, string | number> = {};
+  if (params.q) cleanParams.q = params.q;
+  if (params.isLocked) cleanParams.isLocked = params.isLocked;
+  if (params.page) cleanParams.page = params.page;
+  if (params.limit) cleanParams.limit = params.limit;
+
+  const res = await api.get<{
+    users: AdminUserListItem[];
+    total: number;
+    page: number;
+    limit: number;
+    totalPages: number;
+  }>('/admin/users', { params: cleanParams });
+  return res.data;
+}
+
+export async function getAdminUserDetailApi(id: string) {
+  const res = await api.get<{ user: AdminUserDetailPayload }>(`/admin/users/${id}`);
+  return res.data.user;
+}
+
+export async function toggleAdminUserLockApi(id: string, isLocked: boolean) {
+  const res = await api.patch<{
+    user: { id: string; isLocked: boolean };
+    message: string;
+  }>(`/admin/users/${id}/lock`, { isLocked });
+  return res.data;
+}
+
+export async function listAdminReportsApi(params: {
+  status?: 'OPEN' | 'RESOLVED' | '';
+  page?: number;
+  limit?: number;
+}) {
+  const cleanParams: Record<string, string | number> = {};
+  if (params.status) cleanParams.status = params.status;
+  if (params.page) cleanParams.page = params.page;
+  if (params.limit) cleanParams.limit = params.limit;
+
+  const res = await api.get<{
+    reports: AdminReportListItem[];
+    total: number;
+    page: number;
+    limit: number;
+    totalPages: number;
+  }>('/admin/reports', { params: cleanParams });
+  return res.data;
+}
+
+export async function getAdminReportDetailApi(id: string) {
+  const res = await api.get<{ report: AdminReportDetailPayload }>(`/admin/reports/${id}`);
+  return res.data.report;
+}
+
+export async function resolveAdminReportApi(id: string, lockReportedUser = false) {
+  const res = await api.patch<{ message: string }>(`/admin/reports/${id}/resolve`, {
+    lockReportedUser,
+  });
   return res.data;
 }

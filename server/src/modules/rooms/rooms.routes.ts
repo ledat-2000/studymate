@@ -1,27 +1,12 @@
 import { Router } from 'express';
-import multer from 'multer';
 import { requireAuth } from '../../middlewares/auth.middleware.js';
-import { AppError } from '../../utils/errors.js';
+import { createImageUploadMiddleware } from '../../middlewares/upload.middleware.js';
 import * as roomsController from './rooms.controller.js';
 
-const boardImageUpload = multer({
-  storage: multer.memoryStorage(),
-  limits: { fileSize: 5 * 1024 * 1024 },
-  fileFilter: (_req, file, cb) => {
-    const allowedMimes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
-    if (allowedMimes.includes(file.mimetype.toLowerCase())) {
-      cb(null, true);
-    } else {
-      cb(
-        new AppError(
-          400,
-          'INVALID_IMAGE_TYPE',
-          'Chỉ hỗ trợ chèn ảnh định dạng JPG, PNG hoặc WEBP (tối đa 5MB).'
-        )
-      );
-    }
-  },
-});
+const boardImageUpload = createImageUploadMiddleware(
+  5 * 1024 * 1024,
+  'Chỉ hỗ trợ chèn ảnh định dạng JPG, PNG hoặc WEBP (tối đa 5MB).'
+);
 
 const router = Router();
 router.use(requireAuth);

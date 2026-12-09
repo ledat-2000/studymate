@@ -1,34 +1,39 @@
 {
   "project": "StudyMate",
-  "stage": "Giai đoạn 3 – Phòng học trực tuyến",
+  "stage": "Giai đoạn 4 – Hoàn thiện",
   "sequential_tasks": [
     {
-      "id": "s3-seq-1-deps",
-      "title": "Cài đặt @excalidraw/excalidraw và mathjax-full cho client",
+      "id": "s4-seq-1-backend-helpers",
+      "title": "Bổ sung helper thống kê real-time từ hàng đợi ghép & ngắt socket khi khóa user",
       "status": "done"
     }
   ],
   "parallel_independent_tasks": [
     {
-      "id": "s3-par-1-board-chat-backend",
-      "title": "Xây dựng board state in-memory + lưu DB 10s, API upload ảnh phòng (/rooms/:id/files), chat filter/anti-spam/sanitize và timeout 5p/30p",
+      "id": "s4-par-1-profile-avatar-backend",
+      "title": "Xây dựng API Hồ sơ cá nhân (/users/me/profile), đổi avatar 256x256 (/users/me/avatar) và hồ sơ thu gọn (/users/:id/public)",
       "status": "done"
     },
     {
-      "id": "s3-par-2-excalidraw-mathjax-ui",
-      "title": "Xây dựng bảng trắng Excalidraw (vi-VN), delta sync + reconcileElements, con trỏ cộng tác, chèn/sửa công thức MathJax SVG và chèn ảnh",
+      "id": "s4-par-2-admin-full-backend",
+      "title": "Xây dựng API Admin Tổng quan (/admin/stats), Người dùng (/admin/users, khóa/mở khóa) và Báo cáo vi phạm (/admin/reports)",
       "status": "done"
     },
     {
-      "id": "s3-par-3-chat-summary-ui",
-      "title": "Xây dựng khung Chat KaTeX + ngăn kéo mobile + trang Tổng kết buổi học (/rooms/:roomId/summary) & Xem lại chỉ đọc (/history/:roomId)",
+      "id": "s4-par-3-profile-home-ui",
+      "title": "Xây dựng trang /profile, /profile/edit, modal hồ sơ thu gọn cùng phòng, thẻ Buổi học gần đây trên Trang chủ và cập nhật Navbar",
+      "status": "done"
+    },
+    {
+      "id": "s4-par-4-admin-full-ui",
+      "title": "Bổ sung tab Tổng quan, Người dùng và Báo cáo vi phạm vào trang /admin",
       "status": "done"
     }
   ],
   "verification_tasks": [
     {
-      "id": "s3-ver-1-e2e-stage3",
-      "title": "Kiểm thử 7 tiêu chí nghiệm thu Giai đoạn 3 + cập nhật README.md, CHANGELOG.md",
+      "id": "s4-ver-1-e2e-stage4-and-audit",
+      "title": "Kiểm thử toàn diện Giai đoạn 4 (375px/768px/1280px, cảm ứng vẽ bảng trắng, console sạch, không nút chết) + hoàn thiện README.md, CHANGELOG.md",
       "status": "done"
     }
   ]

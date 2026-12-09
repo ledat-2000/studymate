@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import toast from 'react-hot-toast';
 import { connectSocket, disconnectSocket, getSocket } from '../socket/socketClient';
+import { useAuthStore } from './useAuthStore';
 import { AudienceType, QuestionLevelType } from '../utils/format';
 
 export type PresenceStatus = 'OFFLINE' | 'IDLE' | 'SEARCHING' | 'MATCHED' | 'IN_ROOM';
@@ -113,6 +114,17 @@ export const useMatchStore = create<MatchStore>((set, get) => ({
 
     socket.on('match:error', (payload: { message: string }) => {
       toast.error(payload.message || 'Không thể tìm bạn học.');
+    });
+
+    socket.on('auth:locked', (payload: { message?: string }) => {
+      toast.error(payload.message || 'Tài khoản của bạn đã bị khóa.');
+      set({
+        presenceStatus: 'OFFLINE',
+        activeRoomId: null,
+        activeSearch: null,
+        matchFound: null,
+      });
+      void useAuthStore.getState().logout();
     });
 
     set({ listenersBound: true });

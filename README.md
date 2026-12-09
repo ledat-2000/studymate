@@ -131,8 +131,8 @@ Giải thích:
 ## 5. Truy cập website và tài khoản quản trị
 
 1. Mở trình duyệt và truy cập: **[http://localhost:5173](http://localhost:5173)**
-2. Bạn có thể tự đăng ký tài khoản người dùng mới tại trang `/register`.
-3. Để vào khu vực Quản trị (`/admin`), đăng nhập bằng tài khoản ADMIN đã cấu hình trong `.env` (mặc định `admin@studymate.vn` / `Admin@StudyMate2026`).
+2. Bạn có thể tự đăng ký tài khoản người dùng mới tại trang `/register`, chọn môn, làm bài kiểm tra, tìm bạn học tại `/find-mate`, học trực tuyến và quản lý lịch sử/ảnh đại diện tại `/profile`.
+3. Để vào khu vực Quản trị (`/admin`), đăng nhập bằng tài khoản ADMIN đã cấu hình trong `.env` (mặc định `admin@studymate.vn` / `Admin@StudyMate2026`) để xem số liệu thật (**Tổng quan**), quản lý **Môn học**, **Ngân hàng câu hỏi**, **Người dùng** (khóa/mở khóa) và xử lý **Báo cáo vi phạm**.
 
 ---
 
@@ -209,3 +209,7 @@ Nếu muốn hệ thống gửi email thật khi người dùng quên mật kh�
   - Theo quy định, môn học chỉ hiện với người dùng thường khi đang bật (`isActive = true`) và có đủ số câu ở trạng thái **Đã duyệt (`PUBLISHED`)** ở cả 4 mức độ (mặc định tối thiểu 5 câu/mức).
 - **Quên mật khẩu trên máy cá nhân không thấy email về:**
   - Kiểm tra xem bạn đã cấu hình `SMTP_*` trong `.env` chưa. Nếu chưa cấu hình, hãy xem link đặt lại mật khẩu được in trực tiếp trong cửa sổ chạy lệnh `npm run dev` (dòng `API`).
+- **Tài khoản báo bị khóa khi đăng nhập hoặc đang tìm bạn thì bị thoát:**
+  - Quản trị viên có thể khóa tài khoản vi phạm tại `/admin` (tab **Người dùng** hoặc **Báo cáo vi phạm**). Hệ thống sẽ đẩy tài khoản khỏi hàng đợi và từ chối đăng nhập cho đến khi được mở khóa lại.
+- **Không tải được ảnh đại diện hoặc ảnh chèn lên bảng trắng:**
+  - Hệ thống chỉ chấp nhận tệp JPG, PNG, WEBP với dung lượng tối đa **2MB** cho ảnh đại diện và **5MB** cho ảnh trên bảng trắng (lưu trong `server/uploads/`).

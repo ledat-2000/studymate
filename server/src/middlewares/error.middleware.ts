@@ -68,7 +68,7 @@ export function errorHandler(err: unknown, _req: Request, res: Response, _next: 
   if (err instanceof multer.MulterError) {
     const message =
       err.code === 'LIMIT_FILE_SIZE'
-        ? 'Tệp tải lên vượt quá dung lượng tối đa 5MB.'
+        ? 'Tệp tải lên vượt quá dung lượng tối đa cho phép.'
         : 'Lỗi xử lý tệp tải lên.';
     res.status(400).json({
       error: {

@@ -26,6 +26,8 @@ const router = Router();
 
 router.use(requireAuth, requireAdmin);
 
+router.get('/stats', adminController.getStats);
+
 router.get('/subjects', adminController.listSubjects);
 router.post('/subjects', adminController.createSubject);
 router.patch('/subjects/:id', adminController.updateSubject);
@@ -38,5 +40,13 @@ router.post('/questions', adminController.createQuestion);
 router.patch('/questions/:id', adminController.updateQuestion);
 router.post('/questions/:id/duplicate', adminController.duplicateQuestion);
 router.delete('/questions/:id', adminController.deleteQuestion);
+
+router.get('/users', adminController.listUsers);
+router.get('/users/:id', adminController.getUserDetail);
+router.patch('/users/:id/lock', adminController.toggleUserLock);
+
+router.get('/reports', adminController.listReports);
+router.get('/reports/:id', adminController.getReportDetail);
+router.patch('/reports/:id/resolve', adminController.resolveReport);
 
 export default router;

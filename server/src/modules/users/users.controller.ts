@@ -1,14 +1,49 @@
 import { NextFunction, Request, Response } from 'express';
+import { AppError } from '../../utils/errors.js';
 import * as roomsService from '../rooms/rooms.service.js';
 import { selectSubjectSchema } from '../subjects/subjects.schema.js';
 import * as subjectsService from '../subjects/subjects.service.js';
 import { changePasswordSchema, updateProfileSchema } from './users.schema.js';
 import * as usersService from './users.service.js';
 
+export async function getMyFullProfile(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const profile = await usersService.getMyFullProfile(req.user!.id);
+    res.json(profile);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function getPublicProfile(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const profile = await usersService.getPublicUserProfile(
+      req.user!.id,
+      req.user!.role,
+      req.params.id
+    );
+    res.json({ profile });
+  } catch (err) {
+    next(err);
+  }
+}
+
 export async function updateMe(req: Request, res: Response, next: NextFunction): Promise<void> {
   try {
     const input = updateProfileSchema.parse(req.body);
     const user = await usersService.updateMyProfile(req.user!.id, input);
+    res.json({ user });
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function uploadAvatar(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    if (!req.file) {
+      throw new AppError(400, 'MISSING_FILE', 'Vui lòng chọn tệp ảnh đại diện.');
+    }
+    const user = await usersService.uploadMyAvatar(req.user!.id, req.file.buffer);
     res.json({ user });
   } catch (err) {
     next(err);
