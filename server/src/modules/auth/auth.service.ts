@@ -2,7 +2,7 @@ import bcrypt from 'bcrypt';
 import crypto from 'node:crypto';
 import jwt from 'jsonwebtoken';
 import { Role } from '@prisma/client';
-import { env } from '../../config/env.js';
+import { env, PRIMARY_CLIENT_URL } from '../../config/env.js';
 import { sendPasswordResetEmail } from '../../config/mailer.js';
 import { prisma } from '../../config/prisma.js';
 import { AppError } from '../../utils/errors.js';
@@ -133,7 +133,7 @@ export async function requestPasswordReset(input: ForgotPasswordInput): Promise<
       },
     });
 
-    const baseUrl = env.CLIENT_URL.replace(/\/$/, '');
+    const baseUrl = PRIMARY_CLIENT_URL;
     const resetUrl = `${baseUrl}/reset-password?token=${rawToken}`;
     await sendPasswordResetEmail(user.email, user.fullName, resetUrl);
   }

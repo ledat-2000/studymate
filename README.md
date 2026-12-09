@@ -14,6 +14,7 @@ Nền tảng kết nối bạn học cùng môn, cùng trình độ thông qua b
 7. [Cấu hình gửi Email bằng Gmail (Mật khẩu ứng dụng)](#7-cấu-hình-gửi-email-bằng-gmail-mật-khẩu-ứng-dụng)
 8. [Cách thêm câu hỏi mới vào ngân hàng đề](#8-cách-thêm-câu-hỏi-mới-vào-ngân-hàng-đề)
 9. [Lỗi thường gặp và cách khắc phục](#9-lỗi-thường-gặp-và-cách-khắc-phục)
+10. [Đưa StudyMate lên mạng 24/7 miễn phí (Render + Neon)](#10-đưa-studymate-lên-mạng-247-miễn-phí-render--neon)
 
 ---
 
@@ -213,3 +214,14 @@ Nếu muốn hệ thống gửi email thật khi người dùng quên mật kh�
   - Quản trị viên có thể khóa tài khoản vi phạm tại `/admin` (tab **Người dùng** hoặc **Báo cáo vi phạm**). Hệ thống sẽ đẩy tài khoản khỏi hàng đợi và từ chối đăng nhập cho đến khi được mở khóa lại.
 - **Không tải được ảnh đại diện hoặc ảnh chèn lên bảng trắng:**
   - Hệ thống chỉ chấp nhận tệp JPG, PNG, WEBP với dung lượng tối đa **2MB** cho ảnh đại diện và **5MB** cho ảnh trên bảng trắng (lưu trong `server/uploads/`).
+
+---
+
+## 10. Đưa StudyMate lên mạng 24/7 miễn phí (Render + Neon)
+
+Dự án đã có sẵn file [render.yaml](render.yaml) để triển khai trọn bộ Frontend + Backend + Socket.IO trên một đường link HTTPS cố định:
+
+1. Tạo cơ sở dữ liệu PostgreSQL 16 miễn phí trên **[Neon](https://neon.tech)** (lấy chuỗi kết nối `DATABASE_URL`).
+2. Đăng nhập **[Render.com](https://render.com)** bằng tài khoản GitHub → bấm **New +** → chọn **Blueprint** → chọn kho `ledat-2000/studymate`.
+3. Khi Render hỏi biến môi trường chưa điền, dán chuỗi `DATABASE_URL` từ Neon và nhập `ADMIN_PASSWORD` tùy chọn (các biến khác như `JWT_SECRET` sẽ tự sinh).
+4. Bấm **Apply** và chờ khoảng 3–5 phút để Render chạy `npm install && npm run build`, tự tạo bảng, seed 26 môn học + bộ câu hỏi và mở link `https://studymate-xxxx.onrender.com` để gửi cho bạn bè sử dụng mọi lúc.

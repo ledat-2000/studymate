@@ -2,7 +2,7 @@ import { parseCookie } from 'cookie';
 import { Server as HttpServer } from 'node:http';
 import jwt from 'jsonwebtoken';
 import { Server } from 'socket.io';
-import { env } from '../config/env.js';
+import { ALLOWED_CLIENT_ORIGINS, env } from '../config/env.js';
 import { prisma } from '../config/prisma.js';
 import { AUTH_COOKIE_NAME } from '../middlewares/auth.middleware.js';
 import { evictDisconnectedSearchUserOrNoop } from './socket-helpers.js';
@@ -28,7 +28,7 @@ import {
 export function initSocketServer(httpServer: HttpServer): Server {
   const io = new Server(httpServer, {
     cors: {
-      origin: env.CLIENT_URL,
+      origin: ALLOWED_CLIENT_ORIGINS,
       credentials: true,
     },
   });

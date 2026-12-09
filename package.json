@@ -11,6 +11,7 @@
     "postinstall": "npm run db:generate",
     "dev": "concurrently -n API,WEB -c blue,cyan \"dotenv -e .env -- npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
     "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "start": "npm run start --workspace=server",
     "db:generate": "npm run db:generate --workspace=server",
     "db:migrate": "dotenv -e .env -- npm run db:migrate --workspace=server",
     "db:migrate:deploy": "dotenv -e .env -- npm run db:migrate:deploy --workspace=server",
