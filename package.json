@@ -8,6 +8,7 @@
     "server"
   ],
   "scripts": {
+    "postinstall": "npm run db:generate",
     "dev": "concurrently -n API,WEB -c blue,cyan \"dotenv -e .env -- npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
     "build": "npm run build --workspace=server && npm run build --workspace=client",
     "db:generate": "npm run db:generate --workspace=server",
