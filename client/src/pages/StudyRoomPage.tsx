@@ -1,18 +1,24 @@
-import { useEffect, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
-import { AlertTriangle, Clock, LogOut, PowerOff, Users } from 'lucide-react';
+import { AlertTriangle, FileBarChart, LogOut, PowerOff } from 'lucide-react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import toast from 'react-hot-toast';
+import { useNavigate, useParams } from 'react-router-dom';
 import { getApiErrorMessage } from '../api/client';
-import { getRoomApi, RoomStatePayload } from '../api/rooms';
-import { Avatar } from '../components/Avatar';
+import {
+  getRoomApi,
+  getRoomBoardApi,
+  getRoomMessagesApi,
+  RoomBoardPayload,
+  RoomChatMessage,
+  RoomStatePayload,
+} from '../api/rooms';
 import { Button } from '../components/Button';
-import { LevelBadge } from '../components/LevelBadge';
 import { Modal } from '../components/Modal';
 import { Navbar } from '../components/Navbar';
 import { SkeletonBox } from '../components/Skeleton';
+import { RoomTabKey } from '../features/room/RoomSidebarPanel';
+import { RoomWorkspace } from '../features/room/RoomWorkspace';
 import { getSocket } from '../socket/socketClient';
 import { useAuthStore } from '../stores/useAuthStore';
-import { AUDIENCE_LABELS, formatDurationSeconds } from '../utils/format';
 
 export function StudyRoomPage() {
   const { roomId = '' } = useParams();
@@ -20,12 +26,24 @@ export function StudyRoomPage() {
   const navigate = useNavigate();
 
   const [room, setRoom] = useState<RoomStatePayload | null>(null);
+  const [initialBoard, setInitialBoard] = useState<RoomBoardPayload | null>(null);
+  const [messages, setMessages] = useState<RoomChatMessage[]>([]);
   const [loading, setLoading] = useState(true);
   const [forbiddenMsg, setForbiddenMsg] = useState('');
+
+  const [activeTab, setActiveTab] = useState<RoomTabKey>('chat');
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [hasUnreadChat, setHasUnreadChat] = useState(false);
+  const [typingUsers, setTypingUsers] = useState<Record<string, string>>({});
+
   const [leaveOpen, setLeaveOpen] = useState(false);
   const [endOpen, setEndOpen] = useState(false);
   const [nowMs, setNowMs] = useState(() => Date.now());
 
+  const typingTimeoutsRef = useRef<Map<string, number>>(new Map());
+  const isLeavingIntentionallyRef = useRef(false);
+
+  // Tải thông tin phòng ban đầu
   useEffect(() => {
     let mounted = true;
     setLoading(true);
@@ -33,10 +51,28 @@ export function StudyRoomPage() {
 
     (async () => {
       try {
-        const data = await getRoomApi(roomId);
+        const roomData = await getRoomApi(roomId);
         if (!mounted) return;
-        setRoom(data);
-        document.title = `${data.name} | StudyMate`;
+
+        // Thành viên đã rời phòng ACTIVE trước đó không thể vào lại (Mục IX.5)
+        if (roomData.status === 'ACTIVE' && roomData.myMembership?.leftAt) {
+          setForbiddenMsg('Bạn đã rời phòng học này nên không thể vào lại.');
+          return;
+        }
+
+        // Nếu phòng đã kết thúc -> tải sẵn bảng trắng + tin nhắn để xem ở chế độ chỉ đọc
+        if (roomData.status === 'ENDED') {
+          const [boardData, msgData] = await Promise.all([
+            getRoomBoardApi(roomId),
+            getRoomMessagesApi(roomId),
+          ]);
+          if (!mounted) return;
+          setInitialBoard(boardData);
+          setMessages(msgData);
+        }
+
+        setRoom(roomData);
+        document.title = `${roomData.name} | StudyMate`;
       } catch (err) {
         if (!mounted) return;
         setForbiddenMsg(getApiErrorMessage(err, 'Bạn không có quyền vào phòng này.'));
@@ -50,8 +86,9 @@ export function StudyRoomPage() {
     };
   }, [roomId]);
 
+  // Kết nối Socket.IO cho phòng đang hoạt động
   useEffect(() => {
-    if (!roomId || loading || forbiddenMsg || !room) return;
+    if (!roomId || loading || forbiddenMsg || !room || room.status !== 'ACTIVE') return;
     const socket = getSocket();
 
     const join = () => {
@@ -64,7 +101,14 @@ export function StudyRoomPage() {
     socket.on('connect', join);
 
     const onRoomState = (payload: RoomStatePayload) => {
+      if (payload.id !== roomId) return;
       setRoom(payload);
+      if (payload.board) {
+        setInitialBoard(payload.board);
+      }
+      if (Array.isArray(payload.messages)) {
+        setMessages(payload.messages);
+      }
     };
 
     const onPresence = (payload: {
@@ -84,7 +128,9 @@ export function StudyRoomPage() {
     };
 
     const onMemberLeft = (payload: { userId: string; fullName: string }) => {
-      toast(`${payload.fullName} đã rời phòng học.`);
+      if (payload.userId !== user?.id) {
+        toast(`${payload.fullName} đã rời phòng học.`);
+      }
       setRoom((prev) =>
         prev
           ? {
@@ -97,13 +143,54 @@ export function StudyRoomPage() {
       );
     };
 
-    const onRoomEnded = (payload: { endedBy?: { fullName: string } }) => {
+    const onRoomEnded = (payload: { roomId?: string; endedBy?: { fullName: string } }) => {
+      if (payload.roomId && payload.roomId !== roomId) return;
       toast.success(
         payload.endedBy
           ? `${payload.endedBy.fullName} đã kết thúc buổi học.`
           : 'Buổi học đã kết thúc.'
       );
       setRoom((prev) => (prev ? { ...prev, status: 'ENDED' } : prev));
+      if (!isLeavingIntentionallyRef.current) {
+        navigate(`/rooms/${roomId}/summary`, { replace: true });
+      }
+    };
+
+    const onChatMessage = (msg: RoomChatMessage) => {
+      if (msg.roomId !== roomId) return;
+      setMessages((prev) => {
+        if (prev.some((existing) => existing.id === msg.id)) return prev;
+        return [...prev, msg];
+      });
+      if (msg.type === 'USER' && msg.userId !== user?.id) {
+        const desktopSidebarShowingChat =
+          window.matchMedia('(min-width: 1024px)').matches && activeTab === 'chat';
+        const mobileDrawerShowingChat = drawerOpen && activeTab === 'chat';
+        if (!desktopSidebarShowingChat && !mobileDrawerShowingChat) {
+          setHasUnreadChat(true);
+        }
+      }
+    };
+
+    const onChatTyping = (payload: { roomId: string; userId: string; fullName: string }) => {
+      if (payload.roomId !== roomId || payload.userId === user?.id) return;
+      setTypingUsers((prev) => ({ ...prev, [payload.userId]: payload.fullName }));
+
+      const oldTimer = typingTimeoutsRef.current.get(payload.userId);
+      if (oldTimer) window.clearTimeout(oldTimer);
+      const timer = window.setTimeout(() => {
+        typingTimeoutsRef.current.delete(payload.userId);
+        setTypingUsers((prev) => {
+          const copy = { ...prev };
+          delete copy[payload.userId];
+          return copy;
+        });
+      }, 2800);
+      typingTimeoutsRef.current.set(payload.userId, timer);
+    };
+
+    const onChatError = (payload: { message: string }) => {
+      toast.error(payload.message);
     };
 
     const onRoomError = (payload: { message: string }) => {
@@ -114,6 +201,9 @@ export function StudyRoomPage() {
     socket.on('room:presence', onPresence);
     socket.on('room:member-left', onMemberLeft);
     socket.on('room:ended', onRoomEnded);
+    socket.on('chat:message', onChatMessage);
+    socket.on('chat:typing', onChatTyping);
+    socket.on('chat:error', onChatError);
     socket.on('room:error', onRoomError);
 
     return () => {
@@ -122,16 +212,41 @@ export function StudyRoomPage() {
       socket.off('room:presence', onPresence);
       socket.off('room:member-left', onMemberLeft);
       socket.off('room:ended', onRoomEnded);
+      socket.off('chat:message', onChatMessage);
+      socket.off('chat:typing', onChatTyping);
+      socket.off('chat:error', onChatError);
       socket.off('room:error', onRoomError);
     };
-  }, [roomId, loading, forbiddenMsg, Boolean(room)]);
+  }, [roomId, loading, forbiddenMsg, room?.status, user?.id, navigate, activeTab, drawerOpen]);
+
+  useEffect(() => {
+    const timers = typingTimeoutsRef.current;
+    return () => {
+      timers.forEach((t) => window.clearTimeout(t));
+      timers.clear();
+    };
+  }, []);
 
   useEffect(() => {
     const id = window.setInterval(() => setNowMs(Date.now()), 1000);
     return () => window.clearInterval(id);
   }, []);
 
+  const handleSendMessage = useCallback(
+    (content: string) => {
+      const socket = getSocket();
+      socket.emit('chat:send', { roomId, content });
+    },
+    [roomId]
+  );
+
+  const handleTyping = useCallback(() => {
+    const socket = getSocket();
+    socket.emit('chat:typing', { roomId });
+  }, [roomId]);
+
   const handleLeaveConfirm = () => {
+    isLeavingIntentionallyRef.current = true;
     const socket = getSocket();
     socket.emit('room:leave', { roomId });
     setLeaveOpen(false);
@@ -145,13 +260,15 @@ export function StudyRoomPage() {
     setEndOpen(false);
   };
 
+  const typingUserNames = useMemo(() => Object.values(typingUsers), [typingUsers]);
+
   if (loading) {
     return (
       <div className="min-h-screen bg-[#F8FAFC]">
         <Navbar />
-        <main className="mx-auto max-w-5xl px-4 py-8 space-y-4">
-          <SkeletonBox className="h-20" />
-          <SkeletonBox className="h-64" />
+        <main className="mx-auto max-w-6xl px-4 py-8 space-y-4">
+          <SkeletonBox className="h-16" />
+          <SkeletonBox className="h-[65dvh]" />
         </main>
       </div>
     );
@@ -168,118 +285,62 @@ export function StudyRoomPage() {
             <p className="text-sm text-[#64748B]">
               {forbiddenMsg || 'Bạn không có quyền vào phòng này.'}
             </p>
-            <Button onClick={() => navigate('/')}>Về trang chủ</Button>
+            <div className="flex justify-center gap-2">
+              <Button variant="outline" onClick={() => navigate('/find-mate')}>
+                Tìm bạn học
+              </Button>
+              <Button onClick={() => navigate('/')}>Về trang chủ</Button>
+            </div>
           </section>
         </main>
       </div>
     );
   }
 
-  const elapsedSecs = Math.max(0, Math.floor((nowMs - Date.parse(room.createdAt)) / 1000));
-  const canInteract = room.status === 'ACTIVE' && !room.myMembership?.leftAt;
+  const endTimestamp = room.endedAt ? Date.parse(room.endedAt) : nowMs;
+  const elapsedSecs = Math.max(0, Math.floor((endTimestamp - Date.parse(room.createdAt)) / 1000));
+  const readOnly = room.status === 'ENDED' || Boolean(room.myMembership?.leftAt);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC]">
-      <Navbar />
-
-      <main className="mx-auto max-w-5xl px-4 py-6 sm:px-6 space-y-5">
-        <section className="flex flex-col gap-4 rounded-[12px] border border-[#E2E8F0] bg-white p-5 shadow-sm sm:flex-row sm:items-center sm:justify-between">
-          <div className="space-y-1">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-lg bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-[#2563EB]">
-                {room.subject.code}
-              </span>
-              <span className="rounded-lg bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-[#64748B]">
-                {room.mode === 'ONE_ON_ONE' ? 'Học 1-1' : 'Học nhóm'}
-              </span>
-              <span
-                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 text-xs font-medium ${
-                  room.status === 'ACTIVE'
-                    ? 'bg-emerald-50 text-[#16A34A]'
-                    : 'bg-slate-100 text-[#64748B]'
-                }`}
-              >
-                <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                {room.status === 'ACTIVE'
-                  ? `Đang học · ${formatDurationSeconds(elapsedSecs)}`
-                  : 'Buổi học đã kết thúc'}
-              </span>
-            </div>
-            <h1 className="text-xl font-bold text-[#0F172A]">{room.name}</h1>
-          </div>
-
-          {canInteract ? (
-            <div className="flex flex-wrap gap-2">
-              <Button variant="outline" onClick={() => setLeaveOpen(true)}>
+    <>
+      <RoomWorkspace
+        room={room}
+        initialBoard={initialBoard}
+        messages={messages}
+        currentUserId={user?.id ?? ''}
+        typingUserNames={typingUserNames}
+        readOnly={readOnly}
+        elapsedSeconds={elapsedSecs}
+        hasUnreadChat={hasUnreadChat}
+        onClearUnreadChat={() => setHasUnreadChat(false)}
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
+        drawerOpen={drawerOpen}
+        onDrawerOpenChange={setDrawerOpen}
+        onSendMessage={handleSendMessage}
+        onTyping={handleTyping}
+        headerActions={
+          !readOnly ? (
+            <>
+              <Button size="sm" variant="outline" onClick={() => setLeaveOpen(true)}>
                 <LogOut className="h-4 w-4" aria-hidden="true" />
-                Rời phòng
+                <span className="hidden sm:inline">Rời phòng</span>
+                <span className="sm:hidden">Rời</span>
               </Button>
-              <Button variant="danger" onClick={() => setEndOpen(true)}>
+              <Button size="sm" variant="danger" onClick={() => setEndOpen(true)}>
                 <PowerOff className="h-4 w-4" aria-hidden="true" />
-                Kết thúc buổi học
+                <span className="hidden sm:inline">Kết thúc buổi học</span>
+                <span className="sm:hidden">Kết thúc</span>
               </Button>
-            </div>
+            </>
           ) : (
-            <Button onClick={() => navigate('/find-mate')}>Tìm bạn học mới</Button>
-          )}
-        </section>
-
-        <section className="rounded-[12px] border border-[#E2E8F0] bg-white p-5 shadow-sm space-y-4">
-          <div className="flex items-center gap-2">
-            <Users className="h-5 w-5 text-[#2563EB]" aria-hidden="true" />
-            <h2 className="text-base font-bold text-[#0F172A]">
-              Thành viên trong phòng ({room.members.length})
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {room.members.map((m) => {
-              const statusDot =
-                m.presence === 'ONLINE'
-                  ? 'bg-[#16A34A]'
-                  : m.presence === 'LEFT'
-                    ? 'bg-slate-400'
-                    : 'bg-[#F59E0B]';
-              const statusLabel =
-                m.presence === 'ONLINE'
-                  ? 'Trực tuyến'
-                  : m.presence === 'LEFT'
-                    ? 'Đã rời phòng'
-                    : 'Mất kết nối';
-
-              return (
-                <div
-                  key={m.id}
-                  className="flex items-center justify-between gap-3 rounded-[12px] border border-[#E2E8F0] bg-[#F8FAFC] p-4"
-                >
-                  <div className="flex items-center gap-3 min-w-0">
-                    <Avatar fullName={m.fullName} avatarUrl={m.avatarUrl} size="md" />
-                    <div className="min-w-0">
-                      <p className="truncate text-sm font-bold text-[#0F172A]">
-                        {m.fullName} {m.id === user?.id ? '(Bạn)' : ''}
-                      </p>
-                      <p className="truncate text-xs text-[#64748B]">
-                        {AUDIENCE_LABELS[m.audience]}
-                        {m.school ? ` · ${m.school}` : ''}
-                      </p>
-                      <div className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#64748B]">
-                        <span className={`h-2 w-2 rounded-full ${statusDot}`} />
-                        <span>{statusLabel}</span>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex flex-col items-end gap-1 shrink-0">
-                    <LevelBadge level={m.levelAtMatch} />
-                    <span className="text-xs font-semibold text-[#2563EB]">
-                      {m.scoreAtMatch}/100
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      </main>
+            <Button size="sm" onClick={() => navigate(`/rooms/${roomId}/summary`)}>
+              <FileBarChart className="h-4 w-4" aria-hidden="true" />
+              Xem tổng kết
+            </Button>
+          )
+        }
+      />
 
       <Modal open={leaveOpen} onClose={() => setLeaveOpen(false)} title="Xác nhận rời phòng">
         <div className="space-y-4">
@@ -300,7 +361,7 @@ export function StudyRoomPage() {
       <Modal open={endOpen} onClose={() => setEndOpen(false)} title="Kết thúc buổi học">
         <div className="space-y-4">
           <p className="text-sm text-[#0F172A]">
-            Kết thúc buổi học cho tất cả thành viên? Phòng học sẽ chuyển sang trạng thái đã kết thúc.
+            Kết thúc buổi học cho tất cả thành viên? Toàn bộ bảng trắng và lịch sử trò chuyện sẽ được lưu lại để xem lại sau buổi học.
           </p>
           <div className="flex justify-end gap-2">
             <Button variant="outline" autoFocus onClick={() => setEndOpen(false)}>
@@ -312,6 +373,6 @@ export function StudyRoomPage() {
           </div>
         </div>
       </Modal>
-    </div>
+    </>
   );
 }

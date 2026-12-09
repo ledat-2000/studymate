@@ -41,3 +41,35 @@ textarea:user-invalid {
   overflow-y: hidden;
   padding: 0.5rem 0;
 }
+
+/* Chỉ báo tab đang chọn bằng cả đường viền dưới (không chỉ dựa vào màu sắc - Modern Web Guidance) */
+.sm-tab-btn {
+  position: relative;
+}
+.sm-tab-btn[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid #2563EB;
+}
+
+/* Ngăn kéo phải dạng <dialog> trên thiết bị di động (Modern Web Guidance) */
+dialog.sm-right-drawer {
+  inset: 0;
+  margin: 0;
+  margin-left: auto;
+  padding: 0;
+  width: min(24rem, 92dvw);
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  border-left: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+/* Thu gọn giao diện Excalidraw tránh che nút tùy chỉnh */
+.studymate-excalidraw .excalidraw {
+  width: 100%;
+  height: 100%;
+}

@@ -1,3 +1,4 @@
+import { ReportReason } from '@prisma/client';
 import { prisma } from '../../config/prisma.js';
 import { AppError } from '../../utils/errors.js';
 
@@ -41,4 +42,65 @@ export async function getBlockedPairSet(userIds: string[]): Promise<Set<string>>
     pairSet.add(`${b.blockedId}:${b.blockerId}`);
   }
   return pairSet;
+}
+
+export async function createReport(
+  reporterId: string,
+  input: {
+    reportedUserId: string;
+    roomId?: string;
+    reason: ReportReason;
+    detail?: string;
+  }
+) {
+  if (reporterId === input.reportedUserId) {
+    throw new AppError(400, 'CANNOT_REPORT_SELF', 'Bạn không thể tự báo cáo chính mình.');
+  }
+
+  const target = await prisma.user.findUnique({
+    where: { id: input.reportedUserId },
+    select: { id: true, fullName: true },
+  });
+
+  if (!target) {
+    throw new AppError(404, 'USER_NOT_FOUND', 'Không tìm thấy người dùng được báo cáo.');
+  }
+
+  if (input.roomId) {
+    const room = await prisma.room.findUnique({
+      where: { id: input.roomId },
+      include: { members: { select: { userId: true } } },
+    });
+    if (!room) {
+      throw new AppError(404, 'ROOM_NOT_FOUND', 'Phòng học không tồn tại.');
+    }
+    const isReporterMember = room.members.some((m) => m.userId === reporterId);
+    const isTargetMember = room.members.some((m) => m.userId === input.reportedUserId);
+    if (!isReporterMember || !isTargetMember) {
+      throw new AppError(403, 'ROOM_FORBIDDEN', 'Bạn chỉ có thể báo cáo thành viên cùng phòng học.');
+    }
+  }
+
+  const report = await prisma.report.create({
+    data: {
+      reporterId,
+      reportedUserId: input.reportedUserId,
+      roomId: input.roomId ?? null,
+      reason: input.reason,
+      detail: input.detail && input.detail.length > 0 ? input.detail : null,
+    },
+    select: {
+      id: true,
+      reportedUserId: true,
+      roomId: true,
+      reason: true,
+      status: true,
+      createdAt: true,
+    },
+  });
+
+  return {
+    report,
+    message: `Đã gửi báo cáo vi phạm đối với ${target.fullName}. Quản trị viên sẽ xem xét và xử lý.`,
+  };
 }

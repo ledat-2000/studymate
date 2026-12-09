@@ -9,6 +9,7 @@ router.use(requireAuth);
 router.patch('/me', usersController.updateMe);
 router.post('/me/change-password', usersController.changePassword);
 router.get('/me/attempts', usersController.listMyAttempts);
+router.get('/me/sessions', usersController.listMySessions);
 router.post('/me/subjects', usersController.addMySubject);
 router.delete('/me/subjects/:subjectId', usersController.removeMySubject);
 

@@ -1,5 +1,27 @@
 # Nhật ký thay đổi (CHANGELOG)
 
+## [0.3.0] - 2026-12-09 (Giai đoạn 3 – Phòng học trực tuyến)
+### Đã triển khai
+- **Bảng trắng tương tác Excalidraw & Đồng bộ thời gian thực:**
+  - Tích hợp `@excalidraw/excalidraw` giao diện tiếng Việt (`vi-VN`), đầy đủ công cụ vẽ tự do, tẩy, màu sắc, độ dày nét, đường thẳng, mũi tên, hình học và nhập văn bản.
+  - Đồng bộ delta theo `version` phần tử (`board:update`, tần suất ~50ms) kết hợp `reconcileElements` giúp hai hay nhiều người vẽ cùng lúc không mất nét của nhau.
+  - Hiển thị con trỏ chuột của các thành viên trong phòng (`board:pointer`) và giữ nguyên lịch sử hoàn tác (`Undo`) cục bộ.
+  - Nút **Xóa toàn bộ bảng** có hộp thoại xác nhận, đồng bộ tức thì và tự ghi tin nhắn hệ thống `"X đã xóa toàn bộ bảng"` vào khung chat.
+  - Tự động lưu nội dung bảng trắng xuống PostgreSQL định kỳ mỗi **10 giây** (khi có thay đổi) và ngay khi kết thúc buổi học; khôi phục đầy đủ bảng trắng khi tải lại trang (F5).
+  - Nút **Tải ảnh bảng trắng (PNG)** qua `exportToBlob`.
+- **Chèn công thức Toán MathJax & Chèn ảnh:**
+  - Hộp thoại **Chèn công thức** hỗ trợ nhập LaTeX, xem trước SVG trực tiếp bằng `mathjax-full` và bảng ký hiệu nhanh (phân số, căn, mũ, chỉ số dưới, tích phân, tổng Σ, giới hạn, đạo hàm, vectơ, ma trận, hệ phương trình, chữ cái Hy Lạp, ký hiệu hóa học).
+  - Lưu mã LaTeX gốc trong `customData` để thành viên **nhấp đúp trực tiếp** vào công thức trên bảng và chỉnh sửa lại.
+  - Tải ảnh lên bảng trắng (`POST /api/rooms/:id/files`, hỗ trợ JPG/PNG/WEBP tối đa 5MB, nén tối ưu bằng `sharp`, lưu bảng `BoardFile`) đồng bộ cho mọi thành viên.
+- **Khung Trò chuyện (Chat) & Vòng đời phòng học:**
+  - Chat realtime (`chat:send`, tải 100 tin nhắn gần nhất), hiển thị `"… đang nhập"`, hỗ trợ công thức KaTeX `$...$` / `$$...$$`, tự động nhận dạng đường link, nút gửi chuẩn cho bộ gõ tiếng Việt IME.
+  - Bảo vệ trò chuyện: giới hạn tối đa 1000 ký tự, chống spam tối đa **5 tin / 3 giây**, lọc từ ngữ thô tục (thay bằng `***`) và làm sạch thẻ HTML/script.
+  - Vòng đời phòng học tự động: người dùng mất kết nối quá 5 phút bị tính rời phòng; tất cả thành viên rời hoặc không có ai trực tuyến trong 30 phút sẽ tự động kết thúc buổi học; người đã rời không thể vào lại phòng.
+- **Trang Tổng kết, Chế độ chỉ đọc & An toàn người dùng:**
+  - Trang **Tổng kết buổi học** (`/rooms/:roomId/summary`): hiển thị môn học, thời lượng thực tế, danh sách thành viên, nút tải ảnh bảng trắng PNG, xem lại buổi học và **Báo cáo thành viên** (`POST /api/reports`).
+  - Trang **Xem lại buổi học** (`/history/:roomId`) và phòng đã kết thúc chạy ở chế độ chỉ đọc (không cho sửa bảng hay gửi chat mới).
+  - Giao diện phòng học thích ứng đầy đủ trên máy tính (cột phải 2 tab *Trò chuyện* / *Thành viên*) và điện thoại (`<dialog>` ngăn kéo trượt kèm chấm báo tin nhắn chưa đọc).
+
 ## [0.2.0] - 2026-12-08 (Giai đoạn 2 – Ghép bạn học)
 ### Đã triển khai
 - **Socket.IO & Trạng thái người dùng:**

@@ -1,6 +1,6 @@
 {
   "project": "StudyMate",
-  "stage": "Giai đoạn 3 – Phòng học trực tuyến (Đã cài thư viện, sẵn sàng triển khai)",
+  "stage": "Giai đoạn 3 – Phòng học trực tuyến",
   "sequential_tasks": [
     {
       "id": "s3-seq-1-deps",
@@ -12,24 +12,24 @@
     {
       "id": "s3-par-1-board-chat-backend",
       "title": "Xây dựng board state in-memory + lưu DB 10s, API upload ảnh phòng (/rooms/:id/files), chat filter/anti-spam/sanitize và timeout 5p/30p",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "s3-par-2-excalidraw-mathjax-ui",
       "title": "Xây dựng bảng trắng Excalidraw (vi-VN), delta sync + reconcileElements, con trỏ cộng tác, chèn/sửa công thức MathJax SVG và chèn ảnh",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "s3-par-3-chat-summary-ui",
-      "title": "Xây dựng khung Chat KaTeX + ngăn kéo mobile + trang Tổng kết buổi học (/rooms/:roomId/summary)",
-      "status": "pending"
+      "title": "Xây dựng khung Chat KaTeX + ngăn kéo mobile + trang Tổng kết buổi học (/rooms/:roomId/summary) & Xem lại chỉ đọc (/history/:roomId)",
+      "status": "done"
     }
   ],
   "verification_tasks": [
     {
       "id": "s3-ver-1-e2e-stage3",
       "title": "Kiểm thử 7 tiêu chí nghiệm thu Giai đoạn 3 + cập nhật README.md, CHANGELOG.md",
-      "status": "pending"
+      "status": "done"
     }
   ]
 }

@@ -20,6 +20,8 @@ const envSchema = z.object({
   SMTP_PASS: z.string().optional().default(''),
   MAIL_FROM: z.string().default('StudyMate <no-reply@studymate.vn>'),
   GROUP_WAIT_SECONDS: z.coerce.number().int().positive().default(60),
+  ROOM_DISCONNECT_LEAVE_SECONDS: z.coerce.number().int().positive().default(300),
+  ROOM_EMPTY_END_SECONDS: z.coerce.number().int().positive().default(1800),
 });
 
 const parsed = envSchema.safeParse(process.env);

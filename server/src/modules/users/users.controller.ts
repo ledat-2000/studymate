@@ -1,4 +1,5 @@
 import { NextFunction, Request, Response } from 'express';
+import * as roomsService from '../rooms/rooms.service.js';
 import { selectSubjectSchema } from '../subjects/subjects.schema.js';
 import * as subjectsService from '../subjects/subjects.service.js';
 import { changePasswordSchema, updateProfileSchema } from './users.schema.js';
@@ -48,6 +49,15 @@ export async function removeMySubject(req: Request, res: Response, next: NextFun
   try {
     const result = await subjectsService.unselectUserSubject(req.user!.id, req.params.subjectId);
     res.json(result);
+  } catch (err) {
+    next(err);
+  }
+}
+
+export async function listMySessions(req: Request, res: Response, next: NextFunction): Promise<void> {
+  try {
+    const sessions = await roomsService.getMySessions(req.user!.id);
+    res.json({ sessions });
   } catch (err) {
     next(err);
   }

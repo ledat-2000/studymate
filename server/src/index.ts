@@ -8,8 +8,9 @@ import { env } from './config/env.js';
 import { errorHandler, notFoundHandler } from './middlewares/error.middleware.js';
 import adminRouter from './modules/admin/admin.routes.js';
 import authRouter from './modules/auth/auth.routes.js';
+import { startBoardPersistenceScheduler } from './modules/rooms/board.service.js';
 import roomsRouter from './modules/rooms/rooms.routes.js';
-import safetyRouter from './modules/safety/safety.routes.js';
+import { blocksRouter, reportsRouter } from './modules/safety/safety.routes.js';
 import subjectsRouter from './modules/subjects/subjects.routes.js';
 import { attemptsRouter, testsRouter } from './modules/tests/tests.routes.js';
 import usersRouter from './modules/users/users.routes.js';
@@ -32,7 +33,7 @@ app.use(
 app.use(cookieParser());
 app.use(express.json({ limit: '2mb' }));
 
-// Phục vụ tệp ảnh đại diện / ảnh bài học
+// Phục vụ tệp ảnh đại diện / ảnh bài học / bảng trắng
 app.use('/uploads', express.static(path.resolve(process.cwd(), 'uploads')));
 
 app.get('/api/health', (_req, res) => {
@@ -45,13 +46,15 @@ app.use('/api/subjects', subjectsRouter);
 app.use('/api/tests', testsRouter);
 app.use('/api/attempts', attemptsRouter);
 app.use('/api/rooms', roomsRouter);
-app.use('/api/blocks', safetyRouter);
+app.use('/api/blocks', blocksRouter);
+app.use('/api/reports', reportsRouter);
 app.use('/api/admin', adminRouter);
 
 app.use(notFoundHandler);
 app.use(errorHandler);
 
 initSocketServer(httpServer);
+startBoardPersistenceScheduler();
 
 httpServer.listen(env.SERVER_PORT, () => {
   console.log(`🚀 StudyMate Server (HTTP + Socket.IO) đang chạy tại http://localhost:${env.SERVER_PORT}`);

@@ -5,9 +5,7 @@ import { Server } from 'socket.io';
 import { env } from '../config/env.js';
 import { prisma } from '../config/prisma.js';
 import { AUTH_COOKIE_NAME } from '../middlewares/auth.middleware.js';
-import {
-  evictDisconnectedSearchUserOrNoop,
-} from './socket-helpers.js';
+import { evictDisconnectedSearchUserOrNoop } from './socket-helpers.js';
 import {
   getActiveSearchInfo,
   getPendingMatchForUser,
@@ -22,7 +20,10 @@ import {
 } from '../modules/matching/presence.service.js';
 import { getActiveRoomIdForUser } from '../modules/rooms/rooms.service.js';
 import { registerMatchingHandlers } from './matching.handler.js';
-import { registerRoomHandlers } from './room.handler.js';
+import {
+  handleUserDisconnectedFromRoom,
+  registerRoomHandlers,
+} from './room.handler.js';
 
 export function initSocketServer(httpServer: HttpServer): Server {
   const io = new Server(httpServer, {
@@ -115,12 +116,9 @@ export function initSocketServer(httpServer: HttpServer): Server {
         evictDisconnectedSearchUserOrNoop
       );
 
-      // Nếu người dùng đang ở trong phòng học và đóng tab cuối cùng -> báo trạng thái mất kết nối
+      // Nếu người dùng đang ở trong phòng học và đóng tab cuối cùng -> đặt timeout 5p/30p (Mục IX.5)
       if (allSocketsClosed && currentStatus === 'IN_ROOM' && currentRoomId) {
-        io.to(`room:${currentRoomId}`).emit('room:presence', {
-          userId,
-          status: 'DISCONNECTED',
-        });
+        handleUserDisconnectedFromRoom(io, user, currentRoomId, socket.id);
       }
     });
   });

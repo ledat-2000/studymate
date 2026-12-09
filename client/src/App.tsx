@@ -13,6 +13,8 @@ import { LoginPage } from './pages/LoginPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { RegisterPage } from './pages/RegisterPage';
 import { ResetPasswordPage } from './pages/ResetPasswordPage';
+import { RoomHistoryPage } from './pages/RoomHistoryPage';
+import { RoomSummaryPage } from './pages/RoomSummaryPage';
 import { StudyRoomPage } from './pages/StudyRoomPage';
 import { SubjectsPage } from './pages/SubjectsPage';
 import { TestResultPage } from './pages/TestResultPage';
@@ -96,6 +98,22 @@ export default function App() {
           element={
             <ProtectedRoute>
               <StudyRoomPage />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/rooms/:roomId/summary"
+          element={
+            <ProtectedRoute>
+              <RoomSummaryPage />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/history/:roomId"
+          element={
+            <ProtectedRoute>
+              <RoomHistoryPage />
             </ProtectedRoute>
           }
         />

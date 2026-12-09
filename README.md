@@ -150,6 +150,7 @@ Lệnh này tạo 6 tài khoản thử nghiệm `demo1` … `demo6` (email `demo
 2. Đăng nhập mỗi cửa sổ bằng một tài khoản (`demo2`, `demo3`, `demo4`, `demo5`…).
 3. Vào trang **Tìm bạn học** (`/find-mate`), chọn môn **Giải tích 1**, chọn **Học 1-1** hoặc **Học nhóm (2–3 người)** rồi bấm **Bắt đầu tìm kiếm**.
 4. Hệ thống sẽ ghép những người có chênh lệch điểm ≤ 10 điểm và đưa vào phòng học sau 5 giây.
+5. Trong phòng học (`/rooms/:roomId`), các tài khoản có thể vẽ đồng thời trên bảng trắng Excalidraw, bấm **Chèn công thức** (nhấp đúp vào công thức đã chèn để sửa lại), tải ảnh lên bảng (`Chèn ảnh`), trò chuyện realtime kèm công thức `$...$`, hoặc bấm **Kết thúc buổi học** để chuyển sang trang **Tổng kết** và **Xem lại buổi học** (`/history/:roomId`) ở chế độ chỉ đọc.
 
 Khi muốn xóa sạch toàn bộ tài khoản thử nghiệm này:
 ```bash

@@ -1,5 +1,6 @@
 import { NextFunction, Request, Response } from 'express';
 import { Prisma } from '@prisma/client';
+import multer from 'multer';
 import { ZodError } from 'zod';
 import { AppError } from '../utils/errors.js';
 
@@ -62,6 +63,20 @@ export function errorHandler(err: unknown, _req: Request, res: Response, _next: 
       });
       return;
     }
+  }
+
+  if (err instanceof multer.MulterError) {
+    const message =
+      err.code === 'LIMIT_FILE_SIZE'
+        ? 'Tệp tải lên vượt quá dung lượng tối đa 5MB.'
+        : 'Lỗi xử lý tệp tải lên.';
+    res.status(400).json({
+      error: {
+        code: err.code,
+        message,
+      },
+    });
+    return;
   }
 
   console.error('❌ Lỗi máy chủ nội bộ:', err);
